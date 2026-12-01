@@ -29,23 +29,23 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '673'
 ht-degree: 24%
 ---
 # [!DNL Target] 發行說明 (最新)
 
 探索[!DNL Adobe Target]的最新功能、增強功能和修正。 這些發行說明也涵蓋了[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js和其他平台元件（如適用）的更新。
 
-[!BADGE 新]{type=Positive}標籤新功能或增強功能。 問題編號（例如TGT-12345）供[!DNL Adobe]內部使用。
+問題編號（例如TGT-12345）供[!DNL Adobe]內部使用。
 
 ## [!DNL Target Standard/Premium] 26.11.1 （2026年11月12日）
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>同事進入點已新增至活動清單</strong><br/></th>
+<th><strong>同事進入點已新增至活動清單</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>已新增對Adobe Target</strong><br/>的Safari支援</th>
+<th><strong>Adobe Target新增Safari支援</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -80,7 +80,7 @@ ht-degree: 24%
 </tbody>
 </table>
 
-| 區域圖 | 修正 | 問題 |
+| 區域圖 | 變更 | 問題 |
 |---|---|---|
 | [!UICONTROL 活動] | **活動總覽中顯示的目標設定不正確**<br>&#x200B;修正活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面中顯示的目標設定不正確的問題。 例如，`https://`已新增至頁面URL，而且&#x200B;**[!UICONTROL URL包含]**&#x200B;條件未顯示，即使實際目標設定正確。 | TGT-56326 |
 | [!UICONTROL 推薦] | **即時活動中更新促銷活動後所顯示的備用建議**<br>&#x200B;修正了在即時[!DNL Recommendations]活動中編輯促銷活動導致[!DNL Target]建立新促銷活動和建議單位的問題，即使其定義未變更亦然。 | TGT-56369 |
@@ -88,7 +88,7 @@ ht-degree: 24%
 
 ## [!DNL Target Standard/Premium] 26.10.1 （2026年10月13日）
 
-| 區域圖 | 修正 | 問題 |
+| 區域圖 | 變更 | 問題 |
 |---|---|---|
 | [!UICONTROL 目標分析] | **A4T報告失敗並出現「發生錯誤」錯誤**<br>&#x200B;修正使用新新增報告套裝的[!DNL A4T]活動在[!DNL Target]報告中顯示「發生錯誤」錯誤而非結果的問題。 按一下Analytics中的&#x200B;**[!UICONTROL 檢視]**&#x200B;也會顯示「不相容的報告套裝」訊息，但遺失[!DNL Analytics for Target]分類資訊。 | TGT-56389 |
 | [!UICONTROL 視覺化體驗撰寫器] (VEC) | **顯示原始HTML而非透過mbox傳遞的[!DNL Experience Fragments]的選件名稱**<br>&#x200B;修正透過mbox傳遞[!DNL Experience Fragment]時，**[!UICONTROL 修改]**&#x200B;面板顯示原始HTML/程式碼而非選件名稱的問題。 | TGT-56241 |
@@ -111,7 +111,7 @@ ht-degree: 24%
 | [at.js 版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} | 有關 [!DNL Adobe Target] at.js JavaScript 程式庫每個版本中的變更的詳細資料。 |
 | [文件變更](/help/main/r-release-notes/doc-change.md) | 本指南未包含在這些發行說明中的更新詳細資訊。 |
 | [舊版的發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md) | 有關舊版Target Standard和Target Premium中的新功能和增強功能的資訊。 |
-| [Adobe Experience Cloud發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant){target=_blank} | Adobe Experience Cloud解決方案的最新發行說明。 |
+| [Adobe Experience Cloud發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html){target=_blank} | Adobe Experience Cloud解決方案的最新發行說明。 |
 
 ## 搶鮮版版本資訊 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
