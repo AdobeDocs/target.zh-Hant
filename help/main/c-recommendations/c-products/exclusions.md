@@ -3,6 +3,8 @@ keywords: 排除項目
 description: 瞭解如何在[!DNL Target Recommendations]中建立排除專案，以防止向訪客建議產品或內容。
 title: 如何在[!UICONTROL Recommendations]活動中使用排除專案？
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e41487c7-6d47-4958-8e4b-616a2ad56b3c
 TQID: 'https://experienceleague.adobe.com/6-PWkqq5eXAwyLcGGbSqSZmFdJa85yU3x7FPNEt8-2o'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 3883dc9752db0a2427f70cb3036fe060c440361a
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '496'
 ht-degree: 6%
@@ -56,7 +58,7 @@ ht-degree: 6%
 
    >[!NOTE]
    >
-   >針對&#x200B;**[!UICONTROL 排除專案]**&#x200B;清單檢視中的每個排除專案所報告的「專案數量」，是設定的預設Recommendations [主機群組](/help/main/administrating-target/hosts.md) （環境）內符合該排除專案規則的產品數量。 如需有關如何變更預設主機群組的資訊，請參閱&#x200B;*Adobe Target開發人員指南*&#x200B;中的[計畫和實作 [!DNL Recommendations]](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations){target=_blank}。
+   >針對&#x200B;**[!UICONTROL 排除專案]**&#x200B;清單檢視中的每個排除專案所報告的「專案數量」，是設定的預設Recommendations [主機群組](/help/main/administrating-target/hosts.md) （環境）內符合該排除專案規則的產品數量。 如需有關如何變更預設主機群組的資訊，請參閱&#x200B;*Adobe Target開發人員指南*&#x200B;中的[計畫和實作 [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}。
 
 
 1. 按一下&#x200B;**[!UICONTROL 顯示篩選器]**&#x200B;圖示（![顯示篩選器圖示](/help/main/assets/icons/Filter.svg)），然後從&#x200B;**[!UICONTROL 環境]**&#x200B;下拉式清單中選擇所需的[環境](/help/main/administrating-target/environments.md)，以預覽該環境中排除專案的內容。 依照預設，會顯示預設主機群組的結果。
@@ -102,3 +104,5 @@ After creating a search using "id > contains," for example, you can then click [
 * 建立排除項目
 
 >[!VIDEO](https://video.tv.adobe.com/v/27689)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

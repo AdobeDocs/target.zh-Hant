@@ -1,8 +1,10 @@
 ---
 keywords: 客群; 選取客群; 選擇客群; 選取器
 description: 根據對象條件定義哪些網站訪客加入您的Adobe [!DNL Target]活動。
-title: 如何在[!DNL Target] A/B活動中選取對象？
+title: 我如何在[!DNL Target] A/B活動中Select對象？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -40,7 +42,7 @@ ht-degree: 2%
 
 如需流程圖中所有選項的詳細資訊，請參閱[建立A/B測試活動](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)。
 
-## 選取活動的對象
+## Select活動對象
 
 對象可控制哪些人可以看到您的活動。 只有符合受眾的訪客才能進入，而您會決定這些訪客的參與比例。 依預設，活動會鎖定所有訪客。
 
@@ -83,8 +85,10 @@ ht-degree: 2%
 
 1. 按一下右窗格中的&#x200B;**[!UICONTROL 訪客百分比]**，然後指定要包含在活動中的合格訪客百分比。
 
-1. 當您對對象感到滿意時，請按一下[下一步] **&#x200B;**，移至三步驟引導式工作流程的第三個步驟。
+1. 當您對對象感到滿意時，請按一下[下一步] ****，移至三步驟引導式工作流程的第三個步驟。
 
 >[!NOTE]
 >
 >當您開啟&#x200B;**[!UICONTROL 對象]**&#x200B;清單時，系統會自動在背景匯入對象，且匯入的對象已超過10分鐘。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}

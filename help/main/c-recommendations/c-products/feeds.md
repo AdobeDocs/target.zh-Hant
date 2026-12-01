@@ -2,8 +2,10 @@
 keywords: 建議摘要；摘要；SAINT；ftp；sftp；csv；分類；analytics分類
 description: 瞭解摘要如何使用CSV檔案、[!DNL Google Product Search]摘要格式和[!DNL Analytics]產品分類將實體匯入至[!DNL Adobe Target] [!DNL Recommendations]。
 title: 如何在[!DNL Target Recommendations]中使用[!UICONTROL 摘要]？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7b336a9e-23f4-4b09-9c8f-b9cb68162b1b
 TQID: 'https://experienceleague.adobe.com/lXXX8XEXGtt1DDMI63Ck4AbCGDjzkxs60oW2nEnc0Go'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 22eb14463a76adc797e57420cac0f646be3d3f00
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2810'
 ht-degree: 25%
@@ -139,7 +141,7 @@ na3457,RipCurl Watch with Black Dial,Watches & Sport,Cutting edge matte black wi
 
 [!DNL Google Product Search]摘要型別使用[!DNL Google]格式，而非[!DNL Adobe]專屬CSV格式。 您可以重複使用現有的[!DNL Google Product Feed]，將產品資料匯入[!DNL Recommendations]。
 
-[!DNL Recommendations]接受遵循[!DNL Google]摘要規格的.xml、.txt和.tsv檔案，並使用Google[&#128279;](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定義的屬性。 指定摘要的URL或FTP位置，讓[!DNL Recommendations]伺服器可以擷取檔案並建置您的目錄。
+[!DNL Recommendations]接受遵循[!DNL Google]摘要規格的.xml、.txt和.tsv檔案，並使用Google](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定義的[屬性。 指定摘要的URL或FTP位置，讓[!DNL Recommendations]伺服器可以擷取檔案並建置您的目錄。
 
 請注意，主控[!DNL Google]摘要的伺服器必須允許POST方法。
 
@@ -231,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics]產品分類 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics]產品分類是建議唯一可用的分類。 如需此分類檔案的詳細資訊，請參閱&#x200B;*Analytics元件*&#x200B;指南中的[關於分類](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=zh-Hant)。 目前的實作中不一定有建議所需的所有資訊，因此，如果您想要新增至分類檔案，請遵循此使用者指南。
+[!DNL Adobe Analytics]產品分類是建議唯一可用的分類。 如需此分類檔案的詳細資訊，請參閱&#x200B;*Analytics元件*&#x200B;指南中的[關於分類](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)。 目前的實作中不一定有建議所需的所有資訊，因此，如果您想要新增至分類檔案，請遵循此使用者指南。
 
 >[!IMPORTANT]
 >
@@ -254,7 +256,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 為摘要指定描述性名稱。
 
-1. 選取&#x200B;**[!UICONTROL Source型別]**。
+1. Select a **[!UICONTROL Source型別]**。
 
    * **[!UICONTROL CSV]**
    * **[!UICONTROL Google產品摘要]**
@@ -412,3 +414,5 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 >[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-feeds.md}}

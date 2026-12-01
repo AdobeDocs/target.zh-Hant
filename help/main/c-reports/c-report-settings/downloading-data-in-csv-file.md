@@ -3,6 +3,8 @@ keywords: 報表;下載報表;csv;成功量度;訂單詳細資料
 description: 瞭解如何以CVS格式從Adobe [!DNL Target]活動下載資料，以快速匯入至Excel、Access或其他資料分析程式。
 title: 如何下載CSV檔案的報表資料？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -99,3 +101,5 @@ ht-degree: 35%
 * 下載的報表中不會記錄沒有相關聯資料的體驗。
 * 在[!DNL Target]報表UI中套用的對象不會繼續存在於下載報表中。
 * 如果活動使用多個量度，則為下載所產生的 .csv 報告會不一致。 可下載的報表只會根據報表設定產生，且會針對使用的任何其他量度考慮相同的值。 真相來源永遠是在 [!DNL Target] UI 中顯示的報告。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

@@ -3,6 +3,8 @@ keywords: 歡迎套件;target 歡迎套件;介紹;簡介;開始
 description: 使用 Adobe Target 開始您的最佳化和個人化計劃。 Adobe [!DNL Target]歡迎套件是開始的好地方。
 title: 如何開始使用 Target？
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: c7943c6d-03c9-439c-9e1a-1ad805c18073
 TQID: 'https://experienceleague.adobe.com/trqV5-1-Fi8MRkvcnjDJPCgWnYXKP48JzzMpW8IpF44'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%
@@ -43,3 +45,5 @@ ht-degree: 71%
 現在，我們要確定您是以正確的方式開始使用它。
 
 為協助您完成此工作，我們建立了此歡迎套件，其中包含重要資訊、工具和資源，可協助您準備並啟動第一個 [!DNL Target] 活動。 從長遠來看，這些內容也將為成功構建優化和個性化方案奠定基礎。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

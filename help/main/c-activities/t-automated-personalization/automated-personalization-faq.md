@@ -2,8 +2,10 @@
 keywords: 疑難排解；常見問題集；FAQ；FAQs；自動個人化；控制；預設體驗；最佳實務
 description: 在[!UICONTROL Adobe Target]中探索關於[!UICONTROL Automated Personalization] (AP)活動的常見問題集(FAQ)和回答清單。
 title: 如何尋找有關[!UICONTROL Automated Personalization]活動的常見問題集？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -50,7 +52,7 @@ ht-degree: 6%
 +++ 設定[!UICONTROL Automated Personalization]活動的最佳實務是什麼？
 
 * 請密切注意&#x200B;*活動圖形* （位置數量×選件數量），不僅注意體驗總數。 位置和選件的卡式組合對製作時間效能的影響，會比原始體驗數量大。 如以下問題所述，為獲得最佳效能和管理性，請將&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]**&#x200B;活動限製為4-6個位置，每個位置提供4-6個選件：「Automated Personalization有哪些限制？」 在本節中。 不建議使用較大的設定，這可能會導致&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;中的載入或編輯速度緩慢。
-* 若要個人化低流量頁面，或對您個人化的體驗進行結構性變更，請考慮使用[**[!UICONTROL 自動鎖定目標&#x200B;]**&#x200B;活動](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，而非&#x200B;**[!UICONTROL &#x200B; Automated Personalization &#x200B;]**。
+* 若要個人化低流量頁面，或對您個人化的體驗進行結構性變更，請考慮使用[**[!UICONTROL 自動鎖定目標&#x200B;]**活動](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，而非**[!UICONTROL  Automated Personalization ]**。
 * 請考慮在您計畫於&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活動中使用的選件和位置之間執行&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動，以確認位置和選項對最佳化目標有影響。 如果&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動未展現明顯的差異，**[!UICONTROL Automated Personalization]**&#x200B;很可能也無法產生提升度。
 
   如果A/B...N測試顯示體驗之間沒有統計上的顯著差異，可能是因為下列一或多個情況所造成：
@@ -102,7 +104,7 @@ ht-degree: 6%
 
 此功能可讓您根據活動中設定的流量分配百分比，將整個控制流量傳送至該體驗。 接著，您可以根據該體驗的控制流量，評估個人化流量的效能報表。
 
-如需詳細資訊，請參閱[選取控制體驗](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。
+如需詳細資訊，請參閱[Select控制體驗](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。
 
 +++
 
@@ -204,3 +206,5 @@ ht-degree: 6%
 每個工作階段會評估一次&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活動。 如果活動工作階段符合特定體驗的資格，且之後已新增選件，則訪客會看見新內容以及先前顯示的優惠。 這些訪客先前符合這些體驗的資格，因此他們仍可在工作階段期間看見這些體驗。 若要在每次頁面造訪時評估活動，請變更為&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動型別。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

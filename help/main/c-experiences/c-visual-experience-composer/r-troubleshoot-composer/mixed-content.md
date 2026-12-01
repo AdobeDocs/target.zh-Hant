@@ -3,6 +3,8 @@ keywords: 混合式內容;安全;不安全;chrome;疑難排解;vec;視覺體驗�
 description: 瞭解如何在[!DNL Chrome]、[!DNL Firefox]和[!DNL Edge]中啟用混合式內容。
 title: 如何在我的瀏覽器中啟用混合式內容
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -92,3 +94,5 @@ ht-degree: 11%
 1. 捲動到&#x200B;**[!UICONTROL 不安全的內容]**&#x200B;並按一下它。
 1. 在&#x200B;**[!UICONTROL 允許]**&#x200B;旁邊，按一下&#x200B;**[!UICONTROL 新增]**，輸入允許不安全內容的網站，然後按一下&#x200B;**[!UICONTROL 新增]**。
 1. 重新載入 VEC 頁面。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

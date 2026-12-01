@@ -3,6 +3,8 @@ keywords: 鎖定目標;行動裝置;目標行動裝置;deviceatlas;iphone;iphone
 description: 瞭解如何在[!DNL Adobe Target]中建立對象，以鎖定行動裝置。
 title: 我可以根據行動裝置選項鎖定訪客嗎？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -109,4 +111,6 @@ iOS 12.2 （或更新版本）更新不會影響下列模型的識別，因為�
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

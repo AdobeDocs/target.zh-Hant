@@ -1,8 +1,10 @@
 ---
 keywords: 鎖定目標;網路;目標網路;isp;網域名稱;連線速度;目標 isp;目標網域名稱;目標連線速度
-description: 瞭解如何根據網路詳細資料在 [!DNL Adobe Target] 中建立對象。
+description: 瞭解如何根據網路詳細資料在[!DNL Adobe Target]中建立對象。
 title: 我可以根據網路選項鎖定訪客嗎？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 69%
-
 ---
-
 # 網路
 
 您可以根據網路詳細資料（例如ISP、網域名稱和連線速度），在[!DNL Adobe Target]中建立對象。
@@ -75,4 +75,6 @@ ht-degree: 69%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

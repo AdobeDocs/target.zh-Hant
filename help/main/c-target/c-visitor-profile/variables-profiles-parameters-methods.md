@@ -1,8 +1,10 @@
 ---
 keywords: 變數;輪廓;參數;內建輪廓;方法;url 變數;地理輪廓;第三方輪廓;mbox 變數;促銷活動變數;客戶屬性
 description: 檢視Adobe Target中適用於設定檔指令碼的各種設定檔、變數和引數的清單。
-title: 在 [!DNL Target]中使用哪些設定檔、變數和引數？
+title: '[!DNL Target]中使用了哪些設定檔、變數和引數？'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # 輪廓和變數字彙表
 
 此頁面列出在輪廓指令碼中很實用的輪廓、變數和參數。
@@ -106,7 +106,7 @@ ht-degree: 59%
 | mbox.param(&#39;param_name&#39;) |  |
 | 自動和每個請求一併傳遞的參數:<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | 與訂單 mbox 一併傳遞的參數:<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | mbox 參數，用來將客戶 ID 同步至 Target 的 mboxPCID。 客戶 ID 為您的公司用來追蹤訪客的 ID，例如 CRM ID、會員 ID 或類似的項目。 然後可以使用此ID透過設定檔API和[客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant){target=_blank}來新增資訊。 |
+| mbox3rdPartyId | mbox 參數，用來將客戶 ID 同步至 Target 的 mboxPCID。 客戶 ID 為您的公司用來追蹤訪客的 ID，例如 CRM ID、會員 ID 或類似的項目。 然後可以使用此ID透過設定檔API和[客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}來新增資訊。 |
 | mboxPageValue | 在每個 mbox 呼叫中，會指定一個值給頁面。 |
 | mboxDebug | 僅用於除錯資訊。 新增至頁面URL，at.js會在此頁面尋找它。 |
 | mboxOverride.browserIp | 設定和實際位置不同的地理位置，讓您可以測試其他位置中某些專案的外觀。<br>**注意：**&#x200B;使用mboxOverride引數應該只在測試活動時使用，而不是在生產環境中使用。 使用任何 mboxOverride 參數可能造成使用 [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) 時的報表差異。 在測試時，您應該使用[活動 QA 模式](/help/main/c-activities/c-activity-qa/activity-qa.md)，以在將活動推送至您的即時環境之前，確保您的活動可如預期般運作。 |
@@ -116,3 +116,5 @@ ht-degree: 59%
 可在輪廓指令碼中參考客戶屬性 ，格式為 `crs.get('<Datasource Name>.<Attribute name>')`。
 
 這些屬性也可做為輪廓指令碼中的代號，以及直接用在產品建議中，不需要先使用輪廓指令碼。 Token的格式為： `${crs.datasourceName.attributeName}`。 請注意，應該從任何API呼叫中移除`datasourceName`中的空格。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

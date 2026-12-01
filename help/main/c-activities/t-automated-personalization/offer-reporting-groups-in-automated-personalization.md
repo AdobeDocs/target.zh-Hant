@@ -2,8 +2,10 @@
 keywords: 自動個人化；選件；報表；群組；報表群組；ap
 description: 瞭解如何在[!DNL Adobe Target] [!UICONTROL Automated Personalization]活動中使用選件報表群組。
 title: 我可以在[!UICONTROL Automated Personalization]活動中使用選件報表群組嗎？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 9058a6c5-c651-480f-9b23-d0782a13b042
 TQID: 'https://experienceleague.adobe.com/VW3zVGXb3IuQMDaRyidbkjsbUrojvwFsvwP3yRVeHp4'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 3%
@@ -101,3 +103,5 @@ AP活動具有位置和選件（可模型）的組合。 當[!DNL Target]在報�
    ![優惠方案群組：控制與目標](/help/main/c-reports/assets/offer-groups.png)
 
 如需使用&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;報告（包括&#x200B;**[!UICONTROL 選件層級]**&#x200B;報告）的相關資訊，請參閱[Automated Personalization摘要報告](/help/main/c-reports/personalization-reports/reports-ap.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

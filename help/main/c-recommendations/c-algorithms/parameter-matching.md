@@ -2,8 +2,10 @@
 keywords: 包含規則；包含條件；建議；促銷活動；促銷活動；動態篩選；動態；引數比對
 description: 瞭解如何透過比較專案（實體）與請求中的值（API或mbox），在Adobe [!DNL Target] Recommendations中動態篩選。
 title: 參數比對
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 9ec161b9-1b37-4475-b508-af676126c817
 TQID: 'https://experienceleague.adobe.com/GTli-O1p4Gm2Fg9J-L0ukQ8dSw2t-da8OatFLP8Ks9g'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '311'
 ht-degree: 8%
@@ -50,3 +52,5 @@ ht-degree: 8%
 訪客檢視的頁面上會顯示行動裝置產品。
 
 ![行動裝置產品](/help/main/c-recommendations/c-algorithms/assets/phones.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-parameter-matching.md}}

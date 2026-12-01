@@ -3,6 +3,8 @@ keywords: 內容資料庫; 資產; 注釋; 複製; 刪除資產; 下載資產; �
 description: 在[!UICONTROL 選件]資料庫中組織和最佳化您的程式碼和影像選件。
 title: 探索[!UICONTROL 選件]資料庫中的內容管理
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -55,14 +57,14 @@ ht-degree: 11%
 
 檢視[!UICONTROL 影像選件]頁面時，您可以按一下[!UICONTROL 標題]欄左側的縮圖，然後選取適當的動作，選取選件或資料夾，對專案執行下列動作。
 
-* **資料夾**：選取要執行下列動作的一或多個資料夾：
+* **資料夾**： Select要執行下列動作的一或多個資料夾：
 
   * 下載：下載資料夾及其內容。
   * 複製：複製資料夾及其內容。
-  * 移動：按一下&#x200B;**[!UICONTROL 移動]**&#x200B;圖示；保留資料夾的相同名稱，或重新命名；按一下&#x200B;**[!UICONTROL 選取目的地]**&#x200B;以選取您要行動資料夾的位置，然後按一下&#x200B;**[!UICONTROL 移動]**。
+  * 移動：按一下&#x200B;**[!UICONTROL 移動]**&#x200B;圖示；保留資料夾的相同名稱，或重新命名；按一下&#x200B;**[!UICONTROL Select目的地]**&#x200B;以選取您要行動資料夾的位置，然後按一下&#x200B;**[!UICONTROL 移動]**。
   * 刪除（請參閱[刪除專案](#delete)時的考量事項。）
 
-* **選件**：選取要執行下列動作的一或多個影像選件：
+* **選件**： Select要執行下列動作的一或多個影像選件：
 
   * [!UICONTROL 共用]：與組織中的人員或群組共用影像選件。
   * [!UICONTROL 下載]：下載影像選件或資料夾及其內容。
@@ -78,3 +80,5 @@ ht-degree: 11%
 * 您可以刪除包含任何資產和子資料夾數量的整個資料夾。 此功能適用於[!DNL Target] UI及[!DNL Adobe Experience Cloud Assets] UI。
 * 如果您刪除含有大量影像的資料夾，在幕後執行的程式可能需要幾分鐘時間，然後UI才會重新整理為顯示最終狀態。 需要的時間取決於影像數量，而非影像大小。 理想的預估情況是，2,000 個影像需要十分鐘。 您可以繼續進行其他工作，並稍後檢查最終狀態以驗證刪除。
 * 可以刪除[!UICONTROL 影像選件資料庫]中的非空白資料夾。 如果沒有任何活動參照資料夾中的所有影像，則會刪除整個資料夾及其內容。 如果有任何活動參照了資料夾中的某些影像，則會刪除所有未參照的影像。 會保留參照的影像和包含這些影像的資料夾。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

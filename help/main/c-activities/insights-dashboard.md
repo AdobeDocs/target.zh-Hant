@@ -3,6 +3,8 @@ keywords: 活動；活動；見解儀表板
 description: '[!UICONTROL Adobe Target儀表板]提供貴組織如何隨著時間使用[!DNL Target]的高階檢視，一眼即可掌握採用程度、活動量和實驗使用情形。'
 title: Adobe Target見解控制面板
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -122,3 +124,4 @@ ht-degree: 1%
 
 **[!UICONTROL 特定期間的活動]**&#x200B;圖表會追蹤在選取的時間範圍內建立、修改和發佈的活動數量，因此您可以在實驗方案中識別趨勢、尖峰或靜默期。
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

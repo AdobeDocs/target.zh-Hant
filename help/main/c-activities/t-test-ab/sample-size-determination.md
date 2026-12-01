@@ -3,6 +3,8 @@ keywords: AB； A/B； AB...n；樣本大小；樣本大小電腦；自動分配
 description: 瞭解執行A/B測試的時間長度。 在[!DNL Adobe Target]中成功的A/B測試需要足夠的訪客（樣本大小）來提高轉換率。
 title: A/B測試該執行多久？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 42%
@@ -192,3 +194,5 @@ A/B 測試的統計檢定力是指偵測到某個數量的轉換率有實質差�
 ## 比較多個選件時修正 {#section_1474113764224D0B85472D8B023CCA15}
 
 每次比較兩個產品建議時，得到偽陽性 (即使轉換率沒有差異也觀察到統計顯著差異) 的機會等於顯著水準。 例如，假設有五個選件 A/B/C/D/E，其中 A 是控制選件，然後執行四次比較 (控制對 B、控制對 C、控制對 D、控制對 E)，即使信賴水準是 95%，偽陽性的機率也會有 18.5%，因為 Pr (至少一個偽陽性) = 1 - Pr (沒有偽陽性) = 1 - 0.95<sup>4</sup> = 18.5%。 在此背景下，偽陽性的定義是回報指出控制優於對立或對立優於控制，但其實兩者之間沒有差異。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-sample-size-determination.md}}

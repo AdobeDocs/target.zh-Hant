@@ -2,8 +2,10 @@
 keywords: Automated Personalization；ap；預覽；排除體驗
 description: 瞭解如何使用[!UICONTROL 視覺化體驗撰寫器] (VEC)預覽[!UICONTROL Automated Personalization] (AP)活動中的每個體驗。
 title: 如何在VEC中預覽[!UICONTROL Automated Personalization]體驗？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -52,5 +54,7 @@ ht-degree: 7%
 1. 您可能會選擇排除顯示發生衝突變數的體驗，或是審美觀點上不平衡的體驗。 然後執行下列任一項作業：
 
    * 若要排除一個體驗，請按一下體驗旁的&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg)），然後按一下&#x200B;**[!UICONTROL 排除]**。
-   * 若要排除多個體驗，請選取體驗的核取方塊，然後按一下[排除]。**&#x200B;**
+   * 若要排除多個體驗，請選取體驗的核取方塊，然後按一下[排除]。****
    * 若要包含已排除的多個體驗，請選取體驗的核取方塊，然後按一下&#x200B;**[!UICONTROL 包含]**。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

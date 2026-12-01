@@ -3,6 +3,8 @@ keywords: 概觀和參考資料;活動類型;簡介
 description: 了解 Adobe Target 的基本概念。 此文章向您介紹 Target、其活動類型和其他功能。
 title: 如何使用 Target？
 feature: Overview
+role: User
+level: Beginner
 exl-id: c9555d79-d505-41ff-ba4b-ab94793f9efa
 TQID: 'https://experienceleague.adobe.com/l4bZ9esCTiZNakTrNp89n5mAeFci5dp0HCLZYV-GleA'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1540'
 ht-degree: 83%
@@ -140,7 +142,7 @@ Target 包含數種活動類型。 下表提供每種活動類型的概觀，以
 |--- |--- |
 | 可重複使用的對象 | 可重複使用的客群可供任何活動選取。 如果變更其中一個對象，則所有用到此對象的活動中皆會變更此對象。 |
 | 自訂群體 | 自訂區段 (也稱為行銷活動專用區段) 專供 Target Classic 中的行銷活動使用。 它們是某個促銷活動的一部分，不可在其他促銷活動中重複使用。 |
-| 共用對象 | [!DNL Adobe Experience Cloud] 解決方案之間可以共用客群。 參閲[客群](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hant&?lang=zh-Hant)以取得範例。 |
+| 共用對象 | [!DNL Adobe Experience Cloud] 解決方案之間可以共用客群。 參閲[客群](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hant)以取得範例。 |
 
 如需瞭解訪客輪廓如何追蹤網站訪客的相關資訊，請參閱[訪客輪廓](/help/main/c-target/c-visitor-profile/visitor-profile.md#concept_5E53D1A6DF224D7BAE76F4AE390B9DA1)。
 
@@ -169,3 +171,5 @@ Target 包含數種活動類型。 下表提供每種活動類型的概觀，以
 * 對活動中的被動報表使用對象
 
 >[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

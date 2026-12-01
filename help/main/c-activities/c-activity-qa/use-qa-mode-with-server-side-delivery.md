@@ -3,6 +3,8 @@ keywords: qa;伺服器端;伺服器端;預覽;預覽連結
 description: 瞭解如何使用Adobe [!DNL Target] QA URL搭配伺服器端傳送，以永不變更的預覽連結、可選對象鎖定目標以及與即時活動資料保持分段的QA報表，輕鬆執行端對端活動QA。
 title: 使用我可以在伺服器端傳送時執行活動QA嗎？
 feature: Activities
+role: Developer
+level: Experienced
 exl-id: eb6965be-92a6-452d-ac01-7ae1533239cc
 TQID: 'https://experienceleague.adobe.com/zZJmFqpXtAigTiEWMZhRqXBJqvG3ANLussSPE3-NoDA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%
@@ -85,3 +87,5 @@ ht-degree: 18%
 | evaluateAsFalseAudienceIds | ID 清單 | 空白清單 | 在[!DNL Target]要求範圍內一律評估為False的受眾ID清單。 |
 | activityIndex | 整數 | Null. 不得空白。 | 加密 Token 的活動索引。 如果`activityIndex`為Null或超出權杖中活動的界限，則會忽略它。 索引以1開始。<br>驗證規則：至少需要一個活動索引，而且它必須參考Token中指定的活動。 |
 | experienceIndex | 整數 | Null | 指定此參數時，請依照活動定義中的索引選取體驗。 如果未指定或超出邊界，則會退回活動的體驗選擇器策略。 索引從1開始。<br>驗證規則：值可以是Null，或它必須參考活動中的體驗。 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}

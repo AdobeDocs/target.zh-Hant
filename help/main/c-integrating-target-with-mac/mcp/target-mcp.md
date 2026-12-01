@@ -23,7 +23,7 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 8fd1b8e05c92c3e0b49f61b17fbf5fba522a8410
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1029'
 ht-degree: 0%
@@ -94,7 +94,7 @@ ht-degree: 0%
 
 +++我的[!DNL Adobe Target]資料是否已傳送給MCP使用者端提供者？
 
-當您提交提示時，MCP使用者端可能會傳送相關內容（包括MCP伺服器傳回的[!DNL Adobe Target]資料）到其模型以進行處理。 在連線到生產資料之前，請檢閱MCP使用者端提供者的隱私權和資料處理原則。 Adobe的資料處理受[Adobe隱私權原則](https://www.adobe.com/tw/privacy.html)和[資料保護條款](https://www.adobe.com/go/dpt-ww)所規範。
+當您提交提示時，MCP使用者端可能會傳送相關內容（包括MCP伺服器傳回的[!DNL Adobe Target]資料）到其模型以進行處理。 在連線到生產資料之前，請檢閱MCP使用者端提供者的隱私權和資料處理原則。 Adobe的資料處理受[Adobe隱私權原則](https://www.adobe.com/privacy.html)和[資料保護條款](https://www.adobe.com/go/dpt-ww)所規範。
 +++
 
 +++寫入操作是否會對已上線的活動造成非預期的變更？
@@ -120,3 +120,5 @@ MCP伺服器會將作業範圍限定在與您驗證的Adobe IMS憑證關聯的�
 * [模型內容通訊協定檔案](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target]管理員API參考](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 * [游標檔案](https://docs.cursor.com/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp.md}}

@@ -4,6 +4,7 @@ description: 瞭解如何組織您的網站和預先生產環境，以在Adobe T
 title: 什麼是主機？如何使用主機？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 31c661c0-686d-440e-ad58-864fb853b1c4
 TQID: 'https://experienceleague.adobe.com/xgqNVseu3l-0JjsJuUp74zkyYDAs3klz1YllL64vHWo'
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 21%
@@ -113,7 +114,7 @@ ht-degree: 21%
 
 >[!IMPORTANT]
 >
->**安全性最佳實務**：如果您使用[!DNL Target]的ubox功能，此允許清單也會控制您的[重新導向程式](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=zh-Hant){target=_blank}可瀏覽的網域清單。 使用ubox作為實施作業的一部分時，請務必新增您要重新導向的任何網域。 如果允許清單未指定，[!DNL Adobe]將無法驗證重新導向URL，並保護不受潛在的惡意重新導向。
+>**安全性最佳實務**：如果您使用[!DNL Target]的ubox功能，此允許清單也會控制您的[重新導向程式](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}可瀏覽的網域清單。 使用ubox作為實施作業的一部分時，請務必新增您要重新導向的任何網域。 如果允許清單未指定，[!DNL Adobe]將無法驗證重新導向URL，並保護不受潛在的惡意重新導向。
 >
 >允許清單的優先順序高於環境。 在使用允許清單功能之前，請先清除所有主機，然後只有允許清單允許的主機才會出現在您的主機清單中。 接著可將主機移至想要的環境中。
 
@@ -155,3 +156,5 @@ ht-degree: 21%
 **我的[!DNL Target]要求傳回/&#42;無顯示 — 未獲授權的mbox主機&#42;/.**
 
 如果未授權的主機發出[!DNL Target]要求，則要求會以/&#42; no display - unauthorized mbox host &#42;/回應。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

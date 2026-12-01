@@ -3,6 +3,8 @@ keywords: AB； A/B； AB...n；比較體驗；鎖定目標；比較內容；自
 description: 在[!DNL Target] - [!UICONTROL 手動]、[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]中探索A/B測試活動。
 title: 探索[!DNL Target]中可用的A/B測試活動。
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%
@@ -71,3 +73,5 @@ ht-degree: 19%
 >[!NOTE]
 >
 >您可以在&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]**&#x200B;活動(和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動)中包含建議。 如需詳細資訊，請參閱 [推薦作為產品建議](/help/main/c-recommendations/recommendations-as-an-offer.md)。 若要使用此功能，您必須具備 [Target Premium 授權](/help/main/c-intro/intro.md#premium)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

@@ -3,6 +3,8 @@ keywords: 體驗範本; 自訂程式碼; 橫幅; 燈箱; 輪播; 倒數計時; �
 description: 瞭解如何使用體驗範本，體驗範本是預先編碼的範例，具有可設定的輸入，用於在Adobe Target中執行常見行銷人員使用案例。
 title: Target提供哪些體驗範本？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -78,3 +80,5 @@ Adobe Marketing Cloud GitHub目前提供下列範本： [Target-Experience-Templ
 [功能區體驗範本](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon)是插入網頁最上方的100%寬度功能區。 它通常用於表示限時搶購、免運費、安全性或天氣事件，或其他重要公告。
 
 ![Ribbon範本：位於頁面頂端的全形功能區，內含文字檢視我們正在執行的促銷活動](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

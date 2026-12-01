@@ -2,8 +2,10 @@
 keywords: 建議演演算法；模型訓練；模型服務；內容傳送；專案型；使用者型；人氣型；購物車型；自訂條件
 description: 瞭解[!DNL Target Recommendations]中使用的演演算法，包括模型訓練和模型服務。
 title: Target 推薦演算法背後的科學
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -92,7 +94,7 @@ ht-degree: 0%
 
 步驟如下：
 
-* **輸入資料**：當您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集之訪客檢視和購買形式的行為資料。
+* **輸入資料**：當您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集之訪客檢視和購買形式的行為資料。
 
 * **模型訓練**：
 
@@ -116,7 +118,7 @@ ht-degree: 0%
 
 步驟如下：
 
-* **輸入資料**：此演演算法僅使用目錄資料，透過[目錄摘要、實體API或頁面上的更新擷取到[!DNL Target]。](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}
+* **輸入資料**：此演演算法僅使用目錄資料，透過[目錄摘要、實體API或頁面上的更新擷取到[!DNL Target]。](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}
 
 * **模型訓練**：
 
@@ -154,7 +156,7 @@ ht-degree: 0%
 
 步驟如下：
 
-* **輸入資料**：與專案 — 專案協同篩選(CF)方法相同。 **[!UICONTROL 為您推薦的]**&#x200B;和購物車型演演算法都使用使用者檢視和購買形式的行為資料，這些資料是在您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}時或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的。
+* **輸入資料**：與專案 — 專案協同篩選(CF)方法相同。 **[!UICONTROL 為您推薦的]**&#x200B;和購物車型演演算法都使用使用者檢視和購買形式的行為資料，這些資料是在您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}時或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的。
 
 * **模型訓練**：
 
@@ -183,8 +185,8 @@ ht-degree: 0%
 
 演演算法包括：
 
-* 整個網站檢視次數最多&#x200B;**&#x200B;**
-* 依類別檢視次數最多&#x200B;**&#x200B;**
+* 整個網站檢視次數最多&#x200B;****
+* 依類別檢視次數最多&#x200B;****
 * **[!UICONTROL 檢視次數最多的專案屬性]**
 * **[!UICONTROL 依輪廓屬性的檢視次數最多項目]**
 * 整個網站&#x200B;**[!UICONTROL 最暢銷商品]**
@@ -209,3 +211,5 @@ ht-degree: 0%
 ## 自訂條件
 
 自訂條件可讓客戶[將自己的建議](/help/main/c-recommendations/c-algorithms/recommendations-csv.md)上傳至Target，以提供彈性並允許「自備模型」功能。 自訂條件取代了&#x200B;**[!UICONTROL 以專案為基礎的]**&#x200B;建議的離線訓練部分。 線上上內容傳遞期間，其行為就像以專案為基礎的演演算法：使用單一索引鍵來擷取建議，然後套用商業規則和篩選器。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

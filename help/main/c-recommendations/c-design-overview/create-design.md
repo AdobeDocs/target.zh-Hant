@@ -2,8 +2,10 @@
 keywords: 建議設計;建立設計;複製設計
 description: 瞭解如何使用預設設計或透過建立自訂設計以最符合頁面版面配置來建立[!DNL Target Recommendations]設計。
 title: 建立設計
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: 0f10ee9d-7210-4e02-9342-e4f85cf46e8c
 TQID: 'https://experienceleague.adobe.com/GLWcKaQGl6TmL9i7LYUiYepg6SkAjBtL-78-zlaWCTk'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 11%
@@ -46,7 +48,7 @@ ht-degree: 11%
 1. 以下列其中一種方式開始設計：
 
    * 若要讓設計以預設設計或現有設計為基礎，請按一下該設計的「更多動作」圖示（ ![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg) ），然後按一下「**[!UICONTROL 複製]**」。 **[!UICONTROL 建立設計]**&#x200B;對話方塊隨即顯示。 已編輯的復本會變成新的自訂設計。
-   * 若要從頭開始建立自訂設計，請按一下[建立設計]。**&#x200B;**
+   * 若要從頭開始建立自訂設計，請按一下[建立設計]。****
 
      ![反白顯示[建立設計]按鈕的設計資料庫](../assets/design_1.png)
 
@@ -307,3 +309,4 @@ $entity1.id, $entity2.id, $entity3.id, $entity4.id, $entity5.id,
 
 +++
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-create-design.md}}

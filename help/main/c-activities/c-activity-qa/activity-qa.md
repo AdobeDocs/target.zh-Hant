@@ -3,6 +3,8 @@ keywords: qa；qa模式；活動qa；qa url；qa url；預覽url；預覽url
 description: 瞭解如何使用Adobe [!DNL Target] QA URL來執行簡易的端對端活動QA，同時具有永不變更的預覽連結、可選對象鎖定目標以及與即時活動資料保持分段的QA報表。
 title: 如何QA活動？
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -60,7 +62,7 @@ ht-degree: 12%
 
 1. 從活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面，按一下&#x200B;**[!UICONTROL 活動QA]**。
 
-   概觀頁面![&#128279;](../assets/activity-qa.png)活動位置區段中的活動QA按鈕
+   概觀頁面](../assets/activity-qa.png)活動位置區段中的![活動QA按鈕
 
 1. 設定&#x200B;**[!UICONTROL 符合對象規則以檢視體驗]**，以選擇測試者是否必須符合對象的資格。 開啟以確認您的對象比對有效果，或關閉以檢查活動的外觀。
 
@@ -106,7 +108,7 @@ ht-degree: 12%
 
 ### [!DNL Adobe Experience Platform Web SDK]
 
-如果您的網站已部署[[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}，您可以手動強迫自己離開，方法是在網站上載入`at_qa_mode`引數設為空值的頁面。 例如：
+如果您的網站已部署[[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}，您可以手動強迫自己離開，方法是在網站上載入`at_qa_mode`引數設為空值的頁面。 例如：
 
 `https://www.mysite.com/?at_qa_mode=`
 
@@ -148,13 +150,13 @@ ht-degree: 12%
 
 +++ 具有「URL為」條件的活動
 
-如果您在表單式撰寫器[&#128279;](/help/main/c-experiences/form-experience-composer.md)的[細分或視覺化體驗撰寫器](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)的頁面傳送選項中建立活動時指定「URL是」，則QA URL無法運作，因為&#x200B;**[!UICONTROL 活動QA]**&#x200B;會附加URL引數。 若要解決此問題，請按一下 QA URL 前往您的網站，從 URL 中移除附加的參數，然後載入新的 URL。
+如果您在表單式撰寫器](/help/main/c-experiences/form-experience-composer.md)的[細分或視覺化體驗撰寫器](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)的[頁面傳送選項中建立活動時指定「URL是」，則QA URL無法運作，因為&#x200B;**[!UICONTROL 活動QA]**&#x200B;會附加URL引數。 若要解決此問題，請按一下 QA URL 前往您的網站，從 URL 中移除附加的參數，然後載入新的 URL。
 
 +++
 
 +++ 封鎖第三方Cookie的瀏覽器(at.js 1.*x*)
 
-如果您有at.js 1.*x*，如果您使用Safari或其他封鎖第三方Cookie的瀏覽器，**[!UICONTROL 活動QA]**&#x200B;模式不會在頁面之間持續存在。 在這些情況下，您必須將預覽引數新增至您導覽到的每個URL。 如果您已實作[CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=zh-Hant){target=_blank}，也同樣如此。
+如果您有at.js 1.*x*，如果您使用Safari或其他封鎖第三方Cookie的瀏覽器，**[!UICONTROL 活動QA]**&#x200B;模式不會在頁面之間持續存在。 在這些情況下，您必須將預覽引數新增至您導覽到的每個URL。 如果您已實作[CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}，也同樣如此。
 
 +++
 
@@ -204,9 +206,9 @@ ht-degree: 12%
 
 [!DNL Target]支援下列JavaScript資料庫：
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
-* [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html)
 
 下表列出各種活動型別，並指出每個程式庫是否支援&#x200B;**[!UICONTROL 活動QA]**&#x200B;模式：
 
@@ -219,3 +221,5 @@ ht-degree: 12%
 | [!UICONTROL 體驗鎖定] (XT) | 是 | 是 | 是 |
 | [!UICONTROL 多變數測試] (MVT) | 是 | 是 | 是 |
 | [!UICONTROL 推薦] | 是 | 是 | 是 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

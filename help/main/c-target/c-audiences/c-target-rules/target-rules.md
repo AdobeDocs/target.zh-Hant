@@ -3,6 +3,8 @@ keywords: 鎖定目標;目標類別;目標條件;audience manager;自訂輪廓�
 description: 瞭解如何使用類別（例如瀏覽器、地理、網路、作業系統、訪客設定檔）來鎖定內容。
 title: 對象有哪些類別？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 37d6435d-4139-47c5-a871-6595e089d052
 TQID: https://experienceleague.adobe.com/gdwPSImsbXfvaX2Z4bL9-hGyLwo0b0q-At0fokUfYN8
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -46,4 +48,6 @@ ht-degree: 49%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

@@ -3,6 +3,8 @@ keywords: 多頁面; 歷程測試; 多頁面活動
 description: 瞭解如何在Adobe [!DNL Target]中建立多頁活動，可讓您使用每個頁面專屬的設計，在多個頁面上建立劇本。
 title: 如何建立多頁活動？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -58,3 +60,5 @@ ht-degree: 13%
    按一下&#x200B;**[!UICONTROL 新增頁面]** （![新增圖示](/help/main/assets/icons/Add.svg)）以新增其他頁面，指定頁面名稱和URL，然後按一下&#x200B;**[!UICONTROL 儲存]**。
 
 1. 使用[!UICONTROL 視覺化體驗撰寫器]來設計選件在每個頁面上的外觀。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

@@ -3,6 +3,8 @@ keywords: 設定; 優先順序
 description: 瞭解[!DNL Adobe Target]如何根據您使用的[!DNL Target]介面和活動建立功能，以不同方式決定要傳遞至頁面的活動（或活動）。
 title: '[!DNL Target]如何將優先順序指派給不同的活動？'
 feature: Activities
+role: User
+level: Intermediate, Experienced
 exl-id: c32f1699-e564-40dd-8ff1-7c75a672c6ef
 TQID: 'https://experienceleague.adobe.com/KSkJ1CDkd4hgwnLQ1RKn8l8r2MDIO-6flcHcdN0c0oQ'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -126,4 +128,6 @@ ht-degree: 19%
 * 新增報表的對象，以建立報表篩選器
 * 輸入活動的備註
 
->[!VIDEO](https://video.tv.adobe.com/v/3507952?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

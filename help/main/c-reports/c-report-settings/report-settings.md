@@ -3,6 +3,8 @@ keywords: Target;報表;報表設定;預設集;target 預設集;量度;客群;�
 description: 瞭解如何在Adobe Target中設定報表設定，包括量度、對象、日期範圍等。
 title: 如何設定報表設定？
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 43%
@@ -60,7 +62,7 @@ ht-degree: 43%
 1. （視條件而定）如果您希望將此作為預設/我的最愛報表檢視，請滑動「**[!UICONTROL 設定為預設的預設集]**」切換至「開啟」位置。
 1. 按一下&#x200B;**[!UICONTROL 建立]**。
 
-### 選取其他預設集
+### Select其他預設集
 
 從&#x200B;**[!UICONTROL 「Target 預設集」]**&#x200B;下拉式清單選取所需的預設集。
 
@@ -135,7 +137,7 @@ ht-degree: 43%
 
 ### 計算方法
 
-選取所需的方法：
+Select所需的方法：
 
 * 訪客
 * 瀏覽次數
@@ -143,15 +145,15 @@ ht-degree: 43%
 
 ### 控制
 
-選取計算及比較提升度時要使用的控制體驗。
+Select是計算及比較提升度時使用的控制體驗。
 
 ### 環境 {#environment}
 
-選取用於報表的環境（主機群組）。 如需詳細資訊，請參閱[主機](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E)。
+Select用於報表的環境（主機群組）。 如需詳細資訊，請參閱[主機](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E)。
 
 >[!NOTE]
 >
->如果您的組織使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=zh-Hant){target=_blank} (AEP)將量度資料傳送至[!DNL Target]，AEP資料流中的環境應符合[!DNL Target]報表設定中的環境。
+>如果您的組織使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP)將量度資料傳送至[!DNL Target]，AEP資料流中的環境應符合[!DNL Target]報表設定中的環境。
 
 ### 重設報告資料
 
@@ -181,7 +183,7 @@ ht-degree: 43%
 
 ## 檢視選項
 
-您可以根據活動型別，以各種格式檢視報表。 選取所需的選項。
+您可以根據活動型別，以各種格式檢視報表。 Select所需的選項。
 
 * **表格檢視**：按一下&#x200B;**[!UICONTROL 表格檢視]** （![表格檢檢視示](/help/main/assets/icons/Table.svg)）圖示，以表格形式檢視報表。
 * **圖形檢視**：按一下&#x200B;**[!UICONTROL 圖形檢視]** （![圖形檢檢視示](/help/main/assets/icons/GraphTrend.svg) ）圖示，以圖形形式檢視報表。
@@ -197,7 +199,7 @@ ht-degree: 43%
 考慮以下事項：
 
 * 僅在[!UICONTROL 資料表檢視]中檢視報表時可用。
-* 此功能無法供以[&#x200B; Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) 的活動使用。
+* 此功能無法供以[ Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) 的活動使用。
 
 ## 位置貢獻 {#section_5832F126AC114AE1ABFFF4D9B904393B}
 
@@ -271,3 +273,5 @@ ht-degree: 43%
 如果暫留在其中一個灰色體驗上，對應於該體驗的新灰色繪圖線條會短暫出現在圖表中。
 
 假設您要顯示體驗R的繪圖線，而不想看到體驗P的繪圖線。您可以按一下Experience P的名稱來取消選取它，然後按一下Experience R的名稱來選取，如下所示：
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

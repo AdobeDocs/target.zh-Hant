@@ -2,8 +2,10 @@
 keywords: 集合;鎖定目標
 description: 瞭解如何使用[!DNL Target Recommendations]中的產品或專案集合。
 title: 如何在Recommendations活動中使用集合？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e62f501b-3521-4456-9ea1-e4b8a2b478c6
 TQID: 'https://experienceleague.adobe.com/kdjl2cpjaRWYZRqHFqARHvbTaTuu0iAH7ZWbD2Lrs7o'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -37,7 +39,7 @@ ht-degree: 8%
 
 以下幾點說明集合如何與其餘的[!DNL Recommendations]互動：
 
-* 針對每個條件產生的備用建議[&#128279;](/help/main/c-recommendations/c-algorithms/backup-recs.md)也使用集合，因此只有集合中的專案會包含在備用建議中。 因此，只會顯示對某個位置有意義的產品。
+* 針對每個條件產生的備用建議](/help/main/c-recommendations/c-algorithms/backup-recs.md)也使用集合，因此只有集合中的專案會包含在備用建議中。 [因此，只會顯示對某個位置有意義的產品。
 * 每個條件每次執行時皆會重建或更新集合。
 * 收集規則會套用至執行條件後產生的建議專案。 它們只會影響輸出中的實體建議(ER)，而不會影響索引鍵。
 * 使用&#x200B;**[!UICONTROL 最近檢視的專案]**&#x200B;建議索引鍵時不會套用集合。
@@ -54,7 +56,7 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >在&#x200B;**[!UICONTROL 集合]**&#x200B;清單檢視上，每個集合的「專案數量」為設定的預設Recommendations [主機群組](/help/main/administrating-target/hosts.md) （環境）中，符合集合規則的產品數量。 請參閱[設定](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}，瞭解如何變更預設主機群組。
+   >在&#x200B;**[!UICONTROL 集合]**&#x200B;清單檢視上，每個集合的「專案數量」為設定的預設Recommendations [主機群組](/help/main/administrating-target/hosts.md) （環境）中，符合集合規則的產品數量。 請參閱[設定](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}，瞭解如何變更預設主機群組。
 
 1. 按一下&#x200B;**[!UICONTROL 建立集合]**。
 
@@ -103,3 +105,5 @@ After creating a search using "id > contains," for example, you can then click [
 1. 選取條件與設計後，請在&#x200B;**[!UICONTROL 選項]**&#x200B;頁面上選取所需的集合。
 
 1. （視條件而定）若要變更現有活動的集合，請按一下&#x200B;**[!UICONTROL 體驗]**&#x200B;頁面上的建議位置，按一下&#x200B;**[!UICONTROL 變更集合]**，然後選取所要的集合。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

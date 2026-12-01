@@ -3,6 +3,8 @@ keywords: MVT; 多變數測試; 多變數測試建立; 多變數測試建立; MV
 description: 瞭解如何在[!DNL Adobe Target]中使用[!UICONTROL 視覺化體驗撰寫器] (VEC)來建立[!UICONTROL 多變數測試] (MVT)。
 title: 如何建立[!UICONTROL 多變數測試]？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 7712b747-543a-4e19-b689-bea36c44805c
 TQID: 'https://experienceleague.adobe.com/gxrnY43A7OWsiW48Rlq1Orp7ZxBswdAPZEAbRQrCDZA'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 16%
@@ -94,13 +96,13 @@ ht-degree: 16%
 
 1. 若要排除一個體驗，請按一下該體驗旁的&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg)），然後按一下&#x200B;**[!UICONTROL 排除]**。
 
-1. 若要排除多個體驗，請選取所需體驗的核取方塊，然後按一下[排除]。**&#x200B;**
+1. 若要排除多個體驗，請選取所需體驗的核取方塊，然後按一下[排除]。****
 
 ## 設定目標 {#set-targeting}
 
 選擇哪些訪客進入測試，並檢閱測試摘要。
 
-1. 按一下[下一步]&#x200B;**&#x200B;**&#x200B;以存取&#x200B;**[!UICONTROL 鎖定目標]**&#x200B;頁面。
+1. 按一下[下一步]****&#x200B;以存取&#x200B;**[!UICONTROL 鎖定目標]**&#x200B;頁面。
 
    流程圖表將引導您進行指派對象及其流量百分比、選取流量分配方法，以及指定活動中每個體驗的流量分配的步驟。
 
@@ -126,7 +128,7 @@ ht-degree: 16%
 
    +++
 
-1. [檢閱測試摘要](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/test-summary.md#mvt-test-summary)並進行任何需要的變更，然後按一下[下一步]&#x200B;**。**
+1. [檢閱測試摘要](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/test-summary.md#mvt-test-summary)並進行任何需要的變更，然後按一下[下一步]]**。**[!UICONTROL 
 
 ## 設定目標與設定 {#configure-goals-and-settings}
 
@@ -153,3 +155,5 @@ ht-degree: 16%
 * 建立多變數測試
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-create-multivariate-test.md}}

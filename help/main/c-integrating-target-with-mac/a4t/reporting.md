@@ -3,6 +3,8 @@ keywords: analytics for target；a4t；Analytics作為報表來源；Analytics
 description: 瞭解如何將Analytics用於[!DNL Target] (A4T)。 對於使用Analytics量度和受眾區段的[!DNL Target]活動，A4T提供對Analytics報表的存取權。
 title: 如何在A4T中使用報表？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: cab5dc5f-166a-468e-8382-ae734684afdd
 TQID: 'https://experienceleague.adobe.com/oYF9-9IHLmdxfWV-k3FLYd26rkXgOE9CddNTldF9TSY'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1320'
 ht-degree: 40%
@@ -39,7 +41,7 @@ ht-degree: 40%
 
 每次訪客在頁面上看到活動內容時，[!DNL Target]都會對[!DNL Analytics]發出直接的伺服器對伺服器呼叫，包括訪客看到的活動和體驗。 每次進行轉換時，[!DNL Target]也會呼叫[!DNL Analytics]。 [!DNL Analytics]將轉換新增為名為「活動轉換」的特定新[!DNL Analytics]事件，此事件會與[!DNL Analytics]收集的其他資料一起追蹤。
 
-當使用[!UICONTROL Select]作業且您對&#x200B;*加入者*&#x200B;進行排序時，則報告中只會顯示選定時段內收到加入者的體驗。
+使用[!UICONTROL Select]作業且您對&#x200B;*加入者*&#x200B;排序時，報表中只會顯示所選時段內收到加入者的體驗。
 
 >[!NOTE]
 >
@@ -62,7 +64,7 @@ ht-degree: 40%
 * [!UICONTROL 活動曝光次數] — 符合[!DNL Target]報表中的[!UICONTROL 加入者]數字。
 * [!UICONTROL 活動轉換] — 符合[!DNL Target]報告中的[!UICONTROL 自訂轉換]數字。
 
-在[!DNL Analysis Workspace]中，使用[!UICONTROL Analytics for Target]面板，以提升度和信賴度分析您的[!DNL Target]活動和體驗。 如需詳細資訊，請參閱&#x200B;*Analytics工具指南*&#x200B;中的[Analytics for Target (A4T)面板](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=zh-Hant&?lang=zh-Hant)。
+在[!DNL Analysis Workspace]中，使用[!UICONTROL Analytics for Target]面板，以提升度和信賴度分析您的[!DNL Target]活動和體驗。 如需詳細資訊，請參閱&#x200B;*Analytics工具指南*&#x200B;中的[Analytics for Target (A4T)面板](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html??lang=zh-Hant)。
 
 >[!IMPORTANT]
 >
@@ -103,14 +105,14 @@ ht-degree: 40%
 1. 按一下「**[!UICONTROL 工具]** > **[!UICONTROL 資料倉儲]**」。
 1. 在&#x200B;**[!UICONTROL 「資料倉儲要求」]**&#x200B;標籤上，填寫欄位。
 
-   如需每一個欄位的相關資訊，請參閱[資料倉儲](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html?lang=zh-Hant)中的「資料倉儲說明」。
+   如需每一個欄位的相關資訊，請參閱[資料倉儲](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html)中的「資料倉儲說明」。
 
    | 欄位 | 指示 |
    |--- |--- |
    | 請求名稱 | 指定要求的名稱。 |
    | 報告日期 | 指定時段和精度。<br>最佳做法是不要為第一個要求選擇超過一小時或一天的資料。  所要求的時段越長，資料倉儲檔案處理的時間就越長，最好一律先要求較短時段的資料，以確保檔案傳回預期的結果。 接著，前往「要求管理程式」，複製要求，再第二次要求更多資料。 此外，如果您將詳細程度切換為「無」以外的任何值，檔案大小將大幅增加。<br>![Data Warehouse](/help/main/c-reports/assets/datawarehouse.png) |
    | 可用區段 | 視需要套用區段。 |
-   | 劃分 | 選取所需的維度：「標準」是內建(OOTB)，而「自訂」包含eVar和prop。 如需訪客ID層級資訊，建議您使用「訪客ID」，而非「Experience Cloud訪客ID」。<ul><li>訪客 ID 是 Analytics 使用的最終 ID。 這會是 AID (如果客戶是舊的) 或 MID (如果客戶是新的，或已清除從 MC 訪客 ID 服務啟動以來的 Cookie)。</li><li>僅針對新的客戶，或客戶已清除從 MC 訪客服務啟動以來的 Cookie，才會設定 Experience Cloud 訪客 ID。</li></ul> |
+   | 劃分 | Select所需的維度：「標準」是內建(OOTB)，而「自訂」包含eVar和prop。 如需訪客ID層級資訊，建議您使用「訪客ID」，而非「Experience Cloud訪客ID」。<ul><li>訪客 ID 是 Analytics 使用的最終 ID。 這會是 AID (如果客戶是舊的) 或 MID (如果客戶是新的，或已清除從 MC 訪客 ID 服務啟動以來的 Cookie)。</li><li>僅針對新的客戶，或客戶已清除從 MC 訪客服務啟動以來的 Cookie，才會設定 Experience Cloud 訪客 ID。</li></ul> |
    | 量度 | 選取所需的量度。 標準是 OOTB，而「自訂」包含自訂事件。 |
    | 報表預覽 | 在排定報表之前檢閱設定。<br>![Data Warehouse 2](/help/main/c-reports/assets/datawarehouse2.png) |
    | 計劃傳送 | 輸入要傳送檔案的電子郵件地址，命名檔案，然後選取[!UICONTROL 立即傳送]。<br>注意：可在[!UICONTROL 進階傳送選項]<br>![排程傳送](/help/main/c-reports/assets/datawarehouse3.png)下透過FTP傳送檔案。 |
@@ -123,5 +125,7 @@ ht-degree: 40%
 
 如需 [!DNL Data Warehouse] 的相關資訊，請參閱 [!DNL Analytics] 說明文件中的下列連結:
 
-* [建立Data Warehouse請求](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html?lang=zh-Hant)
-* [Data Warehouse最佳作法](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html?lang=zh-Hant)
+* [建立Data Warehouse請求](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html)
+* [Data Warehouse最佳作法](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-reporting.md}}

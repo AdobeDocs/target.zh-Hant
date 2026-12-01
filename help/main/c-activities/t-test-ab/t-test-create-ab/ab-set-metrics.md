@@ -3,6 +3,8 @@ keywords: A/B; 活動量度; 量度; 設定量度; 目標量度; 活動設定; �
 description: 探索如何在A/B、體驗鎖定目標或多變數測試活動中設定量度以判斷造訪成功，包括[!UICONTROL 轉換]、[!UICONTROL 收入]和[!UICONTROL 參與]。
 title: 如何在A/B活動中設定目標量度？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 9e9e8787-c0cd-4aab-bd2d-0e9591e0a07d
 TQID: 'https://experienceleague.adobe.com/WE27AidwrwYLn-ZlnpxKNfOG2jT07iPYztdrovRl0Qk'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -38,13 +40,13 @@ ht-degree: 24%
 
 >[!NOTE]
 >
->此頁面適用於[!DNL Adobe Target]為報表來源時。 若為其他報表來源，請參閱[[!DNL Adobe Analytics] 作為 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中 [!DNL Target]&#x200B;[&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) and [!DNL Target] 報表的報表來源。
+>此頁面適用於[!DNL Adobe Target]為報表來源時。 若為其他報表來源，請參閱[[!DNL Adobe Analytics] 作為 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中 [!DNL Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) and [[!DNL Target] 報表的報表來源。
 
 ## 設定量度 {#set-a-metric}
 
 1. 在&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面的&#x200B;**[!UICONTROL 報告設定]**&#x200B;區段中，選取[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)。
 
-   **[!UICONTROL 選取量度]**&#x200B;選項會列出您可為活動選擇的成功量度。 成功量度可分為下列類別:
+   **[!UICONTROL Select量度]**&#x200B;選項會列出您可為活動選擇的成功量度。 成功量度可分為下列類別:
 
    * **[!UICONTROL 轉換]**
    * **[!UICONTROL 收入]**
@@ -89,3 +91,5 @@ ht-degree: 24%
 | `+` | 加號 |
 | `-` | 減號 |
 | `@` | 「@」符號 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

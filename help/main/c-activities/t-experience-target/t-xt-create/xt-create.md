@@ -3,6 +3,8 @@ keywords: 體驗鎖定目標； XT；建立
 description: 瞭解如何在[!DNL Adobe Target]中使用[!UICONTROL 視覺化體驗撰寫器] (VEC)來建立[!UICONTROL 體驗鎖定目標] (XT)活動。
 title: 如何建立[!UICONTROL 體驗鎖定目標]活動？
 feature: Experience Targeting
+role: User
+level: Beginner, Intermediate
 exl-id: fc7fc37f-40bf-4947-a4d0-e51fa09b6c56
 TQID: 'https://experienceleague.adobe.com/RKSF7zTO3lb4hs1VaJuTUR9v8AnOlCjHkp-whqBIcKo'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 32%
@@ -65,7 +67,7 @@ ht-degree: 32%
 
 1. （視條件而定）如果您是[!DNL Target Premium]客戶，[請選擇工作區](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)。
 
-1. 指定您的[活動URL](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-activity-url.md#ab-activity-url)，然後按一下[建立]。**&#x200B;** VEC 隨即開啟，顯示 URL 中指定的頁面。
+1. 指定您的[活動URL](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-activity-url.md#ab-activity-url)，然後按一下[建立]。**** VEC 隨即開啟，顯示 URL 中指定的頁面。
 
    如果您的帳戶[設定了預設的 URL](/help/main/administrating-target/visual-experience-composer-set-up.md)，該 URL 依預設會顯示。 您可以視需要將預設 URL 變更為其他 URL。
 
@@ -78,3 +80,5 @@ ht-degree: 32%
 1. 建立鎖定在不同對象的新體驗。 如需逐步指示，請參閱[新增體驗](/help/main/c-activities/t-experience-target/t-xt-create/xt-add-experience.md#xt-add-experience)。
 
 1. 指定活動的[目標與設定](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-create.md}}

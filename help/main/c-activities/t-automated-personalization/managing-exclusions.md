@@ -2,8 +2,10 @@
 keywords: 重複資料刪除；允許重複專案；排除重複選件；自動個人化；不允許重複選件；排除；預設內容；
 description: 管理[!UICONTROL Automated Personalization] (AP)活動中的排除專案。
 title: 如何管理[!UICONTROL Automated Personalization]活動中的排除專案？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: d9e9f2a2-5914-4b81-acae-eaf388646652
 TQID: 'https://experienceleague.adobe.com/ERpNwQPsIRBmU0vTZbGa-lYg30BYl-uJxA8UT0f6060'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '506'
 ht-degree: 4%
@@ -67,7 +69,7 @@ ht-degree: 4%
 1. 排除您不想測試的體驗。
 
    * 若要排除單一體驗，請按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmall.svg) ），然後按一下&#x200B;**[!UICONTROL 排除]**。
-   * 若要一次排除數個體驗，請選取每個體驗的核取方塊，然後按一下[排除]。**&#x200B;** 選取一或多個體驗時，會顯示&#x200B;**[!UICONTROL 排除]**&#x200B;圖示。
+   * 若要一次排除數個體驗，請選取每個體驗的核取方塊，然後按一下[排除]。**** 選取一或多個體驗時，會顯示&#x200B;**[!UICONTROL 排除]**&#x200B;圖示。
 
    ![分批排除體驗](/help/main/c-activities/t-automated-personalization/assets/exclude1.png)
 
@@ -131,3 +133,5 @@ ht-degree: 4%
 
    ![exclude_content_form_3 image](assets/exclude_content_form_3.png)
 -->
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-managing-exclusions.md}}

@@ -2,8 +2,10 @@
 keywords: 隨機森林；決策樹；ap；Automated Personalization
 description: 瞭解[!DNL Adobe Target]如何在[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 自動鎖定目標]活動中使用隨機森林演演算法。
 title: '[!DNL Target]如何使用隨機森林演演算法？'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -98,3 +100,5 @@ ht-degree: 6%
 在[!DNL Target]建立個人化模型後，您未來需要權衡活動的訪客。 您可以根據目前模型來個人化所有流量，或是透過隨機提供選件繼續向新訪客學習。 個人化演演算法永遠都應該瞭解訪客的新趨勢，同時將大部分的流量個人化。 多臂吃角子老虎機是[!DNL Target]達成此目標的方式：它可確保模型一律「花費」一小部分的流量，在整個活動期間繼續學習，並防止過度利用先前學習到的趨勢。
 
 在資料科學世界中，多臂強盜問題是探索與開發困境的經典範例，在此範例中，一組單臂強盜各自具有未知的獎勵概率。 關鍵想法是開發一種策略，使得成功機率最高的手臂得到播放，從而使獲得的總獎勵最大化。 在建立線上模型後，系統中會使用多臂吃角子老虎機進行線上評分。 此程式有助於在探索期間進行線上學習。 目前的多臂演演算法是epsilon (ε)貪婪演演算法。 在這個演演算法中，如果機率為1 - ε，則選擇最佳手臂。 在機率ε的情況下，會隨機選擇任何其他手臂。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

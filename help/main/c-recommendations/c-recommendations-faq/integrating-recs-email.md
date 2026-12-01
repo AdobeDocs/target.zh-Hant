@@ -2,8 +2,10 @@
 keywords: 電子郵件;ESP;電子郵件服務提供者;rawbox;傳送 API;僅供下載的範本;電子郵件範本;批次處理;建置時間電子郵件
 description: 瞭解如何將電子郵件與Adobe [!DNL Target Recommendations]整合，包括使用[!DNL Target]傳遞API、rawbox範本及僅供下載的範本。
 title: 如何將推薦與電子郵件整合？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
@@ -95,7 +97,7 @@ curl -X POST \
 >
 >為每個電子郵件收件者（每個API呼叫）的`sessionId`及`tntId`或`thirdPartyId`兩者之一，提供唯一值。 如果沒有這些欄位的唯一值，API回應可能會因為在單一設定檔中產生的許多事件而變得緩慢或失敗。
 
-如需詳細資訊，請參閱[傳送API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html?lang=zh-Hant){target=_blank}。
+如需詳細資訊，請參閱[傳送API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html){target=_blank}。
 
 ## 方法 2：使用 rawbox 電子郵件範本 {#rawbox}
 
@@ -188,3 +190,5 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 有了此選項，建議伺服器就無法直接追蹤建議的效能，也無法跨多個演演算法和範本組合分割流量。 同時，建議未繫結至訪客設定檔。
 
 如需下載 API 的詳細資訊，請參閱[「舊版 API > 下載」](/help/main/assets/adobe-recommendations-classic.pdf)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

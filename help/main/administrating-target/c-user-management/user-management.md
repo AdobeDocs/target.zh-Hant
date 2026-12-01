@@ -4,6 +4,7 @@ description: 瞭解如何在Adobe [!DNL Target] Standard中管理使用者，以
 title: 如何設定使用者管理？
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: 3bf0c23c-7382-43d2-af54-734221063872
 TQID: 'https://experienceleague.adobe.com/07Lay5EQLeUlmi4I5N097q936tXWXCFt7I9VZ7dfNvQ'
 product_v2:
@@ -20,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '226'
 ht-degree: 51%
@@ -54,3 +55,5 @@ ht-degree: 51%
 下圖顯示[!DNL Target Premium]帳戶的[!UICONTROL 管理]頁面：
 
 ![「管理」索引標籤](/help/main/administrating-target/assets/premium.png)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-user-management.md}}

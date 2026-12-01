@@ -3,6 +3,8 @@ keywords: 重新導向選件；建立重新導向選件；新增html選件；在
 description: 瞭解如何建立重新導向選件，以順暢地引導瀏覽器瀏覽新頁面。
 title: 如何建立重新導向選件？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 TQID: 'https://experienceleague.adobe.com/-kFkgCCbzb34aNAxW-Q1CqmyK9rETL0qVMQeEP9JtrY'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1191'
 ht-degree: 24%
@@ -130,3 +132,5 @@ ht-degree: 24%
 1. 按一下&#x200B;**[!UICONTROL 內容]**&#x200B;下拉式清單，按一下&#x200B;**[!UICONTROL 清單]**&#x200B;圖示（![清單](/help/main/assets/icons/MoreSmallList.svg) ），然後按一下&#x200B;**[!UICONTROL 變更重新導向選件]**。
 1. 從[!UICONTROL Select重新導向選件]對話方塊中Select所需的重新導向選件，然後按一下&#x200B;**[!UICONTROL 新增]**。
 1. 完成活動的設定。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

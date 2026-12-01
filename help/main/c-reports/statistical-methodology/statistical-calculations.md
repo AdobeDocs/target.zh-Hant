@@ -3,6 +3,8 @@ keywords: 報表；統計方法；統計計算；統計；平均值；轉換率�
 description: 瞭解在[!DNL Adobe Target]中的手動[!UICONTROL A/B測試]活動中使用的統計計算。
 title: 如何瞭解[!UICONTROL A/B測試]活動中使用的統計計算？
 feature: Reports
+role: User
+level: Experienced
 exl-id: 5f7377b9-0567-4b6f-8968-4696b2088d0a
 TQID: 'https://experienceleague.adobe.com/LEFFg6KjhxYM0jMRGOPcHwLzZ07SOBh-Faf3JK3Pfn4'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e62cab5f2a4ac7d18bdb6847784a06b37513624a
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1506'
 ht-degree: 1%
@@ -59,7 +61,7 @@ ht-degree: 1%
   * 如果使用&#x200B;**[!UICONTROL 造訪]**&#x200B;做為計數方法，則每個單位都是定義為在[!DNL Target]工作階段期間體驗中唯一參與者的唯一造訪（具有唯一的`sessionId`）。 當`sessionId`變更時，或訪客達到轉換步驟時，即會計為新造訪。
   * 如果使用&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;做為計數方法，則每個單位都是定義為每次訪客載入活動任何頁面時的唯一曝光次數。
 
-### 平均/[!UICONTROL 轉換率]的信賴區間
+### 平均]/[!UICONTROL 轉換率]的[!UICONTROL 信賴區間
 
 轉換率的信賴區間在直覺上定義為與基礎資料一致的可能轉換率範圍。
 
@@ -113,7 +115,7 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 
 <p style="text-align:center;"><img width="40%" src="img/lift_CI.png"></p>
 
-此計算使用「差異」方法，本檔案將詳細說明[&#128279;](/help/main/assets/confidence_interval_lift.pdf)
+此計算使用「差異」方法，本檔案將詳細說明[](/help/main/assets/confidence_interval_lift.pdf)
 
 ### [!UICONTROL 信賴度]
 
@@ -182,3 +184,5 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 [下載的 CSV 報表](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)只包含原始資料，不含計算度量，例如每次造訪帶來的收入、提升度或用於 A/B 測試的信賴度。
 
 若要計算這些統計數量，請下載[!DNL Target] [完整可信度電腦](/help/main/assets/complete_confidence_calculator.xlsx) Excel檔案來輸入活動的值。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-statistical-methodology-statistical-calculations.md}}

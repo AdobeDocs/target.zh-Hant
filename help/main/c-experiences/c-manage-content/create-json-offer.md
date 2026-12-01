@@ -3,6 +3,8 @@ keywords: json選件；建立json選件
 description: 瞭解如何建立JSON選件以用於[!UICONTROL 表單式體驗撰寫器]。
 title: 如何建立JSON選件？
 feature: Experiences and Offers
+role: User, Developer
+level: Experienced
 exl-id: 793665a4-4cd6-458f-8225-ba23e503a115
 TQID: 'https://experienceleague.adobe.com/BI7N44iK4Ce2xOiz1vgh4O9efGZFAvK83RsL1368ItU'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '506'
 ht-degree: 23%
@@ -44,7 +46,7 @@ JSON選件可用於表單式活動，以啟用需要[!DNL Target]決策才能以
 
 * JSON選件目前僅適用於[!UICONTROL A/B測試]、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 體驗鎖定目標] (XT)活動。
 * JSON選件只能用於[表單式活動](/help/main/c-experiences/form-experience-composer.md)。
-* 使用[伺服器端API和Mobile Node.js、Java、.NET及Python SDK](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/server-side/server-side-overview){target=_blank}時，可以直接擷取JSON選件。
+* 使用[伺服器端API和Mobile Node.js、Java、.NET及Python SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}時，可以直接擷取JSON選件。
 * 在瀏覽器中，只能透過at.js 1.2.3 （或更新版本）及使用[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank} （使用`setJson`動作來篩選動作）來擷取JSON選件。
 * JSON 產品建議是以原生 JSON 物件提供，而不是字串。 這些物件的取用者不再需要將物件當作字串來處理，再轉換成 JSON 物件。
 * 不同於其他產品建議 (例如 HTML 產品建議)，JSON 產品建議不會自動套用，因為 JSON 產品建議不是視覺化產品建議。 開發人員必須撰寫程式碼，才能使用[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}明確取得選件。
@@ -147,3 +149,5 @@ Real-time CDP設定檔屬性可與[!DNL Target]共用，以用於HTML和JSON選�
 ## 依JSON選件型別篩選選件 {#section_52533555BCE6420C8A95EB4EB8907BDE}
 
 您可以按一下&#x200B;**[!UICONTROL 顯示篩選器]**&#x200B;圖示（![顯示篩選器圖示](/help/main/assets/icons/Filter.svg)），然後選取&#x200B;**[!UICONTROL JSON選件]**&#x200B;核取方塊，依JSON選件型別來篩選[!UICONTROL 選件]資料庫。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-json-offer.md}}

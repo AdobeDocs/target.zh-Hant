@@ -3,6 +3,8 @@ keywords: 活動url；url；不同的url
 description: 探索如何在A/B、體驗鎖定目標或多變數測試活動中設定[!UICONTROL 活動URL]，以定義測試頁面並確保精確的測試設計。
 title: A/B、體驗鎖定目標或多變數測試活動中的活動URL為何？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -39,9 +41,9 @@ ht-degree: 25%
 
 >[!NOTE]
 >
->[!DNL Target]不會區分URL通訊協定（[!DNL https]和[!DNL http]）。 因此，[!DNL `http://www.adobe.com/tw`]和[!DNL `https://www.adobe.com/tw`]都相符。
+>[!DNL Target]不會區分URL通訊協定（[!DNL https]和[!DNL http]）。 因此，[!DNL `http://www.adobe.com`]和[!DNL `https://www.adobe.com`]都相符。
 
-如果您指定的網站URL不包括[!DNL Target] [at.js JavaScript資料庫或 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=zh-Hant){target=_blank}，則無法選取頁面元素。
+如果您指定的網站URL不包括[!DNL Target] [at.js JavaScript資料庫或 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}，則無法選取頁面元素。
 
 ## 顯示其他頁面 {#different-page}
 
@@ -76,3 +78,5 @@ ht-degree: 25%
 * 自訂
 
 其他規則可以用AND或OR聯結到活動URL。 您新增的所有規則會使用「與」彼此進行評估。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

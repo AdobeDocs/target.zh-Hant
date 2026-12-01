@@ -2,8 +2,10 @@
 keywords: 自動鎖定目標；鎖定目標；流量分配；常見問題；faq；疑難排解；疑難排解
 description: 瞭解[!UICONTROL 自動鎖定目標]活動如何根據客戶設定檔和類似訪客的行為，提供每位訪客量身打造的最佳體驗。
 title: 什麼是[!UICONTROL 自動鎖定目標]活動？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 59ca30dc-45a0-4129-b832-84e1132d3b69
 TQID: 'https://experienceleague.adobe.com/uKmfIlOcT-tZgOjuvERXuif-Y5-2Jw3prtPbuBjv1is'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -168,3 +170,5 @@ A/B活動流程中的此選項可讓您使用機器學習，根據市場行銷�
 **[!UICONTROL 自動鎖定目標]**&#x200B;也提供廣泛的線上測試架構。 多臂吃角子老虎機是大型線上測試架構的一部分，可讓[!DNL Adobe]位資料科學家和研究人員瞭解其在真實世界狀況中持續改善的好處。 未來，此測試台將允許[!DNL Adobe]向精通資料的使用者端開啟其機器學習平台，以便他們能夠引進自己的模型來擴充[!DNL Target]模型。
 
 如需有關報告的詳細資訊，請參閱[報告和自動鎖定目標](/help/main/c-activities/auto-target/reporting-and-auto-target.md)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

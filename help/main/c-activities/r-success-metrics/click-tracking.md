@@ -3,6 +3,8 @@ keywords: 點擊追蹤; 追蹤點擊; 點擊; AppMeasurement
 description: 瞭解[!DNL Adobe Target]如何讓您追蹤任何元素上的點選做為成功量度。
 title: 什麼是點選追蹤？
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 40%
@@ -150,4 +152,6 @@ ht-degree: 40%
 * 瞭解並建置&#x200B;**[!UICONTROL 轉換]**、**[!UICONTROL 收入]**&#x200B;和&#x200B;**[!UICONTROL 參與]**&#x200B;量度
 * 建置點擊追蹤量度
 
->[!VIDEO](https://video.tv.adobe.com/v/3507824?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

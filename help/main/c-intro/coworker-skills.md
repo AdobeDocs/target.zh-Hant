@@ -3,10 +3,12 @@ keywords: Adobe Target；同事；AI；技能；實驗；建議
 title: Adobe Target的同事技能
 description: 瞭解Adobe Target可用的同事技能，包括活動探索、測試建立、分析、對象構成和建議疑難排解。
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -25,7 +27,7 @@ ht-degree: 2%
 [!DNL Adobe Target] MCP工具與同事分別記錄，並提供不同的功能：
 
 * [目標MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md)會記錄直接MCP伺服器公開的個別工具，包括其支援的活動型別、引數、許可權以及讀取或寫入範圍。
-* [Co-worker](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)提供獨立的自然語言協調層，可以結合功能並套用其他工作流程。
+* [Co-worker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)提供獨立的自然語言協調層，可以結合功能並套用其他工作流程。
 
 下表為相關功能的高階比較。
 
@@ -212,3 +214,5 @@ ht-degree: 2%
 * 「傳送或設定問題是否會影響我的建議？」
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

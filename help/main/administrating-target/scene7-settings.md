@@ -6,6 +6,7 @@ short-description: 在「管理」中設定Scene7設定，以啟用VEC和表單�
 title: 如何設定 Dynamic Media Classic (Scene7) 整合？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 315670ca-a4d1-4808-b3ec-f2ac195c281a
 TQID: 'https://experienceleague.adobe.com/LKbjwlGIxrgaU-2i6Ddn1wi-VjsSmpQPAxYkFHRNOYQ'
 product_v2:
@@ -28,7 +29,7 @@ topic_v2:
     internal-label: Digital asset management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '541'
 ht-degree: 5%
@@ -89,3 +90,5 @@ Adobe不再為新[!DNL Target]客戶或新使用者提供受限制使用、免�
    ![Scene7設定欄位](/help/main/administrating-target/assets/scene7-1.png)
 
 1. 按一下&#x200B;**[!UICONTROL 「提交」]**。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-scene7-settings.md}}

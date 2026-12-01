@@ -3,6 +3,8 @@ keywords: faq;常見問題集;analytics for target;a4t;佈建;adobe Experience C
 description: 尋找經常詢問關於為[!DNL Target] (A4T)布建Analytics （可讓您為[!DNL Target]活動使用Analytics報表）問題的回答。
 title: 我可以在哪裡找到A4T初始布建的資訊？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%
@@ -82,3 +84,5 @@ ht-degree: 57%
 請參閱「為什麼我的報表套裝未載入」? above. 此問題的根本原因是相同的。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-initial-provisioning.md}}

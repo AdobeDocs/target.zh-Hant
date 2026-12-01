@@ -3,6 +3,8 @@ keywords: 偵錯 mbox;疑難排解 mbox;mbox 問題;閃現;mboxDebug;mboxTrace;�
 description: 尋找建議來幫助解決如果頁面未顯示預期內容的問題。 學習如何在 Adobe Target 中偵錯內容傳送。
 title: 如何疑難排解內容傳送問題？
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -67,7 +69,7 @@ mboxTrace和mboxDebug會公開促銷活動資料和設定檔資料給外部對�
 擷取授權權杖：
 
 1. 存取&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 實作]**。
-1. 在[偵錯工具]區段中，按一下[產生]新驗證Token **。**
+1. 在[偵錯工具]區段中，按一下[產生]新驗證Token ]**。**[!UICONTROL 
 
    ![產生新驗證權杖](/help/main/c-implementing-target/c-considerations-before-you-implement-target/c-methods-to-get-data-into-target/assets/debugger-auth-token.png)
 
@@ -134,7 +136,7 @@ mboxTrace 不會影響您網站的正常功能和外觀。 訪客會看到您的
 
 Adobe Experience Cloud Debugger可協助您瞭解[!DNL Target]實作。 您可以檢視程式庫組態、確認已正確傳遞自訂引數、開啟主控台記錄，以及停用所有[!DNL Target]要求。 在Experience Cloud中驗證之後，您可以使用mboxTrace來檢查您的活動和對象資格以及訪客設定檔。
 
-如需詳細資訊，請參閱本頁結尾的[訓練影片](#training-videos)和使用Adobe Experience Cloud Debugger偵錯at.js [&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}。
+如需詳細資訊，請參閱本頁結尾的[訓練影片](#training-videos)和使用Adobe Experience Cloud Debugger偵錯at.js ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}。[
 
 ## 常見問題 {#common-problems}
 
@@ -233,7 +235,7 @@ Adobe Experience Cloud Debugger可協助您瞭解[!DNL Target]實作。 您可�
 
   +++ 檢視範本規則設定
 
-  在此案例中，URL為`https://shopping.mycart.com?type=Summers%20Offers`，而其他範本規則指定具有&#x200B;**[!UICONTROL type]** > **[!UICONTROL 的**&#x200B;[!UICONTROL &#x200B;查詢&#x200B;]&#x200B;**為（區分大小寫）]** > type=Summers%20Offers，以OR運運算元分隔：
+  在此案例中，URL為`https://shopping.mycart.com?type=Summers%20Offers`，而其他範本規則指定具有&#x200B;**[!UICONTROL type]** > **[!UICONTROL 的**[!UICONTROL &#x200B;查詢&#x200B;]**為（區分大小寫）]** > type=Summers%20Offers，以OR運運算元分隔：
 
   ![範本規則利用 URL 的特定部分](assets/option3.png)
 
@@ -267,3 +269,5 @@ adobe.target.trackEvent({
 ### Mbox 追蹤![教學課程徽章](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

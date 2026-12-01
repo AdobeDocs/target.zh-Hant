@@ -2,8 +2,10 @@
 keywords: 疑難排解;常見問答;FAQ;FAQs;推薦;特殊字元;屬性加權;內容相似度
 description: 檢視有關[!DNL Target Recommendations]活動的常見問答清單。
 title: 哪裡可以找到有關[!DNL Recommendations]的問答？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -156,7 +158,7 @@ ht-degree: 10%
 
 可用的條件取決於目前類別。 建立建議選件時，演演算法選擇器會根據類別ID顯示條件。 如果套用條件的位置不含類別ID，則某些條件不會出現在演演算法選擇器中。 如果使用mbox中存在類別ID的位置，則條件選擇器包含所有適用的條件。
 
-[!DNL Target]的[篩選不相容的條件](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}設定可控制演演算法選擇器的智慧型篩選。 若要存取&#x200B;**[!UICONTROL 篩選不相容的條件]**&#x200B;設定，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 建議]**。
+[!DNL Target]的[篩選不相容的條件](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}設定可控制演演算法選擇器的智慧型篩選。 若要存取&#x200B;**[!UICONTROL 篩選不相容的條件]**&#x200B;設定，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 建議]**。
 
 ![含有篩選不相容條件選項的Recommendations設定頁面反白顯示](assets/recs_settings_filter.png)
 
@@ -250,7 +252,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 +++ 在[!DNL Adobe Recommendations Classic]中建立的演演算法是否可用於[!DNL Recommendations Premium]？
 
-[!DNL Recommendations Premium] 不支援在 [!DNL Recommendations Classic] 中建立的演算法。 舊版演演算法可能可在[!DNL Target Premium]中使用，但在[!DNL Target Premium] UI中停用或刪除活動時，可能會產生同步問題。 如需這兩個解決方案之間差異的詳細資訊，請參閱 [!DNL Target Premium]&#x200B;[&#128279;](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[!DNL Recommendations Classic] 與 [!DNL Recommendations] 活動。
+[!DNL Recommendations Premium] 不支援在 [!DNL Recommendations Classic] 中建立的演算法。 舊版演演算法可能可在[!DNL Target Premium]中使用，但在[!DNL Target Premium] UI中停用或刪除活動時，可能會產生同步問題。 如需這兩個解決方案之間差異的詳細資訊，請參閱 [!DNL Target Premium]](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[[!DNL Recommendations Classic] 與 [!DNL Recommendations] 活動。
 
 +++
 
@@ -355,3 +357,5 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 * 若60天內未經由動態消息或API收到更新，過期的實體即會確實過期。 不過，到期的實體不會在到期後從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 透過摘要或API刪除的實體目前也不會從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 (IRI-857)
 * A/B和體驗鎖定目標活動中的[!DNL Recommendations]選件沒有顯示[!DNL Recommendations]匣的視覺預覽。 (TGT-33426)
 * 條件清單（卡片）檢視中顯示的自訂條件摘要狀態每十分鐘會重新整理一次，在少數情況下，可能會過時超過十分鐘。 自訂條件編輯檢視中顯示的狀態會即時擷取，且隨時保持在最新狀態。 (TGT-35896 和 TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

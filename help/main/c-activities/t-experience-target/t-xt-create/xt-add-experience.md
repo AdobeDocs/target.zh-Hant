@@ -3,6 +3,8 @@ keywords: 建立體驗; 體驗建立; 優先順序; 客群; 體驗; 可視化體
 description: 瞭解如何使用[!DNL Adobe Target] [!UICONTROL 視覺化體驗撰寫器] (VEC)來建立和編輯[!UICONTROL 體驗鎖定目標] (XT)活動之頁面上的體驗。
 title: 如何在[!UICONTROL 體驗鎖定目標]活動中建立體驗？
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: ec3fcd93-5557-4f69-8f9c-4d00569188ad
 TQID: 'https://experienceleague.adobe.com/neRp-1hK4qnksT5dJA-A3HD-ShbbpuL2bjkB4He8qPQ'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -44,7 +46,7 @@ ht-degree: 16%
 
 ![所有訪客客群](/help/main/c-activities/t-experience-target/t-xt-create/assets/all-visitors-new.png)
 
-1. 選取您要變更的元素，並進行所需的變更。 您所做的任何變更現在都會套用至&#x200B;**[!UICONTROL 體驗A]**。
+1. Select您要變更的元素，並進行所需的變更。 您所做的任何變更現在都會套用至&#x200B;**[!UICONTROL 體驗A]**。
 
    當您將滑鼠停留在頁面上的元素上時，這些元素會反白顯示。 任何強調顯示的元素可以使用 VEC 加以更改。 如需可以在元素上執行以變更體驗的動作清單，請參閱[可視化體驗撰寫器選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。
 
@@ -123,3 +125,5 @@ ht-degree: 16%
 * 變更頁面的配置
 
 >[!VIDEO](https://video.tv.adobe.com/v/17399)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-add-experience.md}}

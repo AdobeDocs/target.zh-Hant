@@ -3,6 +3,8 @@ keywords: 回應式;行動檢視區;檢視區;裝置;行動;回應式網頁設�
 description: 行動檢視區可協助您檢視Adobe [!DNL Target]活動在各種大小的Screens上的面貌。 尋找常用裝置檢視區大小和解析度清單。
 title: 如何將行動檢視區用於回應式體驗？
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -163,4 +165,6 @@ ht-degree: 19%
 
 此影片包含設定行動檢視區的相關資訊，從影片中的4:40處開始。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507634?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

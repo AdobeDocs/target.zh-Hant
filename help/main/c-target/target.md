@@ -3,6 +3,8 @@ keywords: 鎖定目標；對象
 description: 瞭解如何使用[!DNL Adobe Target]中的對象來將不同的內容和體驗鎖定在特定對象，以最佳化您的網站行銷工作。
 title: 如何使用[!UICONTROL 對象]將不同的內容鎖定在特定區段？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 5c52ddf1-11e1-4b99-9f74-1af03190136a
 TQID: https://experienceleague.adobe.com/SWnY6R7U3OXq9cVN5CHruKswSDX-z6fX51QSmBIfWDw
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
@@ -46,4 +48,6 @@ ht-degree: 38%
 * 選取您的流量分配方法
 * 在不同體驗之間分配流量
 
->[!VIDEO](https://video.tv.adobe.com/v/3507598?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

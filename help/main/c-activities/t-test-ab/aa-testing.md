@@ -3,6 +3,8 @@ keywords: a/b；a/a；aa；
 description: 瞭解A/A測試是什麼、為何要執行A/A測試、應執行測試多久以及如何解讀結果。
 title: 什麼是A/A測試？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%
@@ -83,3 +85,5 @@ A/A和A/B測試中常用的顯著水準是5%，這對應至95%的信賴水準（
 
 * [A/B 測試該執行多久？](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [十個常見的A/B陷阱和避免方法](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

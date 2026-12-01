@@ -2,9 +2,10 @@
 keywords: 工作區；管理屬性；許可權；產品設定；產品設定檔；角色；專案；觀察者；編輯器；核准者；發佈者
 description: 瞭解如何建立個別的工作區（產品設定檔），然後為使用者指派個別頁面、屬性或網站的不同角色和許可權。
 title: 什麼是企業使用者許可權？如何使用？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: 838abe87-dba7-4274-97b4-31a7905846dc
 TQID: https://experienceleague.adobe.com/-BGfedOu33CmhLMoKT543SebVtnp-H3DiWhmwO9OkCw
 product_v2:
@@ -46,7 +47,7 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '3255'
 ht-degree: 48%
@@ -311,9 +312,9 @@ Web 屬性是一組規則加上一個內嵌代碼。 Web 屬性可以是一或�
 
    ![更多動作>移動](/help/main/administrating-target/c-user-management/property-channel/assets/move-audience.png)
 
-1. 從&#x200B;**[!UICONTROL Workspace]**&#x200B;下拉式清單中選取所需的工作區，然後按一下&#x200B;**[!UICONTROL 移動]**。
+1. 從&#x200B;**[!UICONTROL Workspace]**&#x200B;下拉式清單中Select所需的工作區，然後按一下&#x200B;**[!UICONTROL 移動]**。
 
-   ![選取要移至新工作區的所需對象](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
+   ![要移至新工作區的Select所需對象](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-move.png)
 
 >[!NOTE]
 >
@@ -365,3 +366,5 @@ Web 屬性是一組規則加上一個內嵌代碼。 Web 屬性可以是一或�
 >[!DNL Target] [!UICONTROL 管理]功能表UI （先前稱為[!UICONTROL 安裝程式]）已經過重新設計，可提供改良的效能、縮短發布新功能所需的維護時間，並改善整個產品的使用者體驗。 下列影片中的資訊正確；不過，選項的位置可能稍有不同。
 
 >[!VIDEO](https://video.tv.adobe.com/v/23643/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-property-channel.md}}

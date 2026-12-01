@@ -2,8 +2,10 @@
 keywords: 推薦;推薦演算法;推薦活動;推薦經典版
 description: 檢閱資訊，以協助您瞭解舊Recommendations Classic與[!DNL Target] Premium中的Recommendations活動之間的差異。
 title: Recommendations Classic與[!DNL Target] Premium中的Recommendations之間有何差異？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 07548155-9548-4870-b886-6cb4ff37a0bd
 TQID: 'https://experienceleague.adobe.com/EoTkyY0kOwRKT52WIwOuTCoUziIJOnNtTo6llsTNpsM'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -89,3 +91,4 @@ ht-degree: 19%
 
 在[!DNL Target]中，[!DNL Recommendations]提供改良的報告，這些報告利用[!DNL Target]和[!DNL Experience Cloud]的功能。 報表不會只顯示[!DNL Recommendations]提供的提升度來對照沒有這些提升度的結果，而是顯示有關[!DNL Recommendations]活動的完整資訊。
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

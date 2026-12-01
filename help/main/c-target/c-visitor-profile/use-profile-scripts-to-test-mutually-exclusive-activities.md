@@ -1,8 +1,10 @@
 ---
 keywords: 設定檔指令碼；設定檔指令碼屬性；互斥活動
-description: 瞭解如何使用設定檔屬性來設定Adobe [!DNL Target] 中的測試，這些測試會比較多個活動但不讓相同的訪客參與每個活動。
+description: 瞭解如何使用設定檔屬性在Adobe [!DNL Target]中設定測試，以比較多個活動但不讓相同的訪客參與每個活動。
 title: 我可以使用個人資料指令碼來測試互斥活動嗎？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 708
+source-wordcount: '709'
 ht-degree: 74%
-
 ---
-
 # 使用用來測試互斥活動的輪廓指令碼
 
 您可以在[!DNL Adobe Target]中使用設定檔屬性來設定比較兩個或多個活動的測試，但不讓相同的訪客參與每個活動。
@@ -108,3 +108,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

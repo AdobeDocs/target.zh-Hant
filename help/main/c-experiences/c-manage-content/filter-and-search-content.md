@@ -3,6 +3,8 @@ keywords: 內容資料庫；資產；搜尋；篩選器
 description: 探索如何在[!UICONTROL 選件]資料庫中搜尋程式碼和影像選件。
 title: 如何搜尋優惠資料庫中的內容？
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 TQID: 'https://experienceleague.adobe.com/xtTQAyp8W-kfGyICiennKS-122Ltte2bZr-i0o7nkYw'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '281'
 ht-degree: 0%
@@ -61,3 +63,5 @@ ht-degree: 0%
    * **[!UICONTROL 使用分數]**： [!UICONTROL 最小值]到[!UICONTROL 最大值]。
    * **[!UICONTROL 曝光分數]**： [!UICONTROL 最小值]到[!UICONTROL 最大值]。
    * **[!UICONTROL 按一下分數]**： [!UICONTROL 最小值]至[!UICONTROL 最大值]。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

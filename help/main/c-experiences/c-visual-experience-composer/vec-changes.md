@@ -3,6 +3,8 @@ keywords: 視覺化體驗撰寫器； VEC； WYSIWYG
 description: 瞭解Adobe Target 25.2.1版（2025年2月17日）中視覺化體驗撰寫器(VEC)所推出的變更。
 title: 新的視覺化體驗撰寫器(VEC)引進了哪些變更？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -31,7 +33,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->更新的[!UICONTROL 視覺化體驗撰寫器]需要[!DNL Chrome Web Store]中可用的[!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
+>更新的[!UICONTROL 視覺化體驗撰寫器]需要[!DNL Chrome Web Store]中可用的[!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper ]**擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
 
 VEC會在建立活動或編輯現有活動時顯示。
 
@@ -140,3 +142,5 @@ VEC中的![復原圖示](/help/main/c-experiences/c-visual-experience-composer/a
 * [[!UICONTROL 視覺化體驗撰寫器]選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：說明VEC UI及其選項。
 
 * [[!DNL Target] UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)：解決有關新[!DNL Target] UI和[!UICONTROL Visual Experience Composer] (VEC)的常見問題，包括導覽變更、功能位置以及暫時性UI版本切換的淘汰。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

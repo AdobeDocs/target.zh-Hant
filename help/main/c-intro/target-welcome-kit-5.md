@@ -3,6 +3,8 @@ keywords: 歡迎套件;target 歡迎套件;介紹;簡介;開始
 description: 我可以從哪裡找到使用 Adobe Target 進行測試和個人化活動的概念和靈感？
 title: 我可以從哪裡找到測試和個人化工作的靈感？
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%
@@ -96,3 +98,5 @@ ht-degree: 91%
 * 最低結果信賴等級：執行測試活動，直到結果達到至少 90% 的信賴。
 * 每個體驗的最低轉換率：執行測試活動，直到每個體驗至少有 500 個轉換。
 * 結果的一致性：在 [!DNL Target] 的圖形檢視中檢視結果，以確認結果一致且穩定。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

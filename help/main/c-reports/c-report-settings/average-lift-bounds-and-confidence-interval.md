@@ -3,6 +3,8 @@ keywords: Target;報表;報表設定;環境;提升度;提升度界限;變異數;
 description: 瞭解如何解譯Adobe [!DNL Target]報表（包含資料點和視覺效果表示），協助您瞭解活動的提升度界限和信賴水準。
 title: 如何檢視平均提升度、提升度界限和信賴區間？
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -21,7 +23,7 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->此功能僅在[!UICONTROL 表格]檢視中檢視報表時可用。 此功能無法供以[&#x200B; Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 的活動使用。
+>此功能僅在[!UICONTROL 表格]檢視中檢視報表時可用。 此功能無法供以[ Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 的活動使用。
 
 ## 解讀資料 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
@@ -53,7 +55,7 @@ ht-degree: 59%
 
 ## 瞭解如何決定提升度的信賴區間 {#pdf}
 
-如需詳細資訊，請下載提升度pdf檔案[&#128279;](/help/main/assets/confidence_interval_lift.pdf)的信賴區間。
+如需詳細資訊，請下載提升度pdf檔案](/help/main/assets/confidence_interval_lift.pdf)的[信賴區間。
 
 ## 如何計算提升度界限？ {#section_1D360781D972483693680BE0F07AEAD1}
 
@@ -121,3 +123,5 @@ ht-degree: 59%
 
 * 在任何活動中，當造訪或訪客總數少於 30 時。
 * 針對[!UICONTROL 自動分配]活動，在單一體驗達到60%信賴度之前，不會顯示提升度界限。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

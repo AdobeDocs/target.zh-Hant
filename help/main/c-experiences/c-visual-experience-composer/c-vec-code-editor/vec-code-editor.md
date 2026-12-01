@@ -3,6 +3,8 @@ keywords: CSS 選取器; 自訂程式碼; 程式碼編輯器; Mobile Web Experie
 description: 瞭解如何使用Adobe [!DNL Target]中的修改面板來檢視頁面修改及新增其他修改（CSS選取器、Mbox和自訂程式碼）。
 title: 我可以修改我的頁面嗎？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -84,7 +86,7 @@ ht-degree: 22%
    |--- |--- |
    | CSS 選擇器 | 在&#x200B;**[!UICONTROL CSS元素選取器]**&#x200B;方塊中，指定要修改的CSS元素，選取動作型別（**[!UICONTROL 設定內容]**&#x200B;或&#x200B;**[!UICONTROL 設定屬性]**），然後填寫必要的資訊和需要的內容。 |
    | mbox | 指定mbox名稱和所需內容。 |
-   | 自訂程式碼 | 指定選擇性名稱，視需要選取或取消選取`<HEAD>`區段&#x200B;**中的**&#x200B;新增程式碼核取方塊，然後新增自訂程式碼。 如需詳細資訊，請參閱[自訂程式碼](#custom-code)。 |
+   | 自訂程式碼 | 指定選擇性名稱，視需要選取或取消選取`<HEAD>`區段&#x200B;]**中的**[!UICONTROL &#x200B;新增程式碼核取方塊，然後新增自訂程式碼。 如需詳細資訊，請參閱[自訂程式碼](#custom-code)。 |
 
    >[!NOTE]
    >
@@ -295,3 +297,5 @@ ht-degree: 22%
 [!DNL Target]不再支援Internet Explorer 8。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-vec-code-editor.md}}

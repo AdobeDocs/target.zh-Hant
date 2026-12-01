@@ -3,8 +3,10 @@ keywords: AI深入分析；Experimentation Accelerator；商機；活動概覽
 description: 瞭解如何在Adobe Target活動概觀中使用AI產生的深入分析和來自Experimentation Accelerator的最佳化機會。
 title: 活動概觀中的AI深入分析
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -73,7 +75,7 @@ ht-degree: 35%
 
 1. 在[!DNL Adobe Target]中開啟您的活動。
 
-1. 選取&#x200B;**[!UICONTROL AI深入分析]**&#x200B;功能表以開啟設定面板。
+1. Select **[!UICONTROL AI Insights]**&#x200B;功能表以開啟設定面板。
 
 1. 按一下![](assets/do-not-localize/Smock_Edit_18_N.svg)為您的實驗建立假設。
 
@@ -90,7 +92,7 @@ ht-degree: 35%
 
    ![](assets/ai-insights-1.png)
 
-1. 選取&#x200B;**[!UICONTROL 上傳影像]**&#x200B;以從您每個體驗的本機檔案上傳偏好的熒幕擷取畫面。
+1. Select **[!UICONTROL 上傳影像]**&#x200B;以從您每個體驗的本機檔案上傳偏好的熒幕擷取畫面。
 
    ![](assets/ai-insights-2.png)
 
@@ -132,7 +134,7 @@ ht-degree: 35%
 
    ![](assets/ai-insights-5.png)
 
-1. 選取商機，以開啟「商機詳細資料」視窗，其中概述特定體驗或變數。 此檢視包括：
+1. Select可讓您開啟Opportunity Details視窗，該視窗會概述特定體驗或變數。 此檢視包括：
 
    * 用來產生商機的目前體驗影像。
 
@@ -142,3 +144,4 @@ ht-degree: 35%
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

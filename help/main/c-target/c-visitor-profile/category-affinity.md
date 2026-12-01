@@ -1,8 +1,10 @@
 ---
 keywords: 相關性;類別相關性
-description: 瞭解 [!DNL Adobe Target] 中的類別相關性，該相關性可自動擷取使用者造訪的類別，然後計算使用者與此類別的相似性，以便進行定位與細分。
+description: 瞭解[!DNL Adobe Target]中的類別相關性，其會自動擷取使用者造訪的類別，然後計算使用者與此類別的相似性，以便進行定位與細分。
 title: 什麼是類別相關性？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # 類別親和性
 
 [!DNL Adobe Target]中的類別相關性功能會自動擷取使用者造訪您網站上的類別，然後計算每個類別的使用者相關性，以便進行定位與劃分。 類別相關性有助於確保內容可定位給最有可能對該資訊採取行動的訪客。
@@ -35,7 +35,7 @@ ht-degree: 57%
 
 根據頻率和最近一次訪客查看您的產品類別，記錄類別相似性 (如果有)。 類別相關性可用來鎖定活動的目標族群。
 
-您可以在設定檔指令碼中使用`user.categoryAffinities[]`來傳回訪客已填入的相似性陣列。 如需詳細資訊，請參閱設定檔屬性[&#128279;](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中物件與方法下的user.categoryAffinities。
+您可以在設定檔指令碼中使用`user.categoryAffinities[]`來傳回訪客已填入的相似性陣列。 如需詳細資訊，請參閱設定檔屬性](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中物件與方法下的[user.categoryAffinities。
 
 >[!IMPORTANT]
 >
@@ -153,3 +153,5 @@ ht-degree: 57%
 ### 在活動中使用類別相關性對象 {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 您可以在任何活動中使用類別相關性對象。 在三步驟引導式工作流程期間，在[!UICONTROL 目標]步驟上，選擇所需的對象。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

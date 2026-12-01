@@ -2,8 +2,10 @@
 keywords: 條件序列；多個條件；演演算法；條件；建議條件；序列；限制傳回的專案數；位置層級控制；位置
 description: 瞭解如何設定最多五個條件的順序，以更能掌控建議活動中出現的專案。
 title: 如何在Recommendations中建立條件序列？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 5366c86c-7685-478b-a621-9b3f24296ab7
 TQID: 'https://experienceleague.adobe.com/dxO5cKxesTxgzZyfcvydQUlSq4TAgFN0ztT5VIe1WKU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 8%
@@ -52,7 +54,7 @@ ht-degree: 8%
 
 條件序列是從&#x200B;**[!UICONTROL 建立條件序列]**&#x200B;畫面建立的。 有多種方式可以存取此畫面。 部分熒幕選項會依到達熒幕的方式而有所不同。
 
-* 在&#x200B;**[!UICONTROL 「Recommendations」]**>**[!UICONTROL 「條件」]**&#x200B;資料庫畫面上，按一下&#x200B;**[!UICONTROL 「建立條件」**&#x200B;[!UICONTROL >]&#x200B;**「建立條件順序」]**。 在此建立的條件會自動可供所有&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動使用。
+* 在&#x200B;**[!UICONTROL 「Recommendations」]**>**[!UICONTROL 「條件」]**&#x200B;資料庫畫面上，按一下&#x200B;**[!UICONTROL 「建立條件」**[!UICONTROL >]**「建立條件順序」]**。 在此建立的條件會自動可供所有&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動使用。
 * 建立&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動時，從&#x200B;**[!UICONTROL Select Criteria]**&#x200B;畫面，按一下&#x200B;**[!UICONTROL 新建]** > **[!UICONTROL 建立條件順序]**。 可以儲存新的條件序列以搭配其他&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動使用。
 * 編輯&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動時，請按一下頁面上的&#x200B;**[!UICONTROL Recommendations位置]**&#x200B;方塊，然後選取&#x200B;**[!UICONTROL 變更條件]**。 在&#x200B;**[!UICONTROL 「選取條件」]**&#x200B;畫面上，按一下&#x200B;**[!UICONTROL 「新建」]**>**[!UICONTROL 「建立條件順序」]**。 可以儲存新條件以搭配其他&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動使用。
 
@@ -103,3 +105,5 @@ ht-degree: 8%
 條件序列會顯示在&#x200B;**[!UICONTROL 條件]**&#x200B;清單中。
 
 如需有關建議邏輯選項的詳細資訊，請參閱[開始使用條件](/help/main/c-recommendations/c-algorithms/algorithms.md)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

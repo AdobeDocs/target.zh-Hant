@@ -3,6 +3,8 @@ keywords: 流量估算；流量估算；估算；流量；可信度；統計檢�
 description: 瞭解如何使用流量估算程式，讓您知道您的[!DNL Adobe Target] [!UICONTROL 多變數測試]活動是否有足夠的流量可以成功。
 title: '[!UICONTROL 多變數測試] (MVT)活動需要多少流量？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 2b32f4a7-b9b4-40bf-a17b-88225bc88787
 TQID: 'https://experienceleague.adobe.com/XHBXV7Jtvp87ve4NTd-016E2dFkHTbPu-8-nY8GE-VM'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%
@@ -72,3 +74,5 @@ ht-degree: 8%
    * 增加測試的持續時間。
 
 1. 調整數字，直到&#x200B;**[!UICONTROL 流量估算程式]**&#x200B;指出您有足夠的流量，然後相應地設計測試。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}

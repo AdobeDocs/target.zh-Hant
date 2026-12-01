@@ -3,6 +3,8 @@ keywords: Experience Cloud;登入;語言;預設 ui 語言;預設語言
 description: 瞭解如何從Adobe Experience Cloud存取[!DNL Target]、設定您的預設組織，以及變更[!DNL Target] UI和檔案的語言。
 title: 如何從Adobe Experience Cloud存取[!DNL Target]？
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%
@@ -91,3 +93,5 @@ ht-degree: 46%
 * 簡體中文
 * 繁體中文
 * 韓文
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

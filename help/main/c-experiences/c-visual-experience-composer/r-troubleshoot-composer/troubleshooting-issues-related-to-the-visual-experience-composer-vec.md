@@ -3,6 +3,8 @@ keywords: 鎖定目標；視覺化體驗撰寫器； VEC；疑難排解視覺化
 description: 瞭解如何疑難排解[!UICONTROL 視覺化體驗撰寫器] (VEC)中的問題。
 title: 如何疑難排解[!UICONTROL 視覺化體驗撰寫器]的相關問題？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -64,7 +66,7 @@ ht-degree: 4%
 
 ![瀏覽器主控台錯誤訊息，指出由於X-Frame-Options設為SAMEORIGIN，頁面已拒絕顯示在框架中](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/console_error_message.jpg)
 
-當這兩種撰寫器都無法運作時，覆寫網站X-Frame-Options標頭的瀏覽器擴充功能(例如[!DNL Requestly] （[!DNL Chrome]或[!DNL Firefox]）或Modify Response Headers ([!DNL Firefox]))會允許網站載入iFrame，進而啟用VEC。 當無法使用瀏覽器延伸時，請使用[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)。 除了下列程式外，也可以使用[!DNL Google Chrome]的[[!DNL Adobe Target] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
+當這兩種撰寫器都無法運作時，覆寫網站X-Frame-Options標頭的瀏覽器擴充功能(例如[!DNL Requestly] （[!DNL Chrome]或[!DNL Firefox]）或Modify Response Headers ([!DNL Firefox]))會允許網站載入iFrame，進而啟用VEC。 當無法使用瀏覽器延伸時，請使用[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)。 除了下列程式外，也可以使用[!DNL Google Chrome]的[[!DNL Adobe Target] **[!UICONTROL Visual Editing Helper ]**擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
 
 >[!NOTE]
 >
@@ -130,7 +132,7 @@ ht-degree: 4%
 
 檢查下列原因：
 
-* **擴充功能版本：**&#x200B;最新版本的[[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)提供與VEC的最佳相容性。 若要驗證已安裝的版本，請移至&#x200B;**[!UICONTROL &#x200B;擴充功能&#x200B;]**>**[!UICONTROL &#x200B;管理擴充功能&#x200B;]**，然後按一下&#x200B;**[!UICONTROL &#x200B;詳細資料&#x200B;]**。
+* **擴充功能版本：**&#x200B;最新版本的[[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper ]**擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)提供與VEC的最佳相容性。 若要驗證已安裝的版本，請移至**[!UICONTROL &#x200B;擴充功能&#x200B;]**>**[!UICONTROL &#x200B;管理擴充功能&#x200B;]**，然後按一下**[!UICONTROL &#x200B;詳細資料&#x200B;]**。
 * **編寫資料庫：** VEC需要編寫資料庫才能修改網頁。 這些檔案內嵌於at.js資料庫中，無論at.js或[!DNL Adobe Experience Platform Web SDK]是否已在頁面上，每次使用VEC時，擴充功能都會從[!DNL Adobe]伺服器下載這些檔案。 檢查&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 實作]**&#x200B;中設定的at.js標頭是否不包含無效的變更。
 * **已封鎖的要求：**&#x200B;當頁面內嵌於iFrame中時，頁面不可封鎖載入的必要要求。 這種封鎖包括`frame-ancestors` CSP指示、網站中的自訂JavaScript程式碼、中繼HTML標籤和`x-frame-options`標頭。
 * **保留的檔案名稱：**&#x200B;頁面的JavaScript不得干擾編寫程式庫。 請勿使用或包含具有下列保留名稱的檔案：
@@ -152,7 +154,7 @@ ht-degree: 4%
 
 +++ VEC在瀏覽模式中似乎損毀
 
-在&#x200B;**[!UICONTROL 瀏覽]**&#x200B;模式中，當開啟的URL缺少[!DNL Target]資料庫（[at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/overview.html?lang=zh-Hant){target=_blank}或[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}）或包含frame-buster標頭時，VEC會顯示為損毀。 基於瀏覽器安全理由，[!DNL Target]無法正確存取已導覽至的URL，或頁面載入時VEC URL未一致更新。
+在&#x200B;**[!UICONTROL 瀏覽]**&#x200B;模式中，當開啟的URL缺少[!DNL Target]資料庫（[at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/overview.html){target=_blank}或[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}）或包含frame-buster標頭時，VEC會顯示為損毀。 基於瀏覽器安全理由，[!DNL Target]無法正確存取已導覽至的URL，或頁面載入時VEC URL未一致更新。
 
 VEC會在`<iframe>`中載入網頁，而目前瀏覽器的安全性機制會防止[!DNL Target] UI存取相同來源原則下的框架元素。 瀏覽器會封鎖嘗試存取不同來源之框架的Script，包括`location.href`等資訊。
 
@@ -165,3 +167,5 @@ VEC會在`<iframe>`中載入網頁，而目前瀏覽器的安全性機制會防�
 檢查當頁面在編輯器中載入時，是否有任何CSS檔案影響可見度。 例如，頁面本文上的`overflow: hidden`屬性可能會導致捲動問題或觸發干擾編寫功能表的點選事件。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

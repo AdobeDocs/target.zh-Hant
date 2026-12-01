@@ -3,6 +3,8 @@ keywords: 時間範圍;開始日期;結束日期;開始/結束日期;目標排�
 description: 瞭解如何使用開始和結束日期及時間，將目標鎖定在特定時間範圍內造訪您網站的使用者。
 title: 我可以鎖定在特定時間造訪我網站的訪客嗎？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL 時間範圍]
 
 您可以在[!DNL Adobe Target]中新增開始和結束日期及時間，以鎖定在特定時間範圍內造訪您網站的使用者。 您也可以設定「週與日劃分」選項，來為對象鎖定目標建立週期性模式。
@@ -43,7 +43,7 @@ ht-degree: 24%
    >
    >考慮以下事項：
    >
-   >* 開始/結束日期的時區會顯示為GMT +/- NN:NN，其中NN:NN是GMT時差，會反映帳戶層級時區，而非訪客的時區。 例如，加州時區會顯示為GMT -08:00。
+   >* 開始/結束日期的時區會顯示為GMT +/- NN:NN，其中NN:NN是GMT時差，會反映帳戶層級時區，而非訪客的時區。 例如，加州時區會顯示為 GMT -08:00。
    >
    >* [!DNL Target]時間對象未考慮日光節約時間(DST)變更。 您必須手動重新儲存對象，以考慮DST變更。
 
@@ -72,4 +72,6 @@ ht-degree: 24%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

@@ -2,8 +2,10 @@
 keywords: 條件；演演算法；垂直產業；頁面型別；建議索引鍵；建議邏輯；資料範圍；回顧視窗；行為資料來源；部分設計；備用建議；包含規則；屬性加權；目前類別；自訂屬性；上次購買的專案；上次檢視的專案；檢視次數最多的專案；最愛類別；人氣；最近檢視的專案；上次購買的專案；上次檢視次數最多；最愛；最近檢視；最近檢視
 description: 瞭解如何建立條件來控制[!DNL Recommendations]活動的內容，以顯示最適合您活動的建議。
 title: 如何在[!DNL Recommendations]中建立[!UICONTROL 條件]？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 3f4f59b2-6637-4c33-bf17-bff11bef7173
 TQID: 'https://experienceleague.adobe.com/r9FWgHWw6NX1CmhqI-7MLoamNFDepeCq1bpiJ8eyISM'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -53,7 +55,7 @@ ht-degree: 17%
 
   使用「建立條件」按鈕的Recommendations活動的![Select條件畫面](../assets/criteria_create_2.png)
 
-* 編輯[!DNL Recommendations]活動時，請在頁面上的&#x200B;**[!UICONTROL 建議位置]**&#x200B;方塊中按一下，然後選取&#x200B;**[!UICONTROL 變更條件]**。 在&#x200B;**[!UICONTROL 選取條件]**&#x200B;畫面上，按一下&#x200B;**[!UICONTROL 建立條件]**。 可以儲存新條件以搭配其他[!DNL Recommendations]活動使用。
+* 編輯[!DNL Recommendations]活動時，請在頁面上的&#x200B;**[!UICONTROL 建議位置]**&#x200B;方塊中按一下，然後選取&#x200B;**[!UICONTROL 變更條件]**。 在&#x200B;**[!UICONTROL Select條件]**&#x200B;畫面上，按一下&#x200B;**[!UICONTROL 建立條件]**。 可以儲存新條件以搭配其他[!DNL Recommendations]活動使用。
 
 ## [!UICONTROL 基本資訊] {#info}
 
@@ -83,7 +85,7 @@ ht-degree: 17%
 
    ![「建立條件」對話方塊的「基本資訊」區段，其中的「產業/垂直」清單已開啟，而且其三個選項已反白顯示](../assets/criteria_create_3.png)
 
-1. 選取&#x200B;**[!UICONTROL 頁面型別]**。
+1. Select a **[!UICONTROL 頁面型別]**。
 
    可選取多種頁面型別。 產業垂直和頁面型別可共同協助將已儲存的條件分類，使其更易於對其他[!DNL Recommendations]活動重複使用條件。
 
@@ -96,14 +98,14 @@ ht-degree: 17%
 >title="輪廓屬性"
 >abstract="您可以使用輪廓指令碼來建立輪廓屬性。"
 
-1. 選取&#x200B;**[!UICONTROL 演演算法型別]**&#x200B;和&#x200B;**[!UICONTROL 演演算法]**：
+1. Select **[!UICONTROL 演演算法型別]**&#x200B;和&#x200B;**[!UICONTROL 演演算法]**：
 
    ![建議的演演算法區段](assets/recommended-algorithm.png)
 
    | 演演算法型別 | 何時使用/可用的演演算法 |
    | --- | --- |
    | **[!UICONTROL 購物車型]** | 根據使用者的購物車內容提供建議。 <ul><li>**[!UICONTROL 瀏覽過這些專案的使用者，也瀏覽了]** </li><li>**[!UICONTROL 瀏覽過這些商品的人們也購買了]**</li><li>**[!UICONTROL 已購買這些商品的人，也已購買]**</li></ul> |
-   | **[!UICONTROL 以熱門程度為基礎]** | 根據網站中專案的整體人氣或使用者最喜愛或檢視次數最多類別、品牌、型別等內的專案人氣提供建議。 <ul><li>整個網站檢視次數最多&#x200B;**&#x200B;**</li><li>依類別檢視次數最多&#x200B;**&#x200B;**</li><li>**[!UICONTROL 檢視次數最多的專案屬性]**</li><li>**[!UICONTROL 依輪廓屬性的檢視次數最多項目]**</li><li>整個網站&#x200B;**[!UICONTROL 最暢銷商品]**</li><li>**[!UICONTROL 依類別排名的最暢銷商品]**</li><li>**[!UICONTROL 依專案屬性的最暢銷商品]**</li><li>**[!UICONTROL 依個人檔案屬性的最暢銷商品]**</li><li>**[!UICONTROL Analytics量度排名最前]**</li></ul> |
+   | **[!UICONTROL 以熱門程度為基礎]** | 根據網站中專案的整體人氣或使用者最喜愛或檢視次數最多類別、品牌、型別等內的專案人氣提供建議。 <ul><li>整個網站檢視次數最多&#x200B;****</li><li>依類別檢視次數最多&#x200B;****</li><li>**[!UICONTROL 檢視次數最多的專案屬性]**</li><li>**[!UICONTROL 依輪廓屬性的檢視次數最多項目]**</li><li>整個網站&#x200B;**[!UICONTROL 最暢銷商品]**</li><li>**[!UICONTROL 依類別排名的最暢銷商品]**</li><li>**[!UICONTROL 依專案屬性的最暢銷商品]**</li><li>**[!UICONTROL 依個人檔案屬性的最暢銷商品]**</li><li>**[!UICONTROL Analytics量度排名最前]**</li></ul> |
    | **[!UICONTROL 專案型]** | 根據與使用者目前正在檢視或最近檢視之專案相似的專案提供建議。 <ul><li>**[!UICONTROL 瀏覽過此專案、也瀏覽了其他專案的使用者]**</li><li>**[!UICONTROL 瀏覽過此專案、但購買了其他專案的使用者]**</li><li>**[!UICONTROL 購買了此專案、也購買了其他專案的使用者]**</li><li>**[!UICONTROL 具有類似屬性的專案]**</li></ul> |
    | **[!UICONTROL 以使用者為基礎]** | 根據使用者的行為提供建議。<ul><li>**[!UICONTROL 最近查看的項目]**</li><li>**[!UICONTROL 為您推薦]**</li></ul> |
    | **[!UICONTROL 自訂條件]** | 根據上傳的自訂檔案提出建議。<ul><li>自訂演演算法</li></ul> |
@@ -283,3 +285,5 @@ ht-degree: 17%
 完成時，按一下&#x200B;**[!UICONTROL 建立]**。
 
 建立新的&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動或編輯現有活動時，預設會選取&#x200B;**[!UICONTROL 儲存條件以供稍後使用]**&#x200B;核取方塊。 若要防止在其他活動中使用該條件，請在儲存前清除核取方塊。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

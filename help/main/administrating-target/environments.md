@@ -4,6 +4,7 @@ description: 瞭解如何使用Adobe [!DNL Target]中的環境來組織您的網
 title: 什麼是環境？如何使用環境？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -72,7 +73,7 @@ ht-degree: 43%
 >
 >[!DNL Recommendations]如果主機會切換主機群組， 的使用者必須重建其行為資料庫和產品資料庫。
 >
->如果您在 [!DNL Adobe Experience Platform] 資料流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hant#target){target=_blank}中指定預設環境，此設定會覆寫[!DNL Target]中的設定。
+>如果您在 [!DNL Adobe Experience Platform] 資料流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定[預設環境，此設定會覆寫[!DNL Target]中的設定。
 
 ## 變更環境的名稱 {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
@@ -116,3 +117,5 @@ ht-degree: 43%
 * 更新集合對話方塊（[!UICONTROL Recommendations >集合>編輯]）
 * 建立排除專案對話方塊（[!UICONTROL 建議>排除專案>新建]）
 * 更新排除專案對話方塊（[!UICONTROL 建議>排除專案>編輯]）
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

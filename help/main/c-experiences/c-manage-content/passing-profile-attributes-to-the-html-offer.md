@@ -3,6 +3,8 @@ keywords: 動態資料;資產;資料;產品建議;個人化產品建議;個人�
 description: 瞭解如何在[!DNL Adobe Target]中將動態資料傳遞至選件。
 title: 如何將動態資料傳遞至選件？
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -97,3 +99,5 @@ ht-degree: 55%
 針對優惠方案內容中使用的優惠方案引數(offer.name、offer.id)：
 
 如果該選件是體驗上設定的數個選件之一，則上次新增選件的值會填入引數的值。 也就是說，這些引數會在體驗層級上評估。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

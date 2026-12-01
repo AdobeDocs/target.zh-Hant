@@ -3,6 +3,8 @@ keywords: 資料差異;analytics;差異;差別;a4t;analytics for target;analytic
 description: 瞭解Adobe [!DNL Target]與Analytics之間未使用Analytics for [!DNL Target] (A4T)時的預期資料差異，其可完全消弭資料差異。
 title: Analytics和A4T之間的預期資料差異為何？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 45%
@@ -73,3 +75,5 @@ ht-degree: 45%
 * 活動優先順序可包含頁面上的一些訪客，並排除其他訪客
 * 重新進入活動時，轉換一次的訪客可再次計算
 * [!DNL Analytics] 會計算所有瀏覽和訪客的所有轉換次數，但 [!DNL Target] 僅會計算活動中包含之瀏覽和訪客的轉換次數。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

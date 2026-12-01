@@ -3,6 +3,8 @@ keywords: 體驗鎖定目標; 登陸頁面測試
 description: 元素選取器是可識別一或多個元素的CSS運算式。 瞭解如何在Adobe [!DNL Target]視覺化體驗撰寫器(VEC)中使用元素選取器。
 title: 我可以在視覺化體驗撰寫器(VEC)中使用元素選取器嗎？
 feature: Visual Experience Composer (VEC)
+role: Admin, Developer
+level: Experienced
 exl-id: f4ddb30a-f599-4fe5-861c-2deeeb9a70dd
 TQID: 'https://experienceleague.adobe.com/sqvUyLFddt7HPHH62jwpOZmwTIMSg-hyLIUr8w-x7vg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -113,3 +115,5 @@ ht-degree: 4%
 * 只要能唯一識別DOM中的元素，可使用任何CSS選取器。
 * 以上方法是[!DNL Target]使用的方法。 [!DNL Target]未強制採用此方法。 只要選取器可唯一識別元素，即可新增選取器。
 * 選擇器中可使用任何屬性。 本文僅使用類別名稱作為範例。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-selectors.md}}

@@ -3,6 +3,8 @@ keywords: 體驗；視覺化體驗撰寫器；增強體驗撰寫器；表單式�
 description: 深入瞭解Adobe體驗撰寫器 — 視覺化體驗撰寫器(VEC)、表單式體驗撰寫器和單頁視覺化體驗撰寫器。
 title: '[!DNL Target]提供哪些體驗撰寫器？'
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -49,3 +51,5 @@ ht-degree: 28%
 | [可視化體驗撰寫器 (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | VEC 是 [!DNL Adobe Target] 的其中一項主要功能。 這是一個編輯器，可讓行銷人員和設計人員使用視覺化介面來建立和變更內容。 許多設計選擇都不需要直接編輯程式碼。 您也可以使用撰寫器中可用的編輯選項來編輯HTML和JavaScript。 |
 | [表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md) | 表單式體驗撰寫器提供非視覺的體驗建立。 它可讓[!DNL Target Standard]個A/B測試、體驗鎖定目標、Automated Personalization和[!DNL Recommendations]個活動在電子郵件、資訊站和使用視覺化體驗撰寫器無法運作的其他位置中傳送。 |
 | [單一頁面應用程式 (SPA) 可視化體驗撰寫器 (VEC)](/help/main/c-experiences/spa-visual-experience-composer.md) | 適用於SPA的VEC能讓行銷人員獨立建立SPA上的測試並個人化內容，無需持續開發的相依性。 它可用來在熱門架構（React和Angular）上建立A/B測試和體驗鎖定目標(XT)活動。 |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

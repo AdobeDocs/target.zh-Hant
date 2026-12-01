@@ -3,6 +3,8 @@ keywords: 疑難排解;常見問題集;FAQ;目標;客群
 description: 檢視關於體驗鎖定目標和Adobe [!DNL Target]活動中使用之對象的常見問題(FAQ)。
 title: 何處可以找到有關鎖定目標和對象的問題和回答？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f829bd4a-852a-4eb1-85d1-89e74c14b37e
 TQID: https://experienceleague.adobe.com/WI8A9wqYpjiCCUABg5cBxJ92WwFLYN7qM-0DeYkrxOk
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -137,3 +139,5 @@ Target 資料庫類別中預先建置的對象為舊版對象，並且存在於�
 例如，
 
 &quot;4e-2&quot; 只等於 &quot;4e-2&quot;， *不*&#x200B;等於 &quot;0.04&quot;。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

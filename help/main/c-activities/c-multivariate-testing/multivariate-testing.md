@@ -3,6 +3,8 @@ keywords: 多變數測試；mvt；全階乘；mvt或a/b；多變數a/b；流量�
 description: 瞭解如何在[!DNL Adobe Target]中使用[!UICONTROL 多變數測試] (MVT)來比較頁面上元素中的選件組合，以判斷哪個組合表現最好。
 title: 什麼是[!UICONTROL 多變數測試]？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 24%
@@ -94,7 +96,7 @@ ht-degree: 24%
 此概觀影片說明[!DNL Target]中可用的活動型別。 4:20 開始討論多變數測試。 在本影片中，您將瞭解如何：
 
 * 說明[!DNL Adobe Target]中包含的活動型別。
-* 選取適當的活動型別以實現您的目標。
+* Select是實現目標的適當活動型別。
 * 說明適用於所有活動型別的三步驟引導式工作流程。
 
 >[!VIDEO](https://video.tv.adobe.com/v/17386)
@@ -107,3 +109,5 @@ ht-degree: 24%
 * 建立多變數測試。
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

@@ -3,6 +3,8 @@ keywords: a4t;A4T;使用 Analytics 作為 Target 的報告來源
 description: 瞭解如何在Adobe [!DNL Target]中設定使用Adobe Analytics作為報表來源(A4T)的活動。
 title: 如何建立使用A4T的活動？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 6a09764a-8bf1-4f69-b871-fb23136f933e
 TQID: 'https://experienceleague.adobe.com/7fdf22c0HzpPYQbKgGjHEy23oJQsjQTJpfqy93mG1kI'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '666'
 ht-degree: 26%
@@ -88,3 +90,5 @@ ht-degree: 26%
 ## A4T以及自動分配和自動鎖定目標活動
 
 如需詳細資訊，請參閱自動分配和自動鎖定目標活動的[A4T支援](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

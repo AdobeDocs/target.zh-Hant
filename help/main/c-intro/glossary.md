@@ -2,6 +2,8 @@
 description: Adobe [!DNL Target]中使用的不同辭彙是什麼意思？ 尋找常用辭彙的定義，以協助您充分利用[!DNL Target]。
 title: 我可以在哪裡找到 Target 中使用的詞彙和定義？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 7385844a-1472-409c-aca2-dd9f4bf95534
 TQID: 'https://experienceleague.adobe.com/3NVue96KdaSn9GJq8xVn-3wijCZofXzQzV4NYn8uDPQ'
 product_v2:
@@ -52,7 +54,7 @@ topic_v2:
     internal-label: Web experience
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2528'
 ht-degree: 95%
@@ -353,7 +355,7 @@ Target Standard 中活動的視覺表示。
 
 **遠端產品建議**
 
-使用遠端產品建議來主控 所參考且位於 [!DNL Target]&#x200B;[!DNL Target] 外部的內容，並傳遞至使用者的網站。 此內容可能在內容管理或其他系統中，可能是基於易於使用或安全性理由。
+使用遠端產品建議來主控 所參考且位於 [!DNL Target][!DNL Target] 外部的內容，並傳遞至使用者的網站。 此內容可能在內容管理或其他系統中，可能是基於易於使用或安全性理由。
 
 **報表**
 
@@ -416,3 +418,5 @@ Target Standard 中活動的視覺表示。
 **成功體驗**
 
 測試中成效最佳的體驗。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-glossary.md}}

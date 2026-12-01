@@ -3,6 +3,8 @@ keywords: 疑難排解Target；預設內容；測試未上線；活動未上線�
 description: 如果您的Adobe [!DNL Target]活動未出現在網站上，請尋找疑難排解建議。
 title: 如何疑難排解活動？
 feature: Activities
+role: User, Developer
+level: Beginner, Intermediate
 exl-id: 6aa0486a-9ca3-4545-ae06-9b02e586d777
 TQID: 'https://experienceleague.adobe.com/L-011t7q6c3aICs0ZrM01m9pZByH86FKGiLG1A7Rl2s'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9621044454d3e1b47c06cac2ad5d08cba8e482c0
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -209,3 +211,5 @@ ht-degree: 7%
 如果您想要在相同要求中傳送這兩個量度，您可以使用&#x200B;**[!UICONTROL 進階設定]**&#x200B;來指定訪客在轉換後仍維持相同的體驗。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-troubleshooting-activities.md}}

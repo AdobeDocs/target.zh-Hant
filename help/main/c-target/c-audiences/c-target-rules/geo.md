@@ -1,8 +1,10 @@
 ---
 keywords: 鎖定目標;a4t;地理;地理鎖定目標;地理鎖定目標準確度;國家;州;城市;郵遞區號;dma;行動電信業者;城市碼;區域碼;都市碼;輪廓指令碼;地理鎖定目標輪廓指令碼;地理鎖定目標行動
-description: 瞭解如何在 [!DNL Adobe Target] 中建立對象，以根據使用者的地理位置鎖定使用者。
+description: 瞭解如何在[!DNL Adobe Target]中建立受眾，根據使用者的地理位置鎖定使用者。
 title: 我可以根據位置鎖定訪客嗎？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # 地理
 
 在[!DNL Adobe Target]中使用受眾，根據使用者的地理位置鎖定使用者。
@@ -196,4 +196,6 @@ ht-degree: 40%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}
