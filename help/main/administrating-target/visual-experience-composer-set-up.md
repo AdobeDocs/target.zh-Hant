@@ -142,6 +142,6 @@ ht-degree: 32%
 
 * 說明 中可用的帳戶設定[!DNL Target Standard]
 
->[!VIDEO](https://video.tv.adobe.com/v/17379)
+>[!VIDEO](https://video.tv.adobe.com/v/3507634?captions=chi_hant)
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-visual-experience-composer-set-up.md}}
