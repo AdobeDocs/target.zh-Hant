@@ -2,7 +2,7 @@
 keywords: 最佳化；個人化；adobe journey optimizer；ajo；使用案例；案例；網站；程式碼型
 description: 瞭解如何在Adobe Journey Optimizer中實施最佳化使用案例，以獲得最大的影響。
 title: '[!DNL Adobe Journey Optimizer]中的最佳化使用案例 — 網頁和程式碼型管道'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
 feature: Integrations
 role: User
 level: Beginner, Intermediate
@@ -36,7 +36,7 @@ ht-degree: 7%
 
 若要執行下列使用案例，您需要下列專案：
 
-* [Adobe Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/get-started/get-started){target=_blank}。
+* [Adobe Journey Optimizer](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/get-started/get-started){target=_blank}。
 * 這些使用案例不需要[!DNL Adobe Target]授權。 這些使用案例會示範如何使用[!DNL Journey Optimizer]在[!DNL Target]中執行熟悉的工作，讓您能夠探索並取得與[!DNL Journey Optimizer]相同的結果。
 
 ## 使用案例
