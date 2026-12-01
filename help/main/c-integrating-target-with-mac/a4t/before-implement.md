@@ -56,7 +56,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->本頁僅適用於at.js實作。 如需有關使用[!DNL Adobe Experience Platform Web SDK]實作[!UICONTROL Analytics for Target] (A4T)的資訊，請參閱Experience Platform Web SDK[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}中的Adobe Analytics for Target (A4T)登入。
+>本頁僅適用於at.js實作。 如需有關使用[!DNL Adobe Experience Platform Web SDK]實作[!UICONTROL Analytics for Target] (A4T)的資訊，請參閱Experience Platform Web SDK[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=zh-Hant){target=_blank}中的Adobe Analytics for Target (A4T)登入。
 
 ## 實作需求 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -74,7 +74,7 @@ at.js 1.8.0+ 和 at.js 2.x+ 不再搭配使用 2.5.0 之前的訪客 API 版本�
 >
 >列出的版本為實作A4T所需的&#x200B;**最少**&#x200B;個at.js版本。 [!DNL Target]團隊只會維護兩個版本的[!DNL at.js]：最新版本和次新版本。 視需要升級[!DNL at.js]以執行支援的版本。 如需每個版本的詳細資訊，請參閱[at.js版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}。
 
-在[Analytics for Target實作](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)中可以使用程式庫的下載和部署指示。 如需使用[!DNL Platform Web SDK]實作A4T的相關資訊，請參閱[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}。
+在[Analytics for Target實作](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)中可以使用程式庫的下載和部署指示。 如需使用[!DNL Platform Web SDK]實作A4T的相關資訊，請參閱[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}。
 
 ## 佈建 {#provisioning}
 
@@ -123,7 +123,7 @@ at.js 1.8.0+ 和 at.js 2.x+ 不再搭配使用 2.5.0 之前的訪客 API 版本�
 
 為了讓A4T正常運作，A4T活動用來傳遞內容或記錄目標量度的每個[!DNL Target]呼叫都必須有共用補充ID的對應[!DNL Analytics]點選。
 
-同時包含來自[!DNL Analytics]和[!DNL Target]之資料的點選具有補充資料ID。 此ID會顯示在[Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html)中，做為`sdid`引數，例如`sdid=2F3C18E511F618CC-45F83E994AEE93A0`。 ID會在符合下列條件時產生：
+同時包含來自[!DNL Analytics]和[!DNL Target]之資料的點選具有補充資料ID。 此ID會顯示在[Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=zh-Hant)中，做為`sdid`引數，例如`sdid=2F3C18E511F618CC-45F83E994AEE93A0`。 ID會在符合下列條件時產生：
 
 * 訪客ID服務已實作。
 

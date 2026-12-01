@@ -142,7 +142,7 @@ A4T活動需要指定[!DNL Analytics]追蹤伺服器。 請參閱[使用Analytic
 * **at.js 1.x**：在 [!DNL Target] 呼叫中，補充 ID 包含在 `mboxMCSDID` 參數中。 在 [!DNL Analytics] 呼叫中，補充 ID 包含在 `sdid` 參數中。
 * **at.js 2.x**：在 [!DNL Target] 呼叫中，HTTP 標頭中會傳回補充 ID 當作 `experienceCloud.analytics.supplementalDataId` 的值。 在 [!DNL Analytics] 呼叫中，補充 ID 包含在 `sdid` 參數中。
 
-使用[!DNL Adobe Experience Platform Debugger]最容易檢查補充識別碼。 如果未安裝除錯程式，請參閱[Adobe Experience Platform Debugger簡介](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html)。
+使用[!DNL Adobe Experience Platform Debugger]最容易檢查補充識別碼。 如果未安裝除錯程式，請參閱[Adobe Experience Platform Debugger簡介](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html?lang=zh-Hant)。
 
 ![Debugger](/help/main/c-integrating-target-with-mac/a4t/assets/debugger.png)
 

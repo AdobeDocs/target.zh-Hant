@@ -57,7 +57,7 @@ ht-degree: 4%
 
 ## 開始之前 {#before-you-begin}
 
-A4T必須是[實作，才能與A/B測試和體驗鎖定目標活動](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)搭配使用。 使用`analyticsLogging = client_side`時，`sessionId`值也必須傳遞至[!DNL Analytics]。 如需詳細資訊，請參閱&#x200B;*Adobe Target開發人員指南*&#x200B;中的[Analytics for Target (A4T)報告](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}。
+A4T必須是[實作，才能與A/B測試和體驗鎖定目標活動](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)搭配使用。 使用`analyticsLogging = client_side`時，`sessionId`值也必須傳遞至[!DNL Analytics]。 如需詳細資訊，請參閱&#x200B;*Adobe Target開發人員指南*&#x200B;中的[Analytics for Target (A4T)報告](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hant){target=_blank}。
 
 ## 設定活動 {#set-up-activity}
 
@@ -189,7 +189,7 @@ A4T必須是[實作，才能與A/B測試和體驗鎖定目標活動](/help/main/
 
 當[!DNL Analytics]是[!UICONTROL 自動鎖定目標]活動的資料來源時，工作階段會在六小時後結束。 六小時後發生的轉換則不會計算在內。
 
-如需詳細資訊，請參閱&#x200B;*Analytics工具指南*&#x200B;中的[歸因模型和回顧期間](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html)。
+如需詳細資訊，請參閱&#x200B;*Analytics工具指南*&#x200B;中的[歸因模型和回顧期間](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=zh-Hant)。
 
 +++
 
@@ -199,7 +199,7 @@ A4T必須是[實作，才能與A/B測試和體驗鎖定目標活動](/help/main/
 
 | 活動類型 | 教學課程 |
 |---|---|
-| [!UICONTROL 自動分配] | [如何在&#x200B;*Adobe Target教學課程*&#x200B;的Analysis Workspace中設定自動分配活動的A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html){target=_blank} |
-| [!UICONTROL 自動鎖定目標] | [如何在&#x200B;*Analysis Workspace教學課程*&#x200B;中設定自動鎖定目標活動的A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html){target=_blank} |
+| [!UICONTROL 自動分配] | [如何在&#x200B;*Adobe Target教學課程*&#x200B;的Analysis Workspace中設定自動分配活動的A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=zh-Hant){target=_blank} |
+| [!UICONTROL 自動鎖定目標] | [如何在&#x200B;*Analysis Workspace教學課程*&#x200B;中設定自動鎖定目標活動的A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hant){target=_blank} |
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

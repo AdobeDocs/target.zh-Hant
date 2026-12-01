@@ -50,7 +50,7 @@ JSON選件是在[!DNL Adobe Target]的[!UICONTROL 選件資料庫]中建立，�
 
 * JSON選件目前僅適用於[!UICONTROL A/B測試]、[!UICONTROL Automated Personalization] (AP)和[!UICONTROL 體驗鎖定目標] (XT)活動。
 * JSON選件只能用於[表單式活動](/help/main/c-experiences/form-experience-composer.md)。
-* 可直接使用[伺服器端API以及Mobile Node.js、Java、.NET和Python SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}擷取JSON選件。
+* 可直接使用[伺服器端API以及Mobile Node.js、Java、.NET和Python SDK](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/server-side/server-side-overview){target=_blank}擷取JSON選件。
 * 在瀏覽器中，只有使用at.js 1.2.3或更新版本，透過[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}，篩選`setJson`動作上的動作才能擷取JSON選件。
 * JSON 產品建議是以原生 JSON 物件提供，而不是字串。 這些物件的取用者不再需要將其當成字串來處理，並將其轉換為JSON物件。
 * 不像其他選件（例如HTML選件），JSON選件不會自動套用，因為它們不是視覺化的。 開發人員必須撰寫程式碼，明確取得具有[getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}的選件。

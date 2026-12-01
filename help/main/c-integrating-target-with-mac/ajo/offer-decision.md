@@ -45,7 +45,7 @@ ht-degree: 3%
 
 在[!DNL Adobe Journey Optimizer]中建立的優惠決定，可使用&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)或&#x200B;**[!UICONTROL 表單式撰寫器]**，新增至[!DNL Target]活動（手動&#x200B;**[!UICONTROL A/B測試]**&#x200B;或&#x200B;**[!UICONTROL 體驗鎖定目標]**），以測試並傳遞個人化優惠給由[!DNL Target]提供支援之傳入頻道上的訪客。
 
-如需[!DNL Adobe Journey Optimizer]和優惠決定的詳細資訊，請參閱[開始使用Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html)和[關於決定管理](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=zh-Hant)。
+如需[!DNL Adobe Journey Optimizer]和優惠決定的詳細資訊，請參閱[開始使用Journey Optimizer](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=zh-Hant)和[關於決定管理](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=zh-Hant)。
 
 ## 要求 {#requirements}
 
@@ -53,7 +53,7 @@ ht-degree: 3%
 
 | 需求 | 詳細資料 |
 |---|---|
-| 實施 | 使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}實作的[!DNL Adobe Target Standard]或[!DNL Adobe Target Premium]。 使用at.js或其他[!DNL Target] SDK實作[!DNL Target]時，此功能無法使用。 |
+| 實施 | 使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}實作的[!DNL Adobe Target Standard]或[!DNL Adobe Target Premium]。 使用at.js或其他[!DNL Target] SDK實作[!DNL Target]時，此功能無法使用。 |
 | [!DNL Adobe Journey Optimizer] | [!DNL Adobe Journey Optimizer Ultimate] (AJO + Offer Decisioning)，或[!DNL Adobe Experience Platform]和&#x200B;**[!UICONTROL Offer Decisioning]**&#x200B;應用程式服務附加元件。 |
 | 活動類型 | [!DNL Target]/[!DNL Adobe Journey Optimizer]整合僅支援[手動&#x200B;**[!UICONTROL A/B測試]**](/help/main/c-activities/t-test-ab/test-ab.md#types)和[**[!UICONTROL 體驗鎖定目標]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活動。 此功能不適用於其他活動型別。 |
 
@@ -98,7 +98,7 @@ ht-degree: 3%
 
 1. 在VEC右側的&#x200B;**[!UICONTROL 新增優惠決定]**&#x200B;邊欄中，選取所需的沙箱，然後按一下&#x200B;**[!UICONTROL Select優惠決定]**。
 
-   [!DNL Adobe Experience Platform]中的[沙箱](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank}會將執行個體分割到虛擬環境中。 例如，生產環境和預備環境可以存在。 [!DNL Adobe Journey Optimizer]中的[位置](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank}有助於確保正確的優惠方案內容顯示在正確位置。
+   [!DNL Adobe Experience Platform]中的[沙箱](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=zh-Hant){target=_blank}會將執行個體分割到虛擬環境中。 例如，生產環境和預備環境可以存在。 [!DNL Adobe Journey Optimizer]中的[位置](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=zh-Hant){target=_blank}有助於確保正確的優惠方案內容顯示在正確位置。
 
    ![新增優惠決定對話方塊中的「沙箱」和「位置」下拉式清單](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 

@@ -42,7 +42,7 @@ ht-degree: 4%
 
 >[!ENDSHADEBOX]
 
-將[!DNL Adobe Analytics]實作為[!DNL Adobe Target] (A4T)的報告來源需要幾個步驟。 步驟取決於A4T是使用[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html)實作，還是使用at.js。
+將[!DNL Adobe Analytics]實作為[!DNL Adobe Target] (A4T)的報告來源需要幾個步驟。 步驟取決於A4T是使用[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=zh-Hant)實作，還是使用at.js。
 
 ## ![Adobe Experience Platform Web SDK badge](/help/main/assets/platform.png)適用於Adobe Experience Platform Web SDK的實作步驟 {#platform}
 
@@ -52,9 +52,9 @@ ht-degree: 4%
 
 1. 設定使用者許可權。 必須符合使用者帳戶需求，才能在[!DNL Target]中建立基於[!DNL Analytics]的活動。 請參閱[使用者權限需求](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)。
 
-1. 使用邊緣設定工具在[!DNL Adobe Experience Platform]中建立Edge設定。 如需設定，請參閱[建立和設定資料串流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html)。
+1. 使用邊緣設定工具在[!DNL Adobe Experience Platform]中建立Edge設定。 如需設定，請參閱[建立和設定資料串流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hant)。
 
-1. 在網站頁面上[安裝](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html)及[設定](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html)平台網頁SDK。 SDK提供[!DNL Target]個體驗，並套用[!DNL Analytics]以用於追蹤和分析。
+1. 在網站頁面上[安裝](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=zh-Hant)及[設定](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=zh-Hant)平台網頁SDK。 SDK提供[!DNL Target]個體驗，並套用[!DNL Analytics]以用於追蹤和分析。
 
 1. 啟用報表選項。 在[!DNL Target] UI中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 報表]**，然後選擇每個活動的&#x200B;**[!UICONTROL Select]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**。
 
@@ -71,11 +71,11 @@ ht-degree: 4%
 
 1. 實作Experience Cloud訪客ID服務，該服務可識別[!DNL Adobe Experience Cloud]解決方案中的使用者。 實作或移轉至必要的Experience Cloud訪客ID版本。
 
-   如需設定指示，請參閱&#x200B;*Experience Cloud訪客ID服務*&#x200B;檔案中的[實作Experience Cloud ID服務（適用於Target）](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html)。
+   如需設定指示，請參閱&#x200B;*Experience Cloud訪客ID服務*&#x200B;檔案中的[實作Experience Cloud ID服務（適用於Target）](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=zh-Hant)。
 
 1. 更新 AppMeasurement for JavaScript 或 s_code。 實作或移轉至必要的appMeasurement.js版本。
 
-   如需新的實作，請參閱&#x200B;*JavaScript實作指南*&#x200B;中的[Analytics實作概觀](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html)。 如需移轉，請參閱同一指南中的[移轉至JavaScript的AppMeasurement](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html)。
+   如需新的實作，請參閱&#x200B;*JavaScript實作指南*&#x200B;中的[Analytics實作概觀](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=zh-Hant)。 如需移轉，請參閱同一指南中的[移轉至JavaScript的AppMeasurement](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=zh-Hant)。
 
 1. 下載並更新at.js。 使用生產帳戶實作或移轉至必要的at.js版本。 不需要在程式碼中進行修改。
 
@@ -115,7 +115,7 @@ ht-degree: 4%
    }
    ```
 
-   然後可透過[資料插入API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)將裝載轉送至[!DNL Analytics]。 對於自動分配和自動鎖定目標活動，亦必須轉送sessionId。 如需詳細資訊，請參閱&#x200B;*Adobe Target SDK*&#x200B;指南中的[Analytics for Target (A4T)報告](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}。
+   然後可透過[資料插入API](https://helpx.adobe.com/tw/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)將裝載轉送至[!DNL Analytics]。 對於自動分配和自動鎖定目標活動，亦必須轉送sessionId。 如需詳細資訊，請參閱&#x200B;*Adobe Target SDK*&#x200B;指南中的[Analytics for Target (A4T)報告](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hant){target=_blank}。
 
    +++
 
@@ -175,7 +175,7 @@ ht-degree: 4%
    }
    ```
 
-   然後可透過[資料插入API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)將裝載轉送至[!DNL Analytics]。
+   然後可透過[資料插入API](https://helpx.adobe.com/tw/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)將裝載轉送至[!DNL Analytics]。
 
    +++
 

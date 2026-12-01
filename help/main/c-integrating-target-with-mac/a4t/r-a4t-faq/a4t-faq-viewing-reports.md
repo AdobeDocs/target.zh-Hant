@@ -44,7 +44,7 @@ ht-degree: 14%
 
 +++ 在Analysis Workspace中檢視Target活動資料
 
-[!DNL Analysis Workspace]可用來分析[!DNL Target]個活動和體驗。 [Analytics for Target面板](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html??lang=zh-Hant)最多會顯示三個成功量度的提升度和可信度。 表格和視覺效果可用來進一步分析資料。
+[!DNL Analysis Workspace]可用來分析[!DNL Target]個活動和體驗。 [Analytics for Target面板](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=zh-Hant&?lang=zh-Hant)最多會顯示三個成功量度的提升度和可信度。 表格和視覺效果可用來進一步分析資料。
 
 如需詳細資訊和範例，請開啟[!UICONTROL Adobe Experience League]提供的[Analytics &amp; Target： Analysis最佳實務教學課程](https://express.adobe.com/page/Lo3Spm4oBOvwF/)。
 
@@ -78,7 +78,7 @@ ht-degree: 14%
 
 1. 在[!DNL Target] UI中，按一下&#x200B;**[!UICONTROL 在Analytics中檢視]**。
 
-1. 將&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;欄新增至[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank}報表。
+1. 將&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;欄新增至[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=zh-Hant){target=_blank}報表。
 
 1. 在&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;欄中，按一下&#x200B;**[!UICONTROL 齒輪]**&#x200B;圖示。
 
@@ -105,7 +105,7 @@ ht-degree: 14%
 * 當使用者符合活動資格，且從[!DNL Target]傳回內容時，會觸發前述量度。 這不一定表示使用者已經看到產品建議。 如果活動體驗位於下半部，且使用者未向下捲動頁面，則[!DNL Target]已提供選件，但使用者並未看到選件。
 * **[!UICONTROL 活動曝光次數]** （由[!DNL Target]測量）與&#x200B;**[!UICONTROL 執行個體]** （由[!DNL Analytics]測量）相等，除非相同活動的相同頁面上有多個mbox呼叫。 這會導致系統計算多個活動曝光次數，但僅有單一例項。
 
-如需詳細資訊，請參閱&#x200B;*Adobe Target教學課程*&#x200B;中的[如何在Analysis Workspace中為自動鎖定目標活動設定A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html)。
+如需詳細資訊，請參閱&#x200B;*Adobe Target教學課程*&#x200B;中的[如何在Analysis Workspace中為自動鎖定目標活動設定A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hant)。
 
 +++
 
@@ -113,7 +113,7 @@ ht-degree: 14%
 
 [!DNL Reports & Analytics]將同一次接觸歸因模型套用至「活動曝光數」和「活動轉換」，但[!DNL Analysis Workspace]會顯示原始量度，由於[!DNL Target]維度的持續存在，這些量度可能會膨脹。
 
-若要在[!DNL Analysis Workspace]中評估正確的&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;和&#x200B;**[!UICONTROL 活動轉換]**&#x200B;量度，請確定這兩個量度皆已套用&#x200B;**[!UICONTROL 相同接觸]**&#x200B;歸因模型。 若要套用模型，請按一下欄設定齒輪，啟用&#x200B;**[!UICONTROL 非預設歸因模型]**，然後選取&#x200B;**[!UICONTROL 相同接觸]**。 如需歸因的詳細資訊，請參閱&#x200B;*Attribution IQ工具指南*&#x200B;中的[Analytics概觀](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html)。
+若要在[!DNL Analysis Workspace]中評估正確的&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;和&#x200B;**[!UICONTROL 活動轉換]**&#x200B;量度，請確定這兩個量度皆已套用&#x200B;**[!UICONTROL 相同接觸]**&#x200B;歸因模型。 若要套用模型，請按一下欄設定齒輪，啟用&#x200B;**[!UICONTROL 非預設歸因模型]**，然後選取&#x200B;**[!UICONTROL 相同接觸]**。 如需歸因的詳細資訊，請參閱&#x200B;*Attribution IQ工具指南*&#x200B;中的[Analytics概觀](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=zh-Hant)。
 
 +++
 
@@ -200,7 +200,7 @@ ht-degree: 14%
 
 這兩個體驗都在轉換前看到，因此它們都會獲得訂單的「評分」。 但是，系統中只發生了一個訂單，總計反映了這一點。 對於[!DNL Target]報告，[!DNL Target]活動不會針對另一個活動來檢視哪個比較成功，因此使用者看到的所有活動獲得點數並不重要。 系統會比較單一活動中兩個專案的結果。 使用者不可能在同一個活動中看到不同的體驗，因此不需要擔心訂單點數的交叉汙染。
 
-如需詳細資訊，請參閱&#x200B;*Analytics管理指南*&#x200B;中的[轉換變數(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html)。
+如需詳細資訊，請參閱&#x200B;*Analytics管理指南*&#x200B;中的[轉換變數(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=zh-Hant)。
 
 +++
 

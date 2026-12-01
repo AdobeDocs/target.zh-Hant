@@ -43,7 +43,7 @@ ht-degree: 8%
 
 通常會為不同的使用者群組建立測試檢視，讓他們更輕鬆地檢視測試結果。 在[!DNL Analytics]中，可建立書籤以儲存目前的報表檢視，包括量度、日期範圍、區段和其他資料。
 
-如需詳細資訊，請參閱[書籤管理員](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)。
+如需詳細資訊，請參閱[書籤管理員](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=zh-Hant)。
 
 +++
 
@@ -51,6 +51,6 @@ ht-degree: 8%
 
 當特殊量度和區段用於測試時，請考慮為最佳化團隊建立使用者群組。 請將這些量度和區段共用給群組（而非個別成員），確保所有成員都能存取區段和量度。 只有管理員才能與群組共用。
 
-如需詳細資訊，請參閱[共用區段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html)和[共用計算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)。
+如需詳細資訊，請參閱[共用區段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=zh-Hant)和[共用計算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=zh-Hant)。
 
 +++
