@@ -152,7 +152,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>內容預先隱藏</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>內容預先隱藏</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -200,7 +200,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP伺服器 — 建議工具（公用Beta）</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP伺服器 — 建議工具（公用Beta）</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -335,10 +335,10 @@ ht-degree: 4%
 |---|---|---|
 | 活動 | **[!UICONTROL 活動概覽]**<br>上的活動URL不完整[!UICONTROL 活動概覽]未顯示活動的完整URL。 | TGT-54029 |
 | 活動 | **活動報表中的未當地語系化日期格式**<br>&#x200B;修正從&#x200B;**[!UICONTROL 預設日期範圍]**&#x200B;下拉式清單中選擇&#x200B;**最近X天**&#x200B;選項時，**[!UICONTROL 報表]**&#x200B;索引標籤上的日期格式未當地語系化的問題。 | TGT-51637 |
-| 活動 | **無法在[!UICONTROL 位置]**<br>中儲存含特定GB18030字元的表單式活動。修正當**[!UICONTROL &#x200B;位置&#x200B;]**欄位包含特定GB18030字元時，您無法儲存表單式活動的問題。 | TGT-46980 |
+| 活動 | **無法在[!UICONTROL 位置]**<br>中儲存含特定GB18030字元的表單式活動。修正當&#x200B;**[!UICONTROL &#x200B;位置&#x200B;]**&#x200B;欄位包含特定GB18030字元時，您無法儲存表單式活動的問題。 | TGT-46980 |
 | [!UICONTROL 客群] | **建立簡體和繁體中文對象流程中未本地化的行事曆**<br>&#x200B;修正建立對象流程期間，**[!UICONTROL 時間範圍]**&#x200B;屬性的&#x200B;**[!UICONTROL 開始]**&#x200B;和&#x200B;**[!UICONTROL 結束]**&#x200B;欄位中的行事曆，未以簡體中文(CHS)和繁體中文(CHT)地區設定進行本地化的問題。 | TGT-50619 |
 | [!UICONTROL 視覺化體驗撰寫器] (VEC) | **更新的「活動產生器」中未本地化的工具提示**<br>&#x200B;修正更新的[!UICONTROL 視覺化體驗撰寫器]活動產生器中&#x200B;**[!UICONTROL 細分]**&#x200B;與&#x200B;**[!UICONTROL 內容]**&#x200B;資訊工具提示未本地化的本地化問題。 | TGT-53721 |
-| [!UICONTROL 視覺化體驗撰寫器] (VEC) | **[!UICONTROL 體驗對象]**<br>中未當地語系化的[!UICONTROL 所有訪客]修正左側邊欄**[!UICONTROL &#x200B;體驗對象&#x200B;]**中的**[!UICONTROL &#x200B;所有訪客&#x200B;]**字串未在[!UICONTROL 視覺化體驗撰寫器]中當地語系化的問題。 | TGT-50086 |
+| [!UICONTROL 視覺化體驗撰寫器] (VEC) | **[!UICONTROL 體驗對象]**<br>中未當地語系化的[!UICONTROL 所有訪客]修正左側邊欄&#x200B;**[!UICONTROL &#x200B;體驗對象&#x200B;]**&#x200B;中的&#x200B;**[!UICONTROL &#x200B;所有訪客&#x200B;]**&#x200B;字串未在[!UICONTROL 視覺化體驗撰寫器]中當地語系化的問題。 | TGT-50086 |
 | [!UICONTROL 報表] | **在[!UICONTROL 建立預設集]視窗中未本地化的日期格式**<br>&#x200B;修正&#x200B;**[!UICONTROL 建立預設集]**&#x200B;視窗的&#x200B;**[!UICONTROL 日期範圍]**&#x200B;欄位中未本地化的日期格式。 | TGT-49239 |
 | 本地化 | **GB18030字元在多個區域顯示**<br>&#x200B;修正部分私人使用區域字元在&#x200B;**[!UICONTROL 對象]** UI、**[!UICONTROL 管理]** > **[!UICONTROL 屬性]**、行動檢視區設定和快顯通知中錯誤顯示為字母的問題。 | TGT-49622、TGT-49623、TGT-49624和TGT-49625 |
 
@@ -352,7 +352,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP伺服器（公用Beta）</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>[!DNL Adobe Target] MCP伺服器（公用Beta）</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -432,9 +432,9 @@ ht-degree: 4%
 | 活動 | **[!UICONTROL 自動個人化]活動**<br>&#x200B;修正使用者無法可靠地建立、編輯或管理Automated Personalization活動的介面和活動載入問題，這封鎖了行銷活動設定並延遲個人化使用案例。 | TGT-54421 |
 | 對象 | **從活動建立對象時顯示的對象名稱和說明**<br>&#x200B;修正從活動流程建立或編輯對象時，對象&#x200B;**[!UICONTROL 名稱]**&#x200B;和&#x200B;**[!UICONTROL 說明]**&#x200B;欄位與直接在&#x200B;**[!UICONTROL 對象]**&#x200B;下建立對象相比，不明確的問題。 | TGT-54837 |
 | 洞察 | **[!UICONTROL 已上線活動]計入深入分析**<br>&#x200B;修正深入分析儀表板上的&#x200B;**[!UICONTROL 已上線活動]**&#x200B;量度回報的活動總數，可能高於在&#x200B;**[!UICONTROL 所有活動]**&#x200B;中顯示為已上線的活動數的問題。 | TGT-54788 |
-| 推薦 | **在[!UICONTROL 全域排除]**<br>中的長ID清單修正在**[!UICONTROL &#x200B;全域排除&#x200B;]**中貼上或輸入長ID清單時，在更新介面中可能會與舊版相比截斷，導致排除清單不完整的問題。 | TGT-54422 |
+| 推薦 | **在[!UICONTROL 全域排除]**<br>中的長ID清單修正在&#x200B;**[!UICONTROL &#x200B;全域排除&#x200B;]**&#x200B;中貼上或輸入長ID清單時，在更新介面中可能會與舊版相比截斷，導致排除清單不完整的問題。 | TGT-54422 |
 | [!UICONTROL 視覺化體驗撰寫器] (VEC) | **在[!UICONTROL 視覺化體驗撰寫器中增強體驗撰寫器(EEC)狀態指示器]**<br>EEC指示器表示是否啟用增強體驗撰寫器。 其顯示方式已經過修訂，因此不再類似互動式切換，因為它僅作為非互動式狀態顯示。 | TGT-54828 |
-| [!UICONTROL 視覺化體驗撰寫器] (VEC) | **在[!UICONTROL 視覺化體驗撰寫器中的可摺疊左側邊欄]**<br>現在可以在活動開啟進行編輯時摺疊左側邊欄。 這可改善包含多個對象和頁面的活動（包括在較小的顯示器上）對**[!UICONTROL &#x200B;元件&#x200B;]**和**[!UICONTROL &#x200B;屬性&#x200B;]**的存取權。 | TGT-54269 |
+| [!UICONTROL 視覺化體驗撰寫器] (VEC) | **在[!UICONTROL 視覺化體驗撰寫器中的可摺疊左側邊欄]**<br>現在可以在活動開啟進行編輯時摺疊左側邊欄。 這可改善包含多個對象和頁面的活動（包括在較小的顯示器上）對&#x200B;**[!UICONTROL &#x200B;元件&#x200B;]**&#x200B;和&#x200B;**[!UICONTROL &#x200B;屬性&#x200B;]**&#x200B;的存取權。 | TGT-54269 |
 
 ## [!DNL Target Standard/Premium] 26.3.7 （2026年3月26日）
 
@@ -453,7 +453,7 @@ ht-degree: 4%
 | 區域圖 | 變更 | 問題 |
 |---|---|---|
 | [!UICONTROL 視覺化體驗撰寫器] (VEC) | **視覺化體驗撰寫器網頁編輯器中可見的設計/瀏覽模式選項**<br>&#x200B;此修正可解決在「設計」、「瀏覽」和「預覽」模式之間切換可正常運作，但介面中未明確指示作用中模式的問題。 選取的模式現在會明顯反白顯示，以便您檢視您處於哪個模式。 | TGT-54790 |
-| [!UICONTROL 視覺化體驗撰寫器] (VEC) | 除非允許本機網路存取，否則Visual Experience Composer (Chrome)**<br>Chrome中的**&#x200B;私人網路URL可以封鎖私人網路上的頁面。 **[!UICONTROL 視覺化體驗撰寫器]**&#x200B;現在會要求框架化Experience Cloud中使用的許可權，因此Chrome可以顯示允許提示而不是無訊息地失敗。 在您允許存取後，當您的環境支援內部URL時，VEC中可以載入該URL。 | TGT-54346 |
+| [!UICONTROL 視覺化體驗撰寫器] (VEC) | 除非允許本機網路存取，否則Visual Experience Composer (Chrome)**<br>Chrome中的&#x200B;**&#x200B;私人網路URL可以封鎖私人網路上的頁面。 &#x200B;** [!UICONTROL 視覺化體驗撰寫器]**&#x200B;現在會要求框架化Experience Cloud中使用的許可權，因此Chrome可以顯示允許提示而不是無訊息地失敗。 在您允許存取後，當您的環境支援內部URL時，VEC中可以載入該URL。 | TGT-54346 |
 
 ## [!DNL Target Standard/Premium] 26.3.2 （2026年3月10日）
 
@@ -491,7 +491,7 @@ ht-degree: 4%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>Adobe Target Insights儀表板</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>Adobe Target Insights儀表板</strong><br/></th>
 </tr>
 </thead>
 <tbody>
