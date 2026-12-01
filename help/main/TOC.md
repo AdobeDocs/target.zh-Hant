@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 70%
+source-wordcount: '1334'
+ht-degree: 71%
 ---
 
 # Adobe Target 商務從業者指南 {#using}
@@ -87,8 +87,7 @@ ht-degree: 70%
     + [自動分配和自動鎖定目標活動的 A4T 支援](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)
     + [使用 Analytics 追蹤伺服器](c-integrating-target-with-mac/a4t/analytics-tracking-server.md)
     + [A4T 報表](c-integrating-target-with-mac/a4t/reporting.md)
-    + 疑難排解Analytics和Target整合(A4T) {#troubleshoot-a4t}
-      + [疑難排解 A4T](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+    + [疑難排解 A4T](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
     + A4T 常見問答 {#a4t-faq}
       + [初始佈建 - A4T 常見問題集](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
       + [活動設定 - A4T 常見問題集](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
@@ -107,15 +106,13 @@ ht-degree: 70%
     + {hide-from-toc}[整合 [!DNL Adobe Target Recommendations] 和 [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/recs-ajo-integration.md)
     + Adobe Journey Optimizer使用案例 {#use-cases}
       + {hide-from-toc}[Adobe Journey Optimizer中最佳化使用案例 — 網頁和程式碼型管道](/help/main/c-integrating-target-with-mac/ajo/top-ajo-use-cases.md)
-      + {hide-from-toc}[在Adobe Journey Optimizer中透過A/B測試進行內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+      + 在Adobe Journey Optimizer中透過A/B測試進行{hide-from-toc}[內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
       + {hide-from-toc}[在網頁中新增或隱藏元件](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 客群](/help/main/c-integrating-target-with-mac/mmp.md)
   + 將Target與Adobe Experience Manager (AEM)整合 {#aem}
-    + [開始整合Target與AEM](/help/main/c-integrating-target-with-mac/aem/aem-target-integration.md)
-    + 體驗片段和內容片段 {#fragments}
-      + [開始使用AEM體驗片段和內容片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
-      + [AEM 體驗片段](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
-      + [AEM內容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
+    + [開始使用AEM體驗片段和內容片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+    + [AEM 體驗片段](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
+    + [AEM內容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
   + [將Target與Adobe Audience Manager (AAM)整合](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)
   + [與 Real-time Customer Data Platform 整合](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md)
   + [將 Target 與 Adobe Campaign 整合](c-integrating-target-with-mac/campaign-and-target.md)
@@ -252,7 +249,10 @@ ht-degree: 70%
     + [重新導向至 URL](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [建立可在可視化體驗撰寫器中運作的輪播](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [表單式體驗撰寫器](c-experiences/form-experience-composer.md)
-  + [單頁應用程式 (SPA) 可視化體驗撰寫器](c-experiences/spa-visual-experience-composer.md)
+  + 單頁應用程式 (SPA) 可視化體驗撰寫器 {#spa-vec-group}
+    + [開始使用SPA視覺化體驗撰寫器](c-experiences/spa-visual-experience-composer.md)
+    + [實作檢視SPA VEC](c-experiences/spa-implement-views.md)
+    + [SPA VEC的進階主題](c-experiences/spa-advanced-topics.md)
   + 產品建議 {#offers}
     + [開始使用優惠方案](c-experiences/c-manage-content/manage-content.md)
     + [建立產品建議資料夾](c-experiences/c-manage-content/create-content-folder.md)
@@ -263,8 +263,7 @@ ht-degree: 70%
     + [使用程式庫中的內容](c-experiences/c-manage-content/assets-working.md)
     + [搜尋和篩選內容](c-experiences/c-manage-content/filter-and-search-content.md)
     + [將動態資料傳遞至產品建議](c-experiences/c-manage-content/passing-profile-attributes-to-the-html-offer.md)
-    + [AEM體驗和內容片段](c-experiences/c-manage-content/aem-experience-fragments.md)
-+ 報告 {#reports}
++ 報表 {#reports}
   + [開始使用報告](c-reports/reports.md)
   + 報表設定 {#settings}
     + [開始使用報告設定](c-reports/c-report-settings/report-settings.md)
