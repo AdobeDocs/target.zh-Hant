@@ -49,7 +49,7 @@ ht-degree: 9%
 
 +++ 檢查目標帳戶{#section_4437D284448F4313BF953D4B6EDBACA6}上是否已啟用A4T
 
-定義[!DNL Analytics]活動時，在可以選取報表套裝之前，需要[!DNL Analytics]使用者帳戶和[!DNL Target]使用者帳戶。 必須依照A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions)的[許可權中所述來設定使用者帳戶。
+定義[!DNL Analytics]活動時，在可以選取報表套裝之前，需要[!DNL Analytics]使用者帳戶和[!DNL Target]使用者帳戶。 必須依照A4T[&#128279;](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions)的許可權中所述來設定使用者帳戶。
 
 當使用者是一個或多個[!DNL Experience Cloud]群組的成員，且這些群組具有[!DNL Analytics]和[!DNL Target]的存取權，並且擁有所有報表套裝的存取權後，使用[!DNL Analytics]建立A/B測試的選項應會顯示在&#x200B;**[!UICONTROL 建立活動]**&#x200B;下。
 

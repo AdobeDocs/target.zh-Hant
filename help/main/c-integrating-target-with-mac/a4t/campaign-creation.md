@@ -72,7 +72,7 @@ ht-degree: 11%
 
    若要建立&#x200B;**[!UICONTROL 自動分配]**&#x200B;或&#x200B;**[!UICONTROL 自動鎖定目標]**&#x200B;活動，請參閱自動分配和自動鎖定目標活動的[A4T支援](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)。
 
-1. 在活動建立流程的&#x200B;**[!UICONTROL 設定]**&#x200B;步驟中，選擇&#x200B;**[!UICONTROL Adobe Analytics]**並指定公司。
+1. 在活動建立流程的&#x200B;**[!UICONTROL 設定]**&#x200B;步驟中，選擇&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;並指定公司。
    ![](assets/campaign_creation_1.png)
 
 1. 選擇一個報表套裝。

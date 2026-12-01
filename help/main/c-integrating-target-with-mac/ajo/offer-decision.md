@@ -92,7 +92,7 @@ ht-degree: 3%
 
 1. 按一下&#x200B;**[!UICONTROL 取代內容]**，然後按一下&#x200B;**[!UICONTROL 優惠決定]**。
 
-   編輯或建立[手動&#x200B;**[!UICONTROL A/B測試]**](/help/main/c-activities/t-test-ab/test-ab.md#types)或[**[!UICONTROL 體驗鎖定目標]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活動時，才可使用**[!UICONTROL &#x200B;優惠決定&#x200B;]**選項。 此選項不適用於其他活動型別。 選單中的可用選項會依所選元素而有所不同。
+   編輯或建立[手動&#x200B;**[!UICONTROL A/B測試]**](/help/main/c-activities/t-test-ab/test-ab.md#types)或[**[!UICONTROL 體驗鎖定目標]**](/help/main/c-activities/t-experience-target/experience-target.md) (XT)活動時，才可使用&#x200B;**[!UICONTROL &#x200B;優惠決定&#x200B;]**&#x200B;選項。 此選項不適用於其他活動型別。 選單中的可用選項會依所選元素而有所不同。
 
    視覺化體驗撰寫器中的![選項功能表](assets/options-menu.png)
 

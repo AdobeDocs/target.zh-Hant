@@ -44,7 +44,7 @@ ht-degree: 8%
 >
 >使用at.js 0.9.1版（或更新版本）建立活動時，不需要指定追蹤伺服器。 at.js程式庫會自動傳送追蹤伺服器值給[!DNL Target]，因此&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面上的&#x200B;**[!UICONTROL 追蹤伺服器]**&#x200B;欄位可以在活動建立期間保留空白。
 
-[!DNL Target]團隊同時支援at.js 1.*x*&#x200B;和at.js 2.*x*。 升級至任一主要版本的at.js最新更新，以確保支援的版本正在執行中。 如需詳細資訊，請參閱[ at.js 版本詳細資訊](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}。
+[!DNL Target]團隊同時支援at.js 1.*x*&#x200B;和at.js 2.*x*。 升級至任一主要版本的at.js最新更新，以確保支援的版本正在執行中。 如需詳細資訊，請參閱[&#x200B; at.js 版本詳細資訊](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}。
 
 ## 追蹤伺服器型別 {#tracking-server-types}
 

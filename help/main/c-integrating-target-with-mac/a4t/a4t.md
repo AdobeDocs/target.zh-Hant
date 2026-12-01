@@ -118,7 +118,7 @@ A4T報告可在[!DNL Target]中使用，也可以在[!DNL Analytics]中開啟。
 
 ![A4T報表的表格檢視，其中包含每個體驗的不重複訪客、轉換率、提升度和信賴度欄](assets/a4t_report_graph1.png)
 
-若要在[!DNL Analytics] （而非[!DNL Target]）中檢視報表，請按一下報表頂端的[在Analytics中檢視] ****。
+若要在[!DNL Analytics] （而非[!DNL Target]）中檢視報表，請按一下報表頂端的[在Analytics中檢視] **&#x200B;**。
 
 ## 分析教學課程的最佳作法 {#section_3438E6E77A464424B717A4FD333B84B2}
 

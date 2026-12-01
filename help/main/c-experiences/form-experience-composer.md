@@ -98,7 +98,7 @@ ht-degree: 4%
 
   1. 按一下&#x200B;**[!UICONTROL 「變更影像選件」]**。
   1. Select影像，然後按一下&#x200B;**[!UICONTROL 編輯連結]**。
-  1. 輸入URL或選取網站頁面，然後按一下[更新]。****
+  1. 輸入URL或選取網站頁面，然後按一下[更新]。**&#x200B;**
 
 * **[!UICONTROL 變更體驗片段]**：選取體驗片段。 請參閱[體驗片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)。
 * **[!UICONTROL 變更內容片段]**：選取內容片段。 請參閱[內容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)。
@@ -137,7 +137,7 @@ ht-degree: 4%
 
 1. （選擇性，適用於&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]**&#x200B;活動）若要在其他位置傳送內容，請按一下&#x200B;**[!UICONTROL 新增位置]**，然後設定位置和內容。
 
-1. 按一下「下一步&#x200B;****」，然後完成活動型別的其餘步驟：
+1. 按一下「下一步&#x200B;**&#x200B;**」，然後完成活動型別的其餘步驟：
 
    * [建立 A/B 測試](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
    * [建立體驗鎖定目標活動](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
