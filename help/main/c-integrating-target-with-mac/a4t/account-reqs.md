@@ -1,7 +1,7 @@
 ---
 keywords: Analytics作為報表來源；a4t；A4T；需求
 description: 瞭解如何使用Analytics for [!DNL Target] (A4T)設定在Adobe [!DNL Target]中建立Adobe Analytics型活動所需的使用者帳戶需求。
-title: A4T需要哪些使用者許可權需求？
+title: 使用者權限需求
 feature: Analytics for Target (A4T)
 role: Admin
 level: Intermediate
@@ -27,56 +27,55 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '308'
-ht-degree: 31%
+source-wordcount: '375'
+ht-degree: 6%
 ---
-# 使用者權限需求
+# 使用者權限需求 {#a4t-permissions}
 
-有關在 [!DNL Adobe Target] (A4T) 中建立 [!DNL Adobe Analytics] 型活動之使用者帳戶需求的資訊。
+>[!BEGINSHADEBOX]
 
-定義 [!DNL Analytics] 活動時，在可以選取報表套裝之前，您同時需要 [!DNL Analytics] 使用者帳戶和 [!DNL Target] 使用者帳戶。
+**在此頁面上：**&#x200B;瞭解在[!DNL Adobe Target] (A4T)中建立[!DNL Adobe Analytics]型活動的使用者帳戶需求。
 
-必須依下列各節所述來設定您的使用者帳戶:
+>[!ENDSHADEBOX]
+
+在[!DNL Target]中建立[!DNL Analytics]型活動需要[!DNL Analytics]使用者帳戶和[!DNL Target]使用者帳戶。 定義[!DNL Analytics]活動時，必須先設定兩個帳戶，才能選取報表套裝。 下表摘要列出需求，以及之後的各節說明如何滿足這些需求。
+
+| 產品 | 需求 |
+|---|---|
+| [!DNL Adobe Experience Cloud] | [!DNL Analytics]和[!DNL Target]使用者帳戶已連結至Adobe ID，且使用者是一個或多個[!DNL Experience Cloud]群組的成員，這些群組具有[!DNL Analytics]和[!DNL Target]的存取權。 |
+| [!DNL Adobe Analytics] | 使用者擁有報表套裝的存取權，且存取權已授與[!DNL Web Services Access]群組。 |
+| [!DNL Adobe Target] | 不需要其他權限。 |
 
 ## Adobe Experience Cloud {#section_3931A2FAD38F4A4FA92CC77B92AF3F0D}
 
-在[!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com)中完成下列工作：
+下列工作會連結使用者帳戶並設定其群組成員資格。 在[!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com)中完成這些作業。
 
-### 將解決方案帳戶連結至您的 Adobe ID
+### 將解決方案帳戶連結至Adobe ID
 
-[!DNL Analytics] 和 [!DNL Target] 使用者帳戶必須連結至 Adobe ID。
+[!DNL Analytics]和[!DNL Target]使用者帳戶必須連結至Adobe ID。
 
-如需詳細資訊，請參閱[組織和帳戶連結](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=zh-Hant)。
+如需詳細資訊，請參閱[組織和帳戶連結](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en)。
 
 ### 設定 Experience Cloud 群組成員資格
 
-您必須是具有 [!DNL Analytics] 和 [!DNL Target] 存取權之一或多個 [!DNL Experience Cloud] 群組的成員。
+使用者必須是一個或多個[!DNL Experience Cloud]群組的成員，這些群組具有[!DNL Analytics]和[!DNL Target]的存取權。
 
-如需詳細資訊，請參閱[管理Experience Cloud使用者和產品](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html?lang=zh-Hant)。
+如需詳細資訊，請參閱[管理Experience Cloud使用者和產品](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html)。
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 
-若要在指定的報表套裝上使用A4T，您必須擁有該報表套裝的存取權，並授與[!DNL Web Services Access]群組的存取權。
+若要在指定的報表套裝上使用A4T，使用者必須擁有該報表套裝的存取權，且必須授與[!DNL Web Services Access]群組的存取權。 下列步驟會檢查報表套裝存取權並設定群組存取權。
 
-1. 在&#x200B;**[!UICONTROL Admin Console]**&#x200B;中，按一下[!DNL Analytics]產品設定檔，然後按一下「**[!UICONTROL 許可權]**」標籤。
+1. 在&#x200B;**[!UICONTROL Admin Console]**&#x200B;中，按一下&#x200B;**[!DNL Analytics]**&#x200B;產品設定檔，然後按一下&#x200B;**[!UICONTROL 許可權]**&#x200B;索引標籤。 索引標籤會列出設定檔有權存取的報表套裝。
 
-   然後您可以檢視設定檔可存取的報表套裝。
+1. 請確定在[!DNL Target]中使用的報表套裝是使用者產品設定檔中列出的報表套裝之一。
 
-1. 確定您要在[!DNL Target]中存取的報告套裝是您所屬的產品設定檔中所列的其中一個。
-
-   下圖是存取所有報表套裝的產品設定檔範例：
+   下圖顯示具有所有報表套裝存取權的產品設定檔：
 
    ![Admin Console許可權索引標籤](/help/main/c-integrating-target-with-mac/a4t/assets/permissions-tab.png)
 
-1. 設定[!UICONTROL Web服務存取]群組的存取權。
-
-   必須存取[!DNL Analytics]中的[!UICONTROL Web服務存取]群組，才能使用[!DNL Analytics]做為[!DNL Target]的報告來源。
-
-
-## Adobe [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
-
-不需要其他權限。
+1. 設定&#x200B;**[!UICONTROL Web服務存取]**&#x200B;群組的存取權。 必須具備此存取權才能使用[!DNL Analytics]做為[!DNL Target]的報告來源。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

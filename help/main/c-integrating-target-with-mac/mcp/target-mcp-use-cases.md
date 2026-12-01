@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: Adobe Target MCP伺服器 — 使用案例和逐步說明
+title: Adobe Target MCP伺服器的使用案例和逐步說明
 description: 探索Adobe Target MCP伺服器的常見使用案例和逐步提示逐步解說。
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 0%
+source-wordcount: '925'
+ht-degree: 1%
 ---
-# [!DNL Adobe Target] MCP伺服器 — 使用案例和逐步說明 {#target-mcp-use-cases}
+# [!DNL Adobe Target] MCP伺服器的使用案例和逐步說明 {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解[!DNL Adobe Target] MCP伺服器從自然語言提示執行哪些工作，包括範例提示和AI助理使用的工具。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP伺服器可供&#x200B;**公用Beta**&#x200B;中的所有客戶使用。 目前在&#x200B;**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**&#x200B;和&#x200B;**ChatGPT**&#x200B;中支援。
 
-此頁面顯示您可以使用自然語言提示來完成[!DNL Adobe Target] MCP伺服器的工作，從快速查詢到多步驟分析和報告工作。
+[!DNL Adobe Target] MCP伺服器會處理以自然語言提示表示的工作，從快速查詢到多步驟分析和報告。
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ ht-degree: 0%
 
 ## 使用案例 {#mcp-use-cases}
 
-下列範例顯示如何使用自然語言與[!DNL Adobe Target] MCP伺服器互動：
+下列範例提示涵蓋[!DNL Adobe Target] MCP伺服器的主要工作：
 
 | 目標 | 範例提示 |
 |---|---|
@@ -57,37 +63,38 @@ ht-degree: 0%
 | **活動深入分析** | 「深入瞭解我的『夏季銷售橫幅』測試 — 效能是什麼樣子，是否有任何異常？」 |
 | **對象管理** | 「列出所有以行動使用者為目標的對象，並向我顯示他們相關聯的活動。」 |
 | **QA和預覽** | 「產生活動12345動的QA預覽URL，這樣我就能在啟用之前檢閱所有變體。」 |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **實作稽核** | 「已設定哪個at.js版本，以及目前作用中的回應Token為何？」 |
-| **變更稽核** | 「顯示過去30天內對活動98765數所做的所有變更，以及誰進行這些變更。」 |
+| **變更稽核** | 「顯示過去30天內對活動98765數所做的所有變更，以及變更對象。」 |
 | **建立A/B測試** | 「使用兩個體驗，建立名為『首頁主圖影像測試』的A/B測試：『Control』和『Variant』，將目標鎖定於首頁主圖mbox。」 |
-| **建立選件** | 「使用『所有夏季專案20%優惠』促銷橫幅，建立名為『夏季促銷橫幅』的HTML優惠。」 |
+| **建立選件** | 「使用『所有夏季專案20%優惠』促銷橫幅，建立名為『夏季優惠橫幅』的HTML優惠。」 |
 | **建立對象** | 「在CA中建立名為『來自加州的行動訪客』的受眾，鎖定行動使用者。」 |
-| **建立XT活動** |「建立稱為『地理Personalization』的體驗鎖定目標活動，對來自不同地區的訪客顯示不同的主圖橫幅。」 |
-| **排程活動** | 「更新活動12345程表，使其從6月1日開始，到6月30日結束。」 |
+| **建立XT活動** | 「建立稱為『地理Personalization』的體驗鎖定目標活動，對來自不同地區的訪客顯示不同的主圖橫幅。」 |
+| **排程活動** | 「更新活動12345動的時間表，使其從6月1日開始，到6月30日結束。」 |
 | **啟動或暫停** | 「啟用活動12345」或「暫停首頁主圖測試」。 |
-| **更新流量分割** | 「將活動12345的流量分割變更為控制項70%和變體A30%。」 |
+| **更新流量分割** | 「將活動12345的流量分割變更為70%控制和30%變體A。」 |
 | **新增變體** | 「使用選件67890件12345，將名為&#39;Holiday Theme&#39;的新變體新增至A/B活動。」 |
+
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 
 ## 使用案例逐步解說 {#mcp-use-case-walkthroughs}
 
-下列逐步說明如何在[!DNL Adobe Target] MCP伺服器上使用自然語言提示來完成一般工作。
+每個逐步解說都會提示使用者輸入常見任務，以及AI助理用來完成任務的工具。
 
-+++建立A/B測試
++++建立 A/B 測試
 
 **提示：**
 「使用兩個體驗建立名為『首頁主圖影像測試』的A/B測試：『Control』顯示目前的主圖，而『Variant』顯示全新夏季主題的主圖影像。 定位首頁mbox。」
 
-AI助理使用`create_ab_activity`工具，以您描述的組態建立活動。 此工具會傳回新活動ID，並對建立的體驗進行確認。
+AI助理使用`create_ab_activity`工具，以描述的設定建立活動。 此工具會傳回新活動的ID並確認已建立的體驗。
 
 +++
 
-+++檢查活動績效
++++檢查活動的效能
 
 **提示：**
 「顯示過去30天我的『結帳流程最佳化』活動的效能量度。」
 
-AI助理使用`get_ab_performance_report`或`get_xt_performance_report` （視活動型別而定）來擷取指定時間範圍的轉換率、訪客計數和其他量度。
+AI助理會根據活動型別使用`get_ab_performance_report`或`get_xt_performance_report`來擷取指定時間範圍的轉換率、訪客計數和其他量度。
 
 +++
 
@@ -96,7 +103,7 @@ AI助理使用`get_ab_performance_report`或`get_xt_performance_report` （視�
 **提示：**
 「使用『所有夏季專案20%折扣』的促銷橫幅，建立名為『夏季促銷橫幅』的HTML優惠。」
 
-AI助理使用`create_target_offer`工具建立具有您指定HTML內容的選件，並傳回具有新選件ID的確認。
+AI助理使用`create_target_offer`工具建立具有指定HTML內容的選件，並傳回含有新選件ID的確認。
 
 +++
 
@@ -105,7 +112,7 @@ AI助理使用`create_target_offer`工具建立具有您指定HTML內容的選�
 **提示：**
 「建立名為『來自加州的行動訪客』的受眾，鎖定位於加州的行動裝置上的使用者。」
 
-AI助理會使用`create_target_audience`工具，搭配從您的說明衍生的適當目標規則。
+AI助理使用`create_target_audience`工具搭配從描述衍生的鎖定目標規則。
 
 +++
 
@@ -114,7 +121,7 @@ AI助理會使用`create_target_audience`工具，搭配從您的說明衍生的
 **提示：**
 「產生活動12345動的預覽URL，以便測試每個體驗。」
 
-AI助理會使用`preview_activity`工具產生可點選的URL，略過對象鎖定目標，讓您直接在瀏覽器中檢視每個體驗。
+AI助理會使用`preview_activity`工具產生可點選的URL，略過對象鎖定目標，因此每個體驗都可以在瀏覽器中直接檢視。
 
 +++
 
@@ -123,7 +130,7 @@ AI助理會使用`preview_activity`工具產生可點選的URL，略過對象鎖
 **提示：**
 「建立稱為『地理Personalization』的體驗鎖定目標活動，對來自不同地區的訪客顯示不同的主圖橫幅。」
 
-AI助理使用`create_xt_activity`，根據您描述的地區，以對象體驗對應來建置活動。
+AI助理使用`create_xt_activity`來建置活動，其對象型體驗對應會依循所說明的區域。
 
 +++
 

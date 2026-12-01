@@ -1,7 +1,7 @@
 ---
 keywords: faq;常見問題集;analytics for target;a4T;提升度;隨選;報表產生器;可信度
-description: 為[!DNL Target] (A4T)使用Analytics時，尋找提升度和可信度的相關問題解答。 A4T可讓您對[!DNL Target]個活動使用Analytics報告。
-title: 哪裡可以找到A4T的提升度和可信度相關資訊？
+description: 為[!DNL Target] (A4T)使用Analytics時，尋找提升度和可信度的相關問題解答。 A4T可為[!DNL Target]個活動啟用Analytics報告。
+title: 提升度和可信度 - A4T 常見問答集
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -20,61 +20,58 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '550'
-ht-degree: 21%
+source-wordcount: '537'
+ht-degree: 4%
 ---
-# 提升度和可信度 - A4T 常見問題集
+# 提升度和可信度 - A4T 常見問答集 {#a4t-faq-lift-and-confidence}
 
-此主題包含使用[!DNL Adobe Analytics]做為[!DNL Adobe Target] (A4T)的報表來源時，經常詢問關於提升度和可信度問題的回答。
+>[!BEGINSHADEBOX]
 
-## 我可以對 A4T 執行離線計算嗎? {#section_55B5B750E17D414CAECBEECE27B15D81}
+**在此頁面上：**&#x200B;瞭解使用[!DNL Analytics]做為[!DNL Target] (A4T)的報告來源時，提升度和可信度常見問題的解答。
 
-+++回答
-您可以為 A4T 執行離線計算，但是它需要在 [!DNL Analytics] 中進行資料匯出的步驟。 如需詳細資訊，請參閱[A/Bn測試中的統計計算](/help/main/c-reports/statistical-methodology/statistical-calculations.md)。
+>[!ENDSHADEBOX]
 
-+++
+此頁面回答使用[!DNL Adobe Analytics]做為[!DNL Adobe Target] (A4T)的報告來源時，關於提升度和可信度的常見問題。
 
-## 如何計算提升度? {#section_8CAE788EED5646C4B1D64A0D22070734}
++++ A4T的離線計算
 
-+++回答
-提升度是控制頁面結果與成功測試變量之間的百分比差異。
+可以對A4T執行離線計算，但是它們需要在[!DNL Analytics]中進行資料匯出的步驟。 如需詳細資訊，請參閱[A/Bn測試中的統計計算](/help/main/c-reports/statistical-methodology/statistical-calculations.md)。
 
 +++
 
-## 如何計算可信度? {#section_97DB24D833E742988318CA65DA65DAD9}
++++ 如何計算提升度和可信度
 
-+++回答
-信賴等級是以百分比表示並等於`1 - p-value`的機率，其中`p-value`是從t檢定算出的。 檢視A/Bn測試中的[統計計算](/help/main/c-reports/statistical-methodology/statistical-calculations.md)。
+**提升度**&#x200B;是控制頁結果與成功測試變體之間的百分比差異。
+
+**信賴度**&#x200B;是以百分比表示的機率，等於`1 - p-value`，其中`p-value`是從t檢定的計算。 如需詳細資訊，請參閱[A/Bn測試中的統計計算](/help/main/c-reports/statistical-methodology/statistical-calculations.md)。
 
 +++
 
-## 為什麼看不到已計算量度的提升度和可信度？ {#lift-confidence}
++++ 提升度和可信度在計算量度上無法使用
 
-+++回答
-提升度和可信度函式目前不支援計算量度。 Analytics會在彙總層級計算量度，而非訪客層級。 信賴度尤其是一種訪客層級的計算。
+提升度和可信度函式目前不支援計算量度。 [!DNL Analytics]在彙總層級計算量度，而不是在訪客層級計算。 信賴度尤其是一種訪客層級的計算。
 
-提升度和可信度支援非計算（標準）事件。 它們會成為提升函式中的分子；分子不能是計算本身。 分母是標準化量度（曝光數、造訪次數或訪客）。 標準事件的部分範例包括訂購、收入、活動轉換、自訂事件1-1000等。 提升度和可信度支援常見的最佳化量度，例如交談率（訂單/訪客）和RPV （收入/訪客）。
+提升度和可信度支援非計算（標準）事件。 它們會成為提升度函式中的分子。 分子不能是計算本身。 分母是標準化量度（曝光數、造訪次數或訪客）。 標準事件的部分範例包括訂購、收入、活動轉換、自訂事件1-1000等。 提升度和可信度支援常見的最佳化量度，例如轉換率（訂單/訪客）和RPV （收入/訪客）。
 
 不支援的量度或使用案例包括：
 
-* 平均訂購值（收入/訂購、每位訪客）。 不支援AOV，因為分子是計算量度。 建議改為考慮兩個影響AOV的量度：每位訪客帶來的收入和轉換率。
-* 作為標準事件總和的計算量度。 例如，您可以將10個不同的潛在客戶表單追蹤為10個不同的事件，然後將它們相加以取得潛在客戶提交總數。 追蹤這些事件的建議方法是，在Analytics中實作單一銷售機會提交事件，然後使用eVar收集銷售機會表單的型別。 使用此方法所需的變數較少，並可確保您可在提升度和信賴函式中使用單一銷售機會提交量度。
+* 平均訂購值（收入/訂購、每位訪客）。 不支援AOV，因為分子是計算量度。 建議改為考量AOV的兩個影響量度：每位訪客帶來的收入和轉換率。
+* 作為標準事件總和的計算量度。 例如，您可以在十個不同的事件中追蹤10個不同的潛在客戶表單，然後將其新增在一起，以取得潛在客戶提交的總數。 若要追蹤這些事件，建議在[!DNL Analytics]中實作單一銷售機會提交事件，然後使用eVar收集銷售機會表單的型別。 此方法所需的變數較少，並確保在提升度和信賴函式中可以使用單一銷售機會提交量度。
 
 +++
 
-## A4T 如何處理可信度計算? {#section_66115EAF1BA34F7A8FCED7B08DA4F99C}
++++ A4T中的信賴度計算
 
-+++回答
-[!DNL Adobe Analytics]將所有量度視為非二進位，因此計算可信度/p值的方式與在一般t測試中使用二進位量度不同。 具體來說，A4T使用的計算允許每個使用者都有連續的量度結果（不僅僅每個使用者為1或0），因此每個體驗的變異數（或相關的標準差）必須適當地計算。 極端訂單不予考慮。 此外，信賴度計算不會針對多個選件套用Bonferroni校正。
+[!DNL Adobe Analytics]將所有量度視為非二進位，因此計算可信度和p值的方式與在一般t測試中使用二進位量度不同。 具體來說，A4T使用的計算允許每個使用者都有連續的量度結果（不僅僅是每個使用者的1或0），因此每個體驗的變異數（或相關的標準差）必須適當地計算。 極端訂單不予考慮。 此外，信賴度計算不會針對多個選件套用Bonferroni校正。
 
 +++
 
-## 提升度和可信度可用在隨選和報表產生器中嗎? 如果不是原生功能，我可以在其中自行操作嗎？ {#section_D8BB69AE700B4C5CB5FD28DB51F9A4E9}
++++ Ad Hoc Analysis和Report Builder中的提升度和可信度
 
-+++回答
-提升度和可信度在隨選或報表產生品中沒有作用，您也不能自行對連續變數做這種計算。 可手動針對二進位量度進行計算嗎?
+提升度和可信度在Ad Hoc Analysis或Report Builder中無法運作，且無法手動計算連續變數。 您可以手動計算二進位量度的值。
+
 +++
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-lift-and-confidence.md}}

@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -31,7 +31,7 @@ ht-degree: 3%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解更新的[!DNL Adobe Target]視覺化體驗撰寫器&#x200B;**(VEC)的選項：導軌、**&#x200B;[!UICONTROL &#x200B;設計&#x200B;]&#x200B;**畫布、影像、文字和HTML的編輯選項，以及DOM路徑。**
+**在此頁面上：**&#x200B;瞭解更新的[!DNL Adobe Target]視覺化體驗撰寫器&#x200B;]**(VEC)的選項：導軌、**[!UICONTROL &#x200B;設計&#x200B;]**畫布、影像、文字和HTML的編輯選項，以及DOM路徑。**[!UICONTROL 
 
 >[!ENDSHADEBOX]
 
@@ -63,7 +63,7 @@ VEC左側的[!UICONTROL 體驗]邊欄會管理活動的體驗：它會檢視、�
 
 * **檢視體驗**：按一下體驗，即可在[!UICONTROL 設計]畫布中顯示。
 * **新增體驗**：按一下&#x200B;**[!UICONTROL 新增]**&#x200B;圖示（![新增圖示](/help/main/assets/icons/Add.svg)）以建立體驗，然後視需要加以設定。
-* **重新命名體驗**：按一下&#x200B;**[!UICONTROL 重新命名]**&#x200B;圖示（![重新命名圖示](/help/main/assets/icons/Rename.svg)）以顯示[!UICONTROL 重新命名體驗]對話方塊。 指定新名稱，然後按一下[儲存]。**&#x200B;**
+* **重新命名體驗**：按一下&#x200B;**[!UICONTROL 重新命名]**&#x200B;圖示（![重新命名圖示](/help/main/assets/icons/Rename.svg)）以顯示[!UICONTROL 重新命名體驗]對話方塊。 指定新名稱，然後按一下[儲存]。****
 * **複製、刪除或重新導向體驗**：按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmall.svg) ），然後選擇&#x200B;**[!UICONTROL 複製]**、**[!UICONTROL 刪除]**&#x200B;或&#x200B;**[!UICONTROL 重新導向至URL]**。
 
 ### 活動設定/設定 {#settings}
@@ -226,7 +226,7 @@ VEC會將其動作分組為功能表選項，以加速工作：
 * 設定文字的屬性（粗體、斜體、底線或刪除線） （ ![選擇文字屬性圖示](/help/main/assets/icons/Text.svg) ）。
 * 設定文字的對齊方式（靠左、置中、靠右或左右對齊） （ ![文字對齊方式圖示](/help/main/assets/icons/TextAlignCenter.svg) ）。
 * 插入連結（ ![插入連結圖示](/help/main/assets/icons/Link.svg) ）。
-* 以HTML選件[體驗片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)或[建議](/help/main/c-recommendations/recommendations-as-an-offer.md)取代內容。
+* 以HTML選件[體驗片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)或[建議](/help/main/c-recommendations/recommendations-as-an-offer.md)取代內容。
 * 編輯HTML （![插入HTML圖示](/help/main/assets/icons/Code.svg) ）。
 * 新增個人化（![新增Personalization圖示](/help/main/assets/icons/PersonalizationField.svg) ）。
 * 刪除文字（ ![刪除圖示](/help/main/assets/icons/Delete.svg) ）。

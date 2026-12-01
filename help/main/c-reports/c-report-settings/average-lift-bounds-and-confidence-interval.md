@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,7 +23,7 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->此功能僅在[!UICONTROL 表格]檢視中檢視報表時可用。 此功能無法供以[&#x200B; Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 的活動使用。
+>此功能僅在[!UICONTROL 表格]檢視中檢視報表時可用。 此功能無法供以[ Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的活動使用。
 
 ## 解讀資料 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
@@ -55,7 +55,7 @@ ht-degree: 59%
 
 ## 瞭解如何決定提升度的信賴區間 {#pdf}
 
-如需詳細資訊，請下載提升度pdf檔案[&#128279;](/help/main/assets/confidence_interval_lift.pdf)的信賴區間。
+如需詳細資訊，請下載提升度pdf檔案](/help/main/assets/confidence_interval_lift.pdf)的[信賴區間。
 
 ## 如何計算提升度界限？ {#section_1D360781D972483693680BE0F07AEAD1}
 

@@ -1,7 +1,7 @@
 ---
 keywords: faq；常見問題集；analytics for target；a4T；分類；分類匯入程式；post-tnt-action；事件程式碼
 description: 尋找有關分類和使用[!UICONTROL Analytics for Target] (A4T)問題的解答。
-title: 我可以在哪裡找到有關使用A4T分類的資訊？
+title: 分類 - A4T 常見問答集
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -20,44 +20,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 25%
+source-wordcount: '343'
+ht-degree: 7%
 ---
-# 分類 - A4T 常見問題集
+# 分類 - A4T 常見問答集 {#a4t-faq-classifications}
 
-此主題包含經常詢問關於分類和使用[!DNL Analytics]做為[!DNL Target] (A4T)報表來源問題的回答。
+>[!BEGINSHADEBOX]
 
-## 使用[!UICONTROL 分類匯入工具]下載分類之後，如何讓post-tnt-action值與活動名稱相配？ {#section_6045DAC488B248418F430E663C38D001}
+**在此頁面：**&#x200B;瞭解如何使用[!DNL Target] (A4T)的[!DNL Analytics]分類來比對`post_tnt_action`值與活動名稱。
 
-+++回答
-您可以從管理工具[分類匯入工具](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=zh-Hant)下載 A4T/TNT 字串的分類。 匯出清單中的變數稱為「TNT」。 下載的資料包括活動、體驗等等的易記名稱。
+>[!ENDSHADEBOX]
 
-此查詢檔案對於接收[!DNL Adobe]點按資料流摘要的客戶非常有用。 此檔案提供易記名稱給 `post_tnt` 和 `post_tnt_action` 欄。
+使用[!UICONTROL Classifications Importer]下載分類之後，`post_tnt_action`值就可以與活動名稱相符。 此頁面說明如何以及說明TNT字串的格式。
 
-對於標準[!UICONTROL A/B測試]和[!UICONTROL 體驗鎖定目標] (XT)活動，TNT字串的格式為：
+## 下載分類
 
-```
-activityID:experienceID:targettype|event
-```
+A4T/TNT字串的分類可從管理工具[分類匯入工具](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)下載。 匯出清單中的變數稱為「TNT」。 下載的資料包含活動、體驗等的易記名稱。
 
-對於[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動，TNT字串的格式為：
+此查詢檔案對於接收[!DNL Adobe]點按資料流資料摘要的客戶非常有用。 此檔案提供易記名稱給 `post_tnt` 和 `post_tnt_action` 欄。
 
-```
-activityId:experienceId:targettype:algorithmId|event
-```
+## TNT字串格式 {#tnt-string-format}
 
-* `targettype` = `targettype`和`algorithmId`是[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動所使用的內部識別碼。
-* Event = 0 代表體驗進入。
-* Event = 1 代表體驗造訪。
-* Event = 2 代表活動曝光次數。
-* 事件= 3-32766代表Analytics成功量度ID。
-* Event = 32767 代表活動轉換。
-* 事件–1或65535表示已將使用者從活動或體驗中移除。 訪客轉換時經常會發生這種情況。 訪客已從體驗中釋放，現在可以符合任何其他體驗的資格。
+TNT字串的格式取決於活動型別。
 
-您可以使用[瀏覽器匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=zh-Hant)或[FTP匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=zh-Hant)，經常從UI匯入分類檔案。 您也可以聯絡「工程服務」，連同點擊資料摘要一起取得此檔案作為查閱表。
+| 活動類型 | 格式 |
+|---|---|
+| 標準&#x200B;**[!UICONTROL A/B測試]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT) | `activityID:experienceID:targettype\|event` |
+| **[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-+++
+`targettype`和`algorithmId`值是[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動所使用的內部識別碼。
+
+`event`值是下列其中一項：
+
+| 事件 | 含義 |
+|---|---|
+| 0 | 體驗入口。 |
+| 1 | 體驗造訪。 |
+| 2 | 活動印象。 |
+| 3-32766 | [!DNL Analytics]成功量度識別碼。 |
+| 32767 | 活動轉換。 |
+| -1或65535 | 使用者會從活動或體驗中移除。 訪客轉換時經常會發生這種情況。 訪客已從體驗中釋放，現在可以符合任何其他體驗的資格。 |
+
+## 匯入分類檔案
+
+可以使用[瀏覽器匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)或[FTP匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)，經常從UI匯入分類檔案。 也可以透過工程技術服務取得檔案作為查詢表以及點按資料流饋送。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

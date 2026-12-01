@@ -1,7 +1,7 @@
 ---
 keywords: 內容資料庫；資產；搜尋；篩選器
-description: 探索如何在[!UICONTROL 選件]資料庫中搜尋程式碼和影像選件。
-title: 如何搜尋優惠資料庫中的內容？
+description: 瞭解如何在[!UICONTROL 選件]資料庫中依關鍵字搜尋代碼選件和影像選件，以及如何使用篩選器縮小結果。
+title: 搜尋和篩選內容
 feature: Experiences and Offers
 role: User
 level: Beginner
@@ -19,49 +19,58 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '281'
+source-wordcount: '373'
 ht-degree: 0%
 ---
-# 搜尋和篩選內容
+# 搜尋和篩選內容 {#search-offers}
 
-在[!DNL Adobe Target]的[!UICONTROL 選件]資料庫中，依關鍵字搜尋資產。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!DNL Adobe Target]的[!UICONTROL 選件]資料庫中依關鍵字搜尋代碼選件和影像選件，以及如何使用篩選器縮小結果。
+
+>[!ENDSHADEBOX]
+
+可依關鍵字搜尋[!DNL Adobe Target]的[!UICONTROL 選件]資料庫，以找出代碼選件和影像選件。 篩選條件接著會調整結果。
 
 ## 依關鍵字搜尋代碼選件
 
+在[!UICONTROL 代碼選件]頁面上執行關鍵字搜尋，可依名稱或其AEM路徑與標籤來尋找代碼選件。
+
 1. 按一下&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**。
-1. 在&#x200B;**[!UICONTROL 搜尋範圍]**&#x200B;方塊中輸入所需的關鍵字。
+1. 在&#x200B;**[!UICONTROL 搜尋範圍]**&#x200B;方塊中輸入關鍵字。
 
-   您可以使用下拉式清單，依[!UICONTROL 選件名稱]、[!UICONTROL AEM路徑]或[!UICONTROL AEM標籤]來篩選。
+   方塊旁邊的下拉式清單將搜尋限製為&#x200B;**[!UICONTROL 選件名稱]**、**[!UICONTROL AEM路徑]**&#x200B;或&#x200B;**[!UICONTROL AEM標籤]**。
 
-   您也可以使用[!UICONTROL 型別]、[!UICONTROL Source]和[!UICONTROL AEM型別]選項進行篩選，方法是按一下[!UICONTROL 顯示篩選器]圖示![顯示篩選器圖示](/help/main/assets/icons/Filter.svg)進一步縮小搜尋範圍。
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/offers_edit.png)
+
+1. （選擇性）若要調整搜尋，請按一下&#x200B;**[!UICONTROL 顯示篩選器]**&#x200B;圖示（![顯示篩選器圖示](/help/main/assets/icons/Filter.svg)），然後依&#x200B;**[!UICONTROL 型別]**、**[!UICONTROL Source]**&#x200B;或&#x200B;**[!UICONTROL AEM型別]**&#x200B;篩選。
 
 ## 依關鍵字搜尋影像選件 {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
+在[!UICONTROL 影像選件]頁面上的關鍵字搜尋會找出影像選件，而且搜尋窗格的篩選條件會依檔案屬性、狀態和分數來縮小結果。
+
 1. 按一下&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 影像選件]**。
-
-1. （選擇性）在[!UICONTROL 卡片檢視]和[!UICONTROL 清單檢視]之間切換，按一下[!UICONTROL 資產]資料庫右上角的[!UICONTROL 卡片檢視]圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 清單檢視]圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
+1. （選擇性）若要在[!UICONTROL 卡片檢視]與[!UICONTROL 清單檢視]之間切換，請按一下[!UICONTROL 選件]資料庫右上角的[!UICONTROL 卡片檢視]圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 清單檢視]圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
 1. 按一下左上角的&#x200B;**[!UICONTROL 僅內容]**&#x200B;圖示（![僅內容圖示](/help/main/assets/icons/RailLeft.svg)）以顯示搜尋方塊。
-1. 在搜尋方塊中，輸入您要尋找之資產的關鍵字，然後按[!UICONTROL Enter]。
-1. （視條件而定）使用左側的&#x200B;**[!UICONTROL 篩選和選項]**&#x200B;窗格來調整您的搜尋。
+1. 在搜尋方塊中輸入要尋找之資產的關鍵字，然後按&#x200B;**[!UICONTROL Enter]**。
+1. （視條件而定）若要縮小搜尋範圍，請使用左側的&#x200B;**[!UICONTROL 篩選器和選項]**&#x200B;窗格。
 
-   您可以依下列條件篩選：
+   下列為可使用的篩選：
 
-   * **[!UICONTROL 檔案型別]**：
-     * [!UICONTROL 影像]
-     * [!UICONTROL 檔案]
-     * [!UICONTROL 多媒體]
-     * [!UICONTROL 封存]
-   * **[!UICONTROL 檔案大小]**：使用滑桿來選取想要的檔案大小： [!UICONTROL 最小]、[!UICONTROL 小]、[!UICONTROL Medium]、[!UICONTROL 大]或[!UICONTROL 最大]。
-   * **[!UICONTROL 上次修改時間]**：使用滑桿來選取時段： [!UICONTROL 最近]、[!UICONTROL 小時]、[!UICONTROL 天]、[!UICONTROL 周]、[!UICONTROL 月]、[!UICONTROL 年]或[!UICONTROL 所有Assets]。
-   * **[!UICONTROL 核准狀態]**：[!UICONTROL 已核准]或[!UICONTROL 已拒絕]
-   * **[!UICONTROL 到期狀態]**： [!UICONTROL 已到期]。
-   * **[!UICONTROL 平均評分]**： 1到5。
-   * **[!UICONTROL 方向]**： [!UICONTROL 水準]、[!UICONTROL 垂直]或[!UICONTROL 方形]。
-   * **[!UICONTROL 樣式]**： [!UICONTROL 色彩]或[!UICONTROL 黑白]。
-   * **[!UICONTROL 使用分數]**： [!UICONTROL 最小值]到[!UICONTROL 最大值]。
-   * **[!UICONTROL 曝光分數]**： [!UICONTROL 最小值]到[!UICONTROL 最大值]。
-   * **[!UICONTROL 按一下分數]**： [!UICONTROL 最小值]至[!UICONTROL 最大值]。
+   | 篩選 | 值 |
+   |--- |--- |
+   | **[!UICONTROL 檔案型別]** | **[!UICONTROL 影像]**，**[!UICONTROL 檔案]**，**[!UICONTROL 多媒體]**，**[!UICONTROL 封存]** |
+   | **[!UICONTROL 檔案大小]** | 滑桿： **[!UICONTROL 最小]**、**[!UICONTROL 小]**、**[!UICONTROL Medium]**、**[!UICONTROL 大]**、**[!UICONTROL 最大]** |
+   | **[!UICONTROL 上次修改時間]** | 時間週期的滑桿： **[!UICONTROL 最近]**，**[!UICONTROL 小時]**，**[!UICONTROL 天]**，**[!UICONTROL 周]**，**[!UICONTROL 月]**，**[!UICONTROL 年]**，**[!UICONTROL 所有Assets]** |
+   | **[!UICONTROL 核准狀態]** | **[!UICONTROL 已核准]**，**[!UICONTROL 已拒絕]** |
+   | **[!UICONTROL 到期狀態]** | **[!UICONTROL 已過期]** |
+   | **[!UICONTROL 平均評分]** | 1到5 |
+   | **[!UICONTROL 方向]** | **[!UICONTROL 水準]**，**[!UICONTROL 垂直]**，**[!UICONTROL 方形]** |
+   | **[!UICONTROL 樣式]** | **[!UICONTROL 色彩]**，**[!UICONTROL 黑白]** |
+   | **[!UICONTROL 使用分數]** | **[!UICONTROL 最小]**&#x200B;到&#x200B;**[!UICONTROL 最大]** |
+   | **[!UICONTROL 曝光分數]** | **[!UICONTROL 最小]**&#x200B;到&#x200B;**[!UICONTROL 最大]** |
+   | **[!UICONTROL 點按分數]** | **[!UICONTROL 最小]**&#x200B;到&#x200B;**[!UICONTROL 最大]** |
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: 常見問題集、常見問題集、Analytics For Target、區段、A4T、共用報表
-description: 尋找在使用Analytics for [!DNL Target] (A4T)時共用量度、對象和報表的常見問題集。 A4T可讓您對Adobe [!DNL Target]活動使用Analytics報告。
-title: 何處可以找到A4T中共用量度、對象和報表的常見問題集？
+description: 尋找在使用Analytics for [!DNL Target] (A4T)時共用量度、對象和報表的常見問題集。 A4T可為[!DNL Target]個活動啟用Analytics報告。
+title: 共用量度、對象和報表 - A4T 常見問答集
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -24,29 +24,33 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 65%
+source-wordcount: '249'
+ht-degree: 8%
 ---
-# 共用量度、客群和報表 - A4T 常見問題集
+# 共用量度、對象和報表 - A4T 常見問答集 {#a4t-faq-sharing-metrics-audiences-reports}
 
-此主題包含使用 Analytics 做為 Target 報表來源 (A4T) 時經常詢問關於共用量度、客群和報表問題的回答。
+>[!BEGINSHADEBOX]
 
-## 如何為使用者策展報表? {#section_24176388591A488C86F972213CD6A123}
+**在此頁面上：**&#x200B;瞭解使用[!DNL Analytics]做為[!DNL Target] (A4T)的報告來源時，關於共用量度、對象和報告的常見問題解答。
 
-+++回答
-您通常會為不同的使用者群組建立測試檢視，讓他們更輕鬆查看測試結果。 在 Analytics 中，可建立書籤來儲存目前的報表檢視，包括量度、日期範圍、區段和其他資料。
+>[!ENDSHADEBOX]
 
-如需詳細資訊，請參閱[書籤管理員](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=zh-Hant)。
+此頁面回答使用[!DNL Adobe Analytics]做為[!DNL Adobe Target] (A4T)的報告來源時，關於共用量度、對象和報告的常見問題。
+
++++ 為不同的使用者群組組織報表
+
+通常會為不同的使用者群組建立測試檢視，讓他們更輕鬆地檢視測試結果。 在[!DNL Analytics]中，可建立書籤以儲存目前的報表檢視，包括量度、日期範圍、區段和其他資料。
+
+如需詳細資訊，請參閱[書籤管理員](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)。
 
 +++
 
-## 如何確保與我的最佳化團隊共用量度和區段? {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ 與最佳化團隊共用量度和區段
 
-+++回答
-如果您在測試中使用特殊量度和區段，可考慮為您的最佳化團隊建立使用者群組。 請讓群組而非個別成員來共用這些量度和區段，以確保他們皆能夠存取區段和量度。 只有管理員才能與群組共用。
+當特殊量度和區段用於測試時，請考慮為最佳化團隊建立使用者群組。 請將這些量度和區段共用給群組（而非個別成員），確保所有成員都能存取區段和量度。 只有管理員才能與群組共用。
 
-請參閱[共用區段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=zh-Hant)和[共用計算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=zh-Hant)。
+如需詳細資訊，請參閱[共用區段](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html)和[共用計算量度](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)。
 
 +++

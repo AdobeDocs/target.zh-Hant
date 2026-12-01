@@ -1,7 +1,7 @@
 ---
 keywords: Experience Cloud Audiences;對象
 description: 瞭解Adobe Experience Cloud Audiences如何讓Experience Cloud應用程式通訊並與其他Adobe應用程式共用網站訪客的相關資訊。
-title: 如何在Target中使用Adobe Experience Cloud Audiences？
+title: Experience Cloud 受眾
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -20,20 +20,26 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 13%
+source-wordcount: '127'
+ht-degree: 14%
 ---
-# Experience Cloud 客群
+# Experience Cloud 受眾 {#experience-cloud-audiences}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解[!DNL Adobe Experience Cloud audiences]如何讓[!DNL Experience Cloud]應用程式分享網站訪客的相關資訊，並觀看將[!DNL Target]與訪客整合的相關影片。
+
+>[!ENDSHADEBOX]
 
 [!DNL Adobe Experience Cloud audiences]讓[!DNL Experience Cloud]應用程式能夠通訊並分享網站訪客的相關資訊，讓每個應用程式都可以使用相同的資料。
 
-在&#x200B;*Experience Cloud介面與管理指南*&#x200B;中瞭解[Experience Cloud對象](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hant&?lang=zh-Hant) （對象庫）。
+如需詳細資訊，請參閱[Experience Cloud對象](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hant) （對象庫）。
 
-## 影片：將[!DNL Target]與[!DNL Experience Cloud Audiences]整合(10:48)
+## 影片：將[!DNL Target]與[!DNL Experience Cloud Audiences]整合(10:48) {#video}
 
-在本影片中，您將瞭解如何：
+影片涵蓋下列學習目標：
 
 * 說明透過[!DNL Analytics]和[!DNL Audience Manager]建立和使用對象的方式
 * 說明如何從其他[!DNL Adobe]解決方案匯入對象

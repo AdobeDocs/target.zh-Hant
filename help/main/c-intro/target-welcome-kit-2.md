@@ -51,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -97,8 +97,8 @@ ht-degree: 72%
 
 | 實施類型 | 詳細資料 |
 | --- | --- |
-| 用戶端 | 透過 [!DNL Target] 的實施，[!DNL Target] 會將與活動相關聯的體驗直接傳送至用戶端瀏覽器。 瀏覽器會決定要顯示哪個體驗，然後顯示其內容。 透過使用者端，您可以使用WYSIWYG編輯器、**[!UICONTROL 視覺化體驗撰寫器]** (VEC)或非視覺化介面&#x200B;**[!UICONTROL 表單式體驗撰寫器]**，來建立您的測試和個人化體驗。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant){target=_blank}。 |
-| 伺服器端 | 在此類型的 [!DNL Target] 實施中，用戶端裝置會透過您的伺服器請求體驗，您的伺服器會將該請求傳送至 [!DNL Target]，[!DNL Target] 會將回應傳回至您的伺服器，而您的伺服器會決定要傳送哪個體驗至用戶端裝置，以供其呈現。 該體驗不需要顯示在瀏覽器中；它可以透過語音助理或某些其他非視覺體驗或非瀏覽器型裝置，在電子郵件或資訊站中顯示。 由於伺服器位於用戶端與 [!DNL Target] 之間，如果您需要更多控制和安全性，或有要在伺服器上執行的複雜後端程序，這種類型的實施也是非常理想的選擇。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}。 |
+| 用戶端 | 透過 [!DNL Target] 的實施，[!DNL Target] 會將與活動相關聯的體驗直接傳送至用戶端瀏覽器。 瀏覽器會決定要顯示哪個體驗，然後顯示其內容。 透過使用者端，您可以使用WYSIWYG編輯器、**[!UICONTROL 視覺化體驗撰寫器]** (VEC)或非視覺化介面&#x200B;**[!UICONTROL 表單式體驗撰寫器]**，來建立您的測試和個人化體驗。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}。 |
+| 伺服器端 | 在此類型的 [!DNL Target] 實施中，用戶端裝置會透過您的伺服器請求體驗，您的伺服器會將該請求傳送至 [!DNL Target]，[!DNL Target] 會將回應傳回至您的伺服器，而您的伺服器會決定要傳送哪個體驗至用戶端裝置，以供其呈現。 該體驗不需要顯示在瀏覽器中；它可以透過語音助理或某些其他非視覺體驗或非瀏覽器型裝置，在電子郵件或資訊站中顯示。 由於伺服器位於用戶端與 [!DNL Target] 之間，如果您需要更多控制和安全性，或有要在伺服器上執行的複雜後端程序，這種類型的實施也是非常理想的選擇。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}。 |
 | 混合實施 | 在此實施中，您可以選擇最適合特定使用案例的實施方法。 例如，您可能會使用用戶端實施來 A/B 測試首頁上主頁橫幅中的一個產品建議，但也會使用伺服器端實施來決定要在用戶端瀏覽器上顯示的內部搜尋結果、要在智慧型儀表板上顯示的體驗，或要透過語音助手傳送的語音回應。 |
 
 ## 活動元素
@@ -140,7 +140,7 @@ ht-degree: 72%
 
 | 整合 | 詳細資料 |
 | --- | --- |
-| Adobe Experience Cloud | [!DNL Target] 與其他 [!DNL Adobe Experience Cloud] 解決方案一起提供嵌入式功能，可大規模個人化體驗。 將 [!DNL Target] 的強大功能與 [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md)、[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)、[Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md)、[Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) 和 [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) (AEM) 一起運用。 |
+| Adobe Experience Cloud | [!DNL Target] 與其他 [!DNL Adobe Experience Cloud] 解決方案一起提供嵌入式功能，可大規模個人化體驗。 將 [!DNL Target] 的強大功能與 [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md)、[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)、[Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md)、[Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) 和 [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) (AEM) 一起運用。 |
 | Target APIs (Premium) | [!UICONTROL Target]提供超過40種API，您可用來將Adobe Target與第一方、第二方和第三方系統整合。 [了解詳情](/help/main/api/api-overview.md)。 |
 
 ## 請記住
