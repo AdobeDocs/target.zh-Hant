@@ -5,7 +5,6 @@ title: 開始使用Adobe Target MCP伺服器
 description: 瞭解如何將Adobe Target MCP伺服器連線至您的AI助理，包括先決條件、使用者端設定和疑難排解。
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta 版" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '743'
 ht-degree: 0%
 ---
 # 開始使用[!DNL Adobe Target] MCP伺服器 {#target-mcp-get-started}
@@ -121,7 +120,7 @@ ht-degree: 0%
 
 1. 完全登出Adobe Experience Cloud。
 1. 在您的使用者端設定中，中斷連線並重新連線MCP伺服器。
-1. 在重新驗證期間，請仔細選取正確的組織。
+1. 在重新驗證期間，Select會謹慎選擇正確的組織。
 +++
 
 +++工具傳回錯誤訊息
@@ -159,3 +158,5 @@ OAuth權杖會在每個請求上根據Adobe IMS進行驗證，不會由MCP伺服
 * [MCP伺服器工具參考](target-mcp-tools-reference.md)
 * [模型內容通訊協定檔案](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target]管理員API參考](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-get-started.md}}
