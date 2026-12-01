@@ -3,6 +3,8 @@ keywords: a4t；A4T；Analytics作為Target的報表來源；Analytics for Targe
 description: 瞭解如何在[!DNL Target]中建立使用[!DNL Analytics]作為報告來源(A4T)的[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動。
 title: A4T是否支援[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 3302f26d-c445-4779-8435-be142d5cea8c
 TQID: 'https://experienceleague.adobe.com/VVbjMp7jYDyslZ8ubn8ntPufLK8nKGI9k3ZGh1DLWWs'
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1511'
 ht-degree: 6%
@@ -67,7 +69,7 @@ A4T整合可讓您：
 
    如需詳細資訊和逐步指示，請參閱[建立自動分配活動](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)和[建立自動鎖定目標活動](/help/main/c-activities/auto-target/create-auto-target.md)。
 
-1. 在&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面上，為您的&#x200B;**[!UICONTROL 報告Source]**&#x200B;選取&#x200B;**[!UICONTROL Adobe Analytics]**，並選取與您想要的最佳化目標對應的公司和報告套裝。
+1. 在&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面上，針對您的&#x200B;**[!UICONTROL 報告Source]**&#x200B;使用Select **[!UICONTROL Adobe Analytics]**，選取與您想要的最佳化目標相對應的公司和報告套裝。
 
    目標與設定頁面上的![報告Source區段](/help/main/c-integrating-target-with-mac/a4t/assets/a4t-select.png)
 
@@ -180,3 +182,4 @@ A4T整合可讓您：
 如需詳細資訊，請參閱&#x200B;*Adobe Target教學課程*&#x200B;中的[如何在Analysis Workspace中為自動鎖定目標活動設定A4T報告](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=zh-Hant){target=_blank}。
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

@@ -3,6 +3,8 @@ keywords: faq;常見問題集;analytics for target;a4T;活動設定
 description: 為[!DNL Target] (A4T)使用Analytics時尋找有關活動設定的問題解答。 A4T可讓您對[!DNL Target]個活動使用Analytics報告。
 title: 我可以在哪裡找到有關A4T活動設定的常見問題集？
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 8a8cdbb9-89f6-4e4a-a53e-8f33adab4d61
 TQID: 'https://experienceleague.adobe.com/y4pSMxqYoXPMyrkG7ZW9XuJP-R2iVaH2OqhcXn02Vs8'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '646'
 ht-degree: 13%
@@ -97,3 +99,5 @@ ht-degree: 13%
 您無法將[!DNL Analytics]量度與已套用為[!UICONTROL 自動分配]活動中最佳化目標的區段搭配使用。 暫行解決方法是定義達成相同目標的自訂事件，並將其作為最佳化目標量度。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-activity-setup.md}}

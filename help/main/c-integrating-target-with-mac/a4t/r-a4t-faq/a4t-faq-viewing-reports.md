@@ -3,6 +3,8 @@ keywords: faq;常見問題集;analytics for target;a4T;報表;檢視報表;計�
 description: 尋找使用Analytics for [!DNL Target] (A4T)時經常詢問關於檢視報表問題的回答。 A4T可讓您對[!DNL Target]個活動使用Analytics報告。
 title: 尋找使用A4T檢視報表的相關問題解答？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: a02eeb34-3975-424b-a046-e51f10ae1823
 TQID: 'https://experienceleague.adobe.com/H1hpX9csogL5grp85Zn1HZleM9GF85W5LU-y-k9MSyc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 26%
@@ -241,6 +243,8 @@ A4T活動停用後的報表曝光來源可以是QA模式流量。 Target通常�
 1. 將&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;欄新增至[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=zh-Hant){target=_blank}報表。
 1. 在&#x200B;**[!UICONTROL 活動曝光次數]**&#x200B;欄中，按一下[!UICONTROL 齒輪]圖示。
 1. 按一下&#x200B;**[!UICONTROL 使用非預設歸因模型]**。
-1. 選取&#x200B;**[!UICONTROL 相同接觸模式]** > **[!UICONTROL 套用]**。
+1. Select **[!UICONTROL 相同接觸模式]** > **[!UICONTROL 套用]**。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-viewing-reports.md}}

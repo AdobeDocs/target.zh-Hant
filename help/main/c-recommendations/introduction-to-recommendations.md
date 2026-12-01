@@ -4,6 +4,8 @@ description: 瞭解Adobe [!DNL Target]中的Recommendations活動，這些活動
 title: 什麼是推薦活動？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: bc4d9a46-ea21-4687-b8a0-7f2e1dc33ebf
 TQID: 'https://experienceleague.adobe.com/6jmXI9CsdCnyyQrQXKzq5WF8OQPQSCbE2Zb8AnpUvks'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -147,3 +149,5 @@ ht-degree: 9%
 最後一個步驟是套用線上商業規則，這會根據訪客正在數位屬性上執行的操作，利用領域知識和目前內容增強演演算法。
 
 ![線上商業規則插圖。 內容：排除先前觀看的電影、從相同導演放映電影，以及提升相同型別的電影。 產品：排除無存貨的產品、顯示價格介於$5到$500美元之間的專案，以及提升來自相同品牌的專案。](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

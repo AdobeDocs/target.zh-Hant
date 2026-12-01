@@ -3,6 +3,8 @@ keywords: 建議設計;範本;建立設計;傳送;輸出
 description: 瞭解如何在Adobe [!DNL Target] Recommendations中使用設計來定義建議出現在頁面上的方式（1X4、1X6、2X2等）。
 title: 開始使用設計
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%
@@ -45,3 +47,5 @@ ht-degree: 9%
 * 建議中顯示的專案數
 * 專案的顯示方式（在列、欄、網格或表格中）
 * 訪客是否只能看到指定數量的專案，或者可以捲動瀏覽數個專案
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-design-overview.md}}

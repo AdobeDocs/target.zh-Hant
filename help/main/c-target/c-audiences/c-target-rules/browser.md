@@ -1,8 +1,10 @@
 ---
 keywords: 瀏覽器選項;類型;瀏覽器類型;瀏覽器語言;語言;版本;瀏覽器版本
-description: 瞭解如何在 [!DNL Adobe Target] 中建立受眾，以鎖定造訪您的頁面時使用特定瀏覽器或特定瀏覽器選項的使用者。
+description: 瞭解如何在[!DNL Adobe Target]中建立受眾，鎖定造訪您的頁面時使用特定瀏覽器或特定瀏覽器選項的使用者。
 title: 我可以根據瀏覽器型別鎖定訪客嗎？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL 瀏覽器]
 
 您可以鎖定造訪您的頁面時使用特定瀏覽器或特定瀏覽器選項的使用者。
@@ -48,28 +48,28 @@ ht-degree: 35%
 
 * **預先建立的對象:**&#x200B;如果您想鎖定使用特定瀏覽器來造訪網站的對象為目標，請使用預先建立的對象。 例如，如果您提供[!DNL Chrome]副檔名，則只會針對[!DNL Chrome]位使用者。
 
-   1. 設定活動時，從下拉式清單中選取瀏覽器。
+  1. 設定活動時，從下拉式清單中選取瀏覽器。
 
-      此選項只會將活動的目標鎖定在使用指定瀏覽器的訪客。
+     此選項只會將活動的目標鎖定在使用指定瀏覽器的訪客。
 
-      ![目標Chrome使用者](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![目標Chrome使用者](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **自訂瀏覽器對象規則：**&#x200B;自訂對象可讓您鎖定多個瀏覽器，或針對特定瀏覽器、瀏覽器版本或瀏覽器語言設定規則或排除專案。 根據瀏覽器屬性來鎖定目標活動時，此功能可提供相當大的彈性。
 
-   1. 在[!DNL Target]介面中，按一下&#x200B;**[!UICONTROL 對象]** > **[!UICONTROL 建立對象]**。
-   1. 為對象命名並新增選擇性說明。
-   1. 將&#x200B;**[!UICONTROL 瀏覽器]**&#x200B;拖放至「對象產生器」。
+  1. 在[!DNL Target]介面中，按一下&#x200B;**[!UICONTROL 對象]** > **[!UICONTROL 建立對象]**。
+  1. 為對象命名並新增選擇性說明。
+  1. 將&#x200B;**[!UICONTROL 瀏覽器]**&#x200B;拖放至「對象產生器」。
 
-      ![規則>瀏覽器](assets/target_browser.png)
+     ![規則>瀏覽器](assets/target_browser.png)
 
-   1. 按一下&#x200B;**[!UICONTROL 「選取」]**，然後選取下列其中一個選項:
+  1. 按一下&#x200B;**[!UICONTROL 「選取」]**，然後選取下列其中一個選項:
 
-      * **類型:** 將特定瀏覽器鎖定作為目標或排除。 請參閱[類型](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)。
-      * **語言：**&#x200B;目標或排除設定為使用特定語言的特定瀏覽器。 請參閱[語言](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)。
-      * **版本:** 將特定瀏覽器版本鎖定作為目標或排除。 請參閱[版本](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)。
+     * **類型:** 將特定瀏覽器鎖定作為目標或排除。 請參閱[類型](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)。
+     * **語言：**&#x200B;目標或排除設定為使用特定語言的特定瀏覽器。 請參閱[語言](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)。
+     * **版本:** 將特定瀏覽器版本鎖定作為目標或排除。 請參閱[版本](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)。
 
-   1. （選用）為對象設定其他規則。
-   1. 按一下&#x200B;**[!UICONTROL 「完成」]**。
+  1. （選用）為對象設定其他規則。
+  1. 按一下&#x200B;**[!UICONTROL 「完成」]**。
 
   下列範例顯示包含[!DNL Microsoft Edge]位版本91或92使用者的對象：
 
@@ -230,3 +230,5 @@ JavaScript對象是使用[!DNL Target]運算式的舊版對象，這些運算式
   替換為：
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

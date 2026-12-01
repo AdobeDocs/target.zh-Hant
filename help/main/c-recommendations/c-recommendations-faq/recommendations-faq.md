@@ -4,6 +4,8 @@ description: 檢視有關[!DNL Target Recommendations]活動的常見問答清�
 title: 哪裡可以找到有關[!DNL Recommendations]的問答？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -355,3 +357,5 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 * 若60天內未經由動態消息或API收到更新，過期的實體即會確實過期。 不過，到期的實體不會在到期後從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 透過摘要或API刪除的實體目前也不會從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 (IRI-857)
 * A/B和體驗鎖定目標活動中的[!DNL Recommendations]選件沒有顯示[!DNL Recommendations]匣的視覺預覽。 (TGT-33426)
 * 條件清單（卡片）檢視中顯示的自訂條件摘要狀態每十分鐘會重新整理一次，在少數情況下，可能會過時超過十分鐘。 自訂條件編輯檢視中顯示的狀態會即時擷取，且隨時保持在最新狀態。 (TGT-35896 和 TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

@@ -4,6 +4,7 @@ description: 瞭解內容預先隱藏如何減少忽隱忽現情形：使用帳�
 title: 個人化體驗的內容預先隱藏
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # 個人化體驗的內容預先隱藏
@@ -32,7 +33,7 @@ ht-degree: 1%
 
 1. [!DNL Target]從即時[!UICONTROL 視覺化體驗撰寫器]和[!UICONTROL 增強體驗撰寫器]活動建置規則集。 規則集會列出傳送可能會變更的選擇器和區域。
 
-   請注意，不支援[!UICONTROL 表單式撰寫器]活動。
+   不支援[!UICONTROL 表單式撰寫器]活動、自訂程式碼和重新導向體驗。
 
 1. 程式庫會從Adobe CDN擷取該規則集，並僅在個人化內容仍在載入時預先隱藏相符元素。
 
@@ -85,3 +86,5 @@ ht-degree: 1%
 在您儲存並活動上線或停用後，規則集會更新，以便預先隱藏與實際傳送的內容保持一致，而無須針對每次啟動編輯您的頁面程式碼。
 
 在訪客端，程式庫會在每次頁面載入時從Adobe CDN擷取該規則集，並僅在需要時預先隱藏相符元素，直到個人化內容準備就緒為止。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

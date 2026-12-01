@@ -3,6 +3,8 @@ keywords: 歡迎套件;target 歡迎套件;介紹;簡介;開始
 description: 從他人的錯誤中學習，這樣當您在使用Adobe [!DNL Target]作為測試與個人化策略的一部分時，就不會重蹈覆轍。
 title: 使用[!DNL Target]的常見錯誤是什麼？要如何避免？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -50,3 +52,5 @@ ht-degree: 80%
 | 接收 [!DNL Target] 活動的負或平結果。 | 確認活動值得測試。 |
 | 輕鬆撰寫成功體驗的程式碼。 | 使用活動資料來顯示價值，以取得硬式編碼的購買。 |
 | 不要在測試團隊之外分享結果。 | 擴大溝通範圍，包括午餐和學習、開發計畫儀表板，以及安排利害關係人會議。 |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

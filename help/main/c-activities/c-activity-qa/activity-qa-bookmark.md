@@ -3,6 +3,8 @@ keywords: qa;預覽;書籤小程式;預覽連結
 description: 瞭解如何使用Adobe [!DNL Target] QA書籤小程式來強制[!DNL Target]將您從QA模式中釋出。
 title: 如何使用活動QA書籤小程式？
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%
@@ -87,3 +89,5 @@ javascript:(
 1. 處於QA模式時開啟網站的任何頁面。
 1. 按一下瀏覽器書籤工具列中的書籤小程式。
 1. 載入網站的頁面。 [!DNL Target]會從QA模式釋出工作階段，網站會以一般訪客的樣子顯示。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

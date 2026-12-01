@@ -4,6 +4,8 @@ description: 瞭解如何使用[!DNL Target Recommendations]中的產品或專�
 title: 如何在Recommendations活動中使用集合？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e62f501b-3521-4456-9ea1-e4b8a2b478c6
 TQID: 'https://experienceleague.adobe.com/kdjl2cpjaRWYZRqHFqARHvbTaTuu0iAH7ZWbD2Lrs7o'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -103,3 +105,5 @@ After creating a search using "id > contains," for example, you can then click [
 1. 選取條件與設計後，請在&#x200B;**[!UICONTROL 選項]**&#x200B;頁面上選取所需的集合。
 
 1. （視條件而定）若要變更現有活動的集合，請按一下&#x200B;**[!UICONTROL 體驗]**&#x200B;頁面上的建議位置，按一下&#x200B;**[!UICONTROL 變更集合]**，然後選取所要的集合。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

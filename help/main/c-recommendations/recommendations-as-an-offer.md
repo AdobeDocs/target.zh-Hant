@@ -4,6 +4,8 @@ description: 了解如何使用 Adobe 推薦作為 A/B 測試 (包括自動分�
 title: 如何使用推薦作為其他活動類型的產品建議？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: ec520555-b439-46a9-ab2d-f0981532bffb
 TQID: 'https://experienceleague.adobe.com/ZMOb5RdY6bES331INSM7VF-w4be-5Xmjqon0YvfuNG4'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -107,3 +109,5 @@ ht-degree: 12%
 ## 訓練影片：推薦作為![Overview badge](/help/main/assets/overview.png) 的產品建議
 
 >[!VIDEO](https://video.tv.adobe.com/v/28878)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations-as-an-offer.md}}

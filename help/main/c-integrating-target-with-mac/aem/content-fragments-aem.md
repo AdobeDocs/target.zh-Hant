@@ -3,6 +3,8 @@ keywords: 體驗;JSON;AEM;Adobe Experience Manager;匯出至 Adobe Target;內容
 description: 瞭解如何在[!DNL Adobe Target]活動中使用[!DNL Adobe Experience Manager] [!UICONTROL 內容片段]。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 內容片段]？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -91,13 +93,13 @@ ht-degree: 20%
 
 **使用[!UICONTROL 表單式體驗撰寫器]使用[!UICONTROL 內容片段]：**
 
-1. 在[!DNL Target]中，在[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)中建立或編輯體驗時，請在頁面上選取您要插入[!DNL AEM]內容的位置，然後選取「**[!UICONTROL 變更內容片段]**」以顯示「[!UICONTROL 選擇內容片段]」清單。
+1. 在[!DNL Target]中，在[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)中建立或編輯體驗時，請在頁面上選取您要插入[!DNL AEM]內容的位置，然後選取「**[!UICONTROL 變更內容片段]**」以顯示「[!UICONTROL 選擇內容片段]」清單。
 
    ![content_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
    [!UICONTROL 內容片段]清單顯示在[!DNL AEM]中建立的內容，現在可從[!DNL Target]中以原生方式使用。
 
-1. 選取所需的[!UICONTROL 內容片段]，然後按一下&#x200B;**[!UICONTROL 儲存]**。
+1. Select所需的[!UICONTROL 內容片段]，然後按一下&#x200B;**[!UICONTROL 儲存]**。
 1. 完成活動的設定。
 
 ## 其他資訊
@@ -106,3 +108,5 @@ ht-degree: 20%
 * [!UICONTROL 內容片段]已匯入至[!DNL Target]做為JSON選件。 [!UICONTROL 內容片段]「主要」版本仍保留在[!DNL AEM]中。 您無法在[!DNL Target]中編輯[!UICONTROL 內容片段]。
 * 您無法使用[!DNL Adobe I/O]建立[!UICONTROL 內容片段]。 使用AEM建立[!UICONTROL 內容片段]，如上所述。
 * 如果您在AEM中更新[!UICONTROL 內容片段]，[!UICONTROL 內容片段]必須發佈並再次匯出到[!DNL Target]，以便[!DNL Target]可以使用最新的變更。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

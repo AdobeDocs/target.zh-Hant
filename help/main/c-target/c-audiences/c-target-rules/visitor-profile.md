@@ -1,8 +1,10 @@
 ---
 keywords: 訪客輪廓;目標訪客輪廓
-description: 瞭解如何在 [!DNL Adobe Target] 中建立受眾，以鎖定符合特定設定檔引數（例如新訪客或回訪訪客、類別相關性等）的訪客。
+description: 瞭解如何在[!DNL Adobe Target]中建立受眾，將目標鎖定於符合特定設定檔引數（例如新訪客或回訪訪客、類別相關性等）的訪客。
 title: 我可以鎖定符合特定設定檔引數的訪客嗎？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # 訪客輪廓
 
 在[!DNL Adobe Target]中建立受眾，將目標鎖定於符合特定設定檔引數的訪客。
@@ -60,3 +60,5 @@ ht-degree: 36%
 * 定義對象類別
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

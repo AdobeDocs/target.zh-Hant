@@ -3,6 +3,8 @@ keywords: 疑難排解；量度差異；FAQ；報表；新訪客；新訪客；�
 description: 探索有關Adobe [!DNL Target]報告的常見問答清單。
 title: 哪裡可以找到有關[!DNL Target]報表問題的解答？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1392'
 ht-degree: 23%
@@ -136,7 +138,7 @@ XT 活動應一律都有控制體驗。 如果您使用XT活動的方式類似�
 
 >[!NOTE]
 >
->如需有關如何更新[!UICONTROL Automated Personalization] (AP)活動以及將控制體驗變更為接收流量的體驗的詳細資訊，請參閱[選取控制體驗](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。
+>如需有關如何更新[!UICONTROL Automated Personalization] (AP)活動以及將控制體驗變更為接收流量的體驗的詳細資訊，請參閱[Select控制體驗](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。
 
 
 ## 為什麼我的A/B或MVT活動中的體驗之間流量分割不平均？ {#uneven}
@@ -151,3 +153,5 @@ XT 活動應一律都有控制體驗。 如果您使用XT活動的方式類似�
   * 您使用最新的at.js資料庫嗎？ 如需目前版本和相關發行說明的詳細資訊，請參閱[at.js版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}。
 
   * 這是重新導向測試嗎？ 標籤在頁面上引發的時間不正確會導致不平均的流量分割，尤其是在使用[!DNL Analytics]做為[!DNL Target]活動的資料來源時。 如需使用Analytics for Target (A4T)修正重新導向活動上不平均流量分佈的詳細資訊，請參閱[重新導向選件 — A4T常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reporting-frequently-asked-questions.md}}

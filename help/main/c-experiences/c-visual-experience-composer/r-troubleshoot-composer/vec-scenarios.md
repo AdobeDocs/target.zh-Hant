@@ -3,6 +3,8 @@ keywords: 推薦
 description: 探索常見案例，說明在視覺化體驗撰寫器(VEC)中對您的頁面所做的變更如何影響Adobe Target顯示體驗的功能。
 title: 哪些是常見的頁面修改案例？
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 7a05fbf9-3427-436e-a54f-4f1dd16d885a
 TQID: 'https://experienceleague.adobe.com/BI2SnUU5ilCf0auld15q1rpCrnLoPEwbe1fZO6G1quc'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -336,3 +338,5 @@ ht-degree: 4%
     </ul>
 </div> 
 ```
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-scenarios.md}}

@@ -4,6 +4,8 @@ description: 瞭解如何使用[!UICONTROL 視覺化體驗撰寫器] (VEC)來建
 title: 如何建立[!UICONTROL 自動鎖定目標]活動？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 5521740c-eee2-4ba2-8931-cf56d56a4561
 TQID: 'https://experienceleague.adobe.com/qbt-h-4C4uVz6r6xmwKmSeU-RuBdWikmtDQq40dBq9k'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1168'
 ht-degree: 12%
@@ -173,3 +175,5 @@ ht-degree: 12%
 1. 按一下&#x200B;**[!UICONTROL 儲存並關閉]**&#x200B;或&#x200B;**[!UICONTROL 儲存]**。
 
 建立活動後，**[!UICONTROL 總覽]**&#x200B;索引標籤會顯示有關活動的資訊，包括活動的圖表。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-create-auto-target.md}}

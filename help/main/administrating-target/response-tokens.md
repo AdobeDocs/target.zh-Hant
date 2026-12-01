@@ -1,9 +1,10 @@
 ---
 keywords: 回應Token；Token；外掛程式；外掛程式；at.js；回應；平台web sdk；google analytics
-description: 瞭解如何在 [!DNL Adobe Target] 中使用回應Token來輸出特定資訊，以便偵錯並與協力廠商工具整合。
+description: 瞭解如何在[!DNL Adobe Target]中使用回應Token來輸出特定資訊，以便偵錯並與協力廠商工具整合。
 title: 什麼是回應Token？如何使用它們？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # 回應 Token
 
 回應Token可讓您自動將[!DNL Adobe Target]的特定資訊輸出至您品牌的網頁。 此資訊可包含有關活動、選件、體驗、使用者設定檔、地理資訊等詳細資訊。 這些詳細資料提供額外的回應資料，可與內部或第三方工具共用，或用於偵錯。
@@ -465,3 +464,5 @@ ht-degree: 22%
 >影片中提到`option.name`和`option.id`，已分別以`offer.name`和`offer.id`取代。
 
 >[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

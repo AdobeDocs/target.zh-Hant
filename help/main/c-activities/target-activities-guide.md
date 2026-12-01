@@ -3,6 +3,8 @@ keywords: 活動指南; 活動; 活動; 活動類型; 活動動作
 description: 下載描述 [!DNL Adobe Target] 中不同活動類型的互動式 PDF。
 title: '[!DNL Target]中有哪些活動型別？'
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -103,3 +105,5 @@ ht-degree: 61%
 | **[!UICONTROL Automated Personalization]** (AP) | 透過&#x200B;**[!UICONTROL Automated Personalization]**，您可以在一個位置收集所有優惠方案，而演演算法會決定最佳優惠方案組合。 您不需指定或建置個別的體驗。 **[!UICONTROL Automated Personalization]**&#x200B;使用與&#x200B;**[!UICONTROL 自動鎖定目標]**&#x200B;相同的機器學習演演算法。 | 當您結合多個產品建議時會發生組合上的爆增，因而導致需要龐大的流量。 **[!UICONTROL Automated Personalization]**&#x200B;演演算法考慮許多因素；因此，需要最多的流量。<P>**[!UICONTROL Automated Personalization]**&#x200B;無法在[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)中使用報表。 |
 | **[!UICONTROL Multivariate Testing]** (MVT) | 透過&#x200B;**[!UICONTROL Multivariate Testing]**，您可以同時測試多個元素。 | **[!UICONTROL 多變數測試]**&#x200B;很耗時，而且因為有多個變數在起作用，所以不一定能產生有把握的成功體驗。<P>要達到完成測試所需的流量經常充滿挑戰。 所有&#x200B;**[!UICONTROL 多變數測試]**&#x200B;實驗都是全階乘，因此一次太多變更的元素可以快速增加許多必須測試的可能組合。<P>即便是具有非常高流量的網站，也可能難以在適當的時間內完成具有超過 25 個組合的測試。 |
 | **[!UICONTROL 體驗鎖定]** (XT) | 透過&#x200B;**[!UICONTROL 體驗鎖定目標]**，您可以快速根據任何活動結果推斷出的深入分析採取行動。<P>例如，如果您執行A/B測試時，其中的挑戰者並未優於控制，但結果指出某個特定訪客區段對挑戰者的轉換比控制多四倍，則您可以使用&#x200B;**[!UICONTROL 體驗鎖定目標]**&#x200B;將挑戰者體驗導向至該特定區段。 | **[!UICONTROL 體驗鎖定目標]**&#x200B;不允許您控制跨多個對象間體驗的分割百分比。 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-target-activities-guide.md}}

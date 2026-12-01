@@ -3,6 +3,8 @@ keywords: 範本測試; 範本; 類似頁面上有相同體驗; 範本測試
 description: 瞭解如何使用Adobe [!DNL Target]視覺化體驗撰寫器(VEC)，在結構類似或包含相同範本元素的多個頁面上包含相同體驗。
 title: 我可以在類似頁面上包含相同體驗嗎？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '625'
 ht-degree: 32%

@@ -4,6 +4,8 @@ description: 瞭解如何在[!DNL Adobe Target]中建立[!UICONTROL Automated Pe
 title: 如何在[!UICONTROL Automated Personalization]活動中使用特定體驗作為控制？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization, Auto-Target
+role: User
+level: Intermediate, Experienced
 solution: Target,Analytics
 exl-id: a0a36ace-3cba-4d8d-9bbd-e35204ff6453
 TQID: 'https://experienceleague.adobe.com/a-lIVDWxeAi-VCp7-lLD-zaClCDCKJGfa25XMKF0vZA'
@@ -29,12 +31,12 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
 ---
-# 選取控制體驗 {#experience-as-control}
+# Select控制體驗 {#experience-as-control}
 
 >[!BEGINSHADEBOX]
 
@@ -96,3 +98,5 @@ ht-degree: 3%
 1. 繼續進行&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面。
 
 活動上線後，其報表會將個人化流量與您選取的控制體驗進行比較。 在變更已上線的活動之前，請先檢閱[考量事項](#considerations)，因為有些變更會自動將控制項重設為隨機提供的體驗。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

@@ -4,6 +4,8 @@ description: 瞭解[!DNL Target Recommendations]中使用的演演算法，包�
 title: Target 推薦演算法背後的科學
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -209,3 +211,5 @@ ht-degree: 0%
 ## 自訂條件
 
 自訂條件可讓客戶[將自己的建議](/help/main/c-recommendations/c-algorithms/recommendations-csv.md)上傳至Target，以提供彈性並允許「自備模型」功能。 自訂條件取代了&#x200B;**[!UICONTROL 以專案為基礎的]**&#x200B;建議的離線訓練部分。 線上上內容傳遞期間，其行為就像以專案為基礎的演演算法：使用單一索引鍵來擷取建議，然後套用商業規則和篩選器。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

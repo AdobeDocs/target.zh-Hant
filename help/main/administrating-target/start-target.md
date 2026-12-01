@@ -4,6 +4,7 @@ description: 在收到Adobe Experience Cloud的電子郵件邀請後，執行Ado
 title: 我該從哪裡開始管理[!DNL Target]？
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -93,3 +94,5 @@ ht-degree: 9%
 **自2025年4月22日起生效**：只有[!UICONTROL 產品]和[!UICONTROL 解決方案]管理員可以更新[[!UICONTROL 管理]](/help/main/administrating-target/administrating-target.md)區段中的設定，無論他們在[!DNL Target]工作區中的角色為何。 沒有此許可權的使用者擁有[!UICONTROL 管理]區段的唯讀存取權。
 
 此變更改善了組織對[!DNL Target]執行個體設定的控制，並有助於防止可能影響跨測試和個人化團隊的活動交付的意外更新。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

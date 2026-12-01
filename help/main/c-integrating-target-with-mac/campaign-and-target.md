@@ -1,8 +1,10 @@
 ---
 keywords: 概覽和參考
-description: 瞭解如何搭配Adobe Campaign使用Adobe [!DNL Target] 來最佳化電子郵件內容。
-title: 如何將 [!DNL Target] 與Adobe Campaign整合？
+description: 瞭解如何使用Adobe [!DNL Target]搭配Adobe Campaign來最佳化電子郵件內容。
+title: 如何將[!DNL Target]與Adobe Campaign整合？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 379
-ht-degree: 35%
-
+source-wordcount: '381'
+ht-degree: 34%
 ---
-
 # 將[!DNL Target]與Adobe Campaign整合
 
 使用[!DNL Target]搭配[!DNL Adobe Campaign]以最佳化電子郵件內容。
@@ -85,3 +85,5 @@ ht-degree: 35%
 ## 影片：將[!DNL Target]與[!DNL Campaign]整合
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508015?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

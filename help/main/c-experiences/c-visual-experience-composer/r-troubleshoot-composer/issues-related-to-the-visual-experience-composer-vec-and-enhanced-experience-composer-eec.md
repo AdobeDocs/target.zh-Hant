@@ -3,6 +3,8 @@ keywords: 鎖定目標；視覺化體驗撰寫器；白名單；允許清單；�
 description: 瞭解如何疑難排解[!DNL Target] [!UICONTROL 視覺化體驗撰寫器] (VEC)和[!UICONTROL 增強體驗撰寫器] (EEC)在某些情況下有時會發生的問題。
 title: 如何疑難排解[!UICONTROL 視覺化體驗撰寫器]和[!UICONTROL 增強體驗撰寫器]的相關問題？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d829cd63-950f-4bb4-aa58-0247f85de383
 TQID: 'https://experienceleague.adobe.com/4v7Qe-Yzjke-GceUSRDO2SMZGkxvrkdsSXQt8TR-bic'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1218'
 ht-degree: 13%
@@ -160,3 +162,5 @@ EEC使用[!DNL Adobe]管理的Proxy來載入頁面以進行編輯。 此Proxy允
    * 針對斜體文字，將 `<em>` 元素變更為 `<i>`。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md}}

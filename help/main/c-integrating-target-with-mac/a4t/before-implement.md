@@ -3,6 +3,8 @@ keywords: 推薦
 description: 瞭解Analytics for [!DNL Target] (A4T)的實作需求，以及在實作此整合之前需要考量的事項。
 title: 實作A4T之前，我應該瞭解什麼？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 1c98b20b-4dd1-4011-b0cd-5096471af095
 TQID: 'https://experienceleague.adobe.com/KtHxPpwI1XiyK-Wz8BegBgsBfdPpcW8f9v08jCgVv0k'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1034'
 ht-degree: 26%
@@ -137,3 +139,5 @@ A4T活動用來傳遞內容或記錄目標量度的所有[!DNL Target]呼叫都�
 >[!IMPORTANT]
 >
 >[!UICONTROL Target]與AAM之間的整合需要額外付費。 您需為AAM中的每個[!UICONTROL Target]呼叫付費。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

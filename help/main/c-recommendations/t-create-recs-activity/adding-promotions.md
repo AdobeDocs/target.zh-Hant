@@ -4,6 +4,8 @@ description: 瞭解如何新增提升的專案並控制其在您的Adobe [!DNL T
 title: 如何在Recommendations設計中新增促銷活動？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: bd5e5e12-a712-4c4c-9cf8-6b0f4834067b
 TQID: 'https://experienceleague.adobe.com/tAfKOzwjnUJgypDh-4LdVukNlTVwMS4UkvcNmCaCV0E'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -87,3 +89,5 @@ ht-degree: 3%
 * **[!UICONTROL 依屬性升級]**&#x200B;和&#x200B;**[!UICONTROL 升級集合]**：預設順序是以`entity.value`屬性為基礎，以遞減數字順序。 隨機排列順序不適用。
 
 如果實體沒有`entity.value`屬性（例如，企業不銷售產品），則發佈日期等數值可傳入`entity.value`屬性。 接著會以遞減順序依最近發佈日期來排序促銷專案。 `entity.value`屬性為double型別，不接受字串。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

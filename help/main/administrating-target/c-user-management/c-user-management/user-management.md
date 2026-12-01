@@ -4,6 +4,7 @@ description: 瞭解如何使用[!DNL Adobe Admin Console]管理[!DNL Adobe Targe
 title: 如何新增使用者並管理[!DNL Target Standard]帳戶的許可權？
 feature: Administration & Configuration
 role: Admin
+level: Beginner, Intermediate
 exl-id: 535c28c7-179d-4edc-b140-880b9dfe1d59
 TQID: https://experienceleague.adobe.com/DdNQ81TpmyIRuPkmy4OIOq43CXwaMtm-uH2HtPjdx10
 product_v2:
@@ -33,7 +34,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 57%
@@ -114,7 +115,7 @@ ht-degree: 57%
 
    [!UICONTROL 使用者]索引標籤會顯示該工作區中的所有使用者。
 
-1. 使用[!UICONTROL 產品角色]資料欄中每個使用者的下拉式清單，選取所需的許可權角色（[!UICONTROL 核准者]、[!UICONTROL 編輯者]、[!UICONTROL 觀察者]或[!UICONTROL 發佈者]）。
+1. 使用[!UICONTROL 產品角色]資料欄中每個使用者的下拉式清單，Select所需的許可權角色（[!UICONTROL 核准者]、[!UICONTROL 編輯者]、[!UICONTROL 觀察者]或[!UICONTROL 發佈者]）。
 
    | 角色 | 說明 |
    |--- |--- |
@@ -140,3 +141,5 @@ ht-degree: 57%
 >[!DNL Target] [!UICONTROL 管理]功能表UI （先前稱為[!UICONTROL 安裝程式]）已經過重新設計，可提供改良的效能、縮短發布新功能所需的維護時間，並改善整個產品的使用者體驗。 以下影片中的資訊通常是正確的，但是選項的位置可能略有不同。 我們很快就會發佈更新的影片。
 
 >[!VIDEO](https://video.tv.adobe.com/v/19463/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-c-user-management-user-management.md}}

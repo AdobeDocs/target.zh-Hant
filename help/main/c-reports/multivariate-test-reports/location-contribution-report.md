@@ -3,6 +3,8 @@ keywords: mvt;多變數測試;位置貢獻報表
 description: 瞭解如何針對Adobe [!DNL Target] [!UICONTROL 體驗鎖定目標]活動使用位置貢獻報表，以顯示每個元素和每個選件的效能。
 title: 如何針對[!UICONTROL 多變數測試]活動使用[!UICONTROL 位置貢獻]報表？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%
@@ -48,3 +50,5 @@ ht-degree: 35%
 此影片示範如何使用[!DNL Target]三步驟引導式工作流程建立多變數測試。 8:45 開始說明「位置貢獻」報表。
 
 >[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

@@ -3,6 +3,8 @@ keywords: 鎖定目標；成功；轉換量度；頁面分數量度；頁面檢�
 description: 瞭解可協助您判斷活動是否成功的成功量度。 成功量度包括轉換、收入、頁面檢視、自訂評分和網站逗留時間。
 title: 什麼是成功量度？
 feature: Success Metrics
+role: User
+level: Beginner, Intermediate
 exl-id: 38d5314d-4950-4106-a058-0d221faf5a24
 TQID: 'https://experienceleague.adobe.com/utsuikYtBrKHv0bbdIu1KmlFyjXMgoC-2yaOP3-QJr8'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b30d6606502e330e939782253e2170ea285e3883
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 16%
@@ -148,7 +150,7 @@ ht-degree: 16%
 | 使用者達到此目標量度之後 | 選項 |
 |--- |--- |
 | **[!UICONTROL 增加計數並讓使用者留在活動中]** | 指定計數的遞增方式:<ul><li>每次進入則計數加一 (預設)</li><li>在每次曝光時，排除頁面重新整理</li><li>在每次曝光時</li></ul> |
-| **[!UICONTROL 增加計數、釋出使用者並允許重新進入]** | 選取訪客重新進入活動時看到的體驗：<ul><li>相同體驗 (預設)</li><li>隨機體驗</li><li>未見的體驗</li></ul> |
+| **[!UICONTROL 增加計數、釋出使用者並允許重新進入]** | Select是訪客重新進入活動時所看到的體驗：<ul><li>相同體驗 (預設)</li><li>隨機體驗</li><li>未見的體驗</li></ul> |
 | **[!UICONTROL 增加計數、釋出使用者並禁止重新進入]** | 決定使用者看見的內容而非活動內容:<ul><li>相同體驗，無追蹤 (預設)</li><li>預設內容，或其他活動內容</li></ul> |
 
 >[!NOTE]
@@ -162,3 +164,5 @@ ht-degree: 16%
 * 每個加入者一次
 * 在每次曝光時（排除頁面重新整理）
 * 在每次曝光時
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

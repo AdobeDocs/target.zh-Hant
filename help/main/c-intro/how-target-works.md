@@ -3,6 +3,8 @@ keywords: Adobe Experience Platform Web SDK;aep web sdk;aep sdk;搜尋引擎最�
 description: 瞭解[!DNL Adobe Target]的運作方式，包括有關JavaScript資料庫(AEP Web SDK at.js)、伺服器呼叫使用策略、使用、Adobe資料中心、SEO測試和機器人的資訊。
 title: '[!DNL Target]如何運作？'
 feature: Overview
+role: User, Developer
+level: Intermediate
 exl-id: 8a93e061-0be7-4ecc-b511-2210094547f2
 TQID: 'https://experienceleague.adobe.com/KZR3HivCPj0FVhB7fmt-WEjsniUsupTK1-52UqwtbKE'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2289'
 ht-degree: 20%
@@ -290,3 +292,5 @@ Google指出，測試中的變數通常對搜尋結果片段或頁面排名沒�
 對於使用`client_side`記錄時的已知機器人流量，[!DNL Target]不會傳回：
 
 * `tnta payload`
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-how-target-works.md}}

@@ -3,6 +3,8 @@ keywords: 遠端選件；快取內容；動態內容；url型別
 description: 瞭解如何在[!DNL Target]中運用遠端選件，託管來自CMS或其他系統的外部內容。
 title: 如何建立遠端選件？
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -143,7 +145,7 @@ ht-degree: 24%
 
 1. 按一下&#x200B;**[!UICONTROL 內容]**&#x200B;下拉式清單，按一下&#x200B;**[!UICONTROL 清單]**&#x200B;圖示（![清單](/help/main/assets/icons/MoreSmallList.svg)），然後按一下&#x200B;**[!UICONTROL 變更遠端選件]**。
 
-1. 從[!UICONTROL 變更遠端選件]對話方塊中選取所需的遠端選件，然後按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
+1. 從[!UICONTROL 變更遠端選件]對話方塊中Select所需的遠端選件，然後按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
 
 1. 完成活動的設定。
 
@@ -178,3 +180,5 @@ ht-degree: 24%
 | 產品建議可以包含 JavaScript | 是 | 是 |
 | 產品建議 URL | 絕對或相對 | 相對 |
 | 請求的電腦 | Adobe 伺服器 | 訪客的電腦，具有訪客的 Cookie |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

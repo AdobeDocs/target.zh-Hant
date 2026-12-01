@@ -4,6 +4,8 @@ description: 探索有關[!UICONTROL 自動鎖定目標]活動的疑難排解主
 title: 如何疑難排解[!UICONTROL 自動鎖定目標]活動？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Auto-Target
+role: User
+level: Intermediate, Experienced
 exl-id: 934f738e-560a-4847-9608-432ecfa2afe7
 TQID: 'https://experienceleague.adobe.com/LXOa1Ma0y8VbncCPN1Az33p-GDsd-bW-BDqJjSGbVQU'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 10%
@@ -200,3 +202,5 @@ Adobe不建議您在活動中途變更目標量度。 雖然在活動期間有�
 例如，有一個活動具有轉換量度 (C1) 和另一個量度 (A1)。 A1相依於C1。 當訪客首次進入活動，且不符合轉換A1和C1的條件時，由於成功量度相依性，量度A1未轉換。 如果訪客轉換C1然後轉換A1，A1仍不會轉換，因為轉換C1時，訪客會釋放。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-troubleshooting-faqs.md}}

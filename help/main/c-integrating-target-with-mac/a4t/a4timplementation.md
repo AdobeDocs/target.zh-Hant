@@ -3,6 +3,8 @@ keywords: A4T；Adobe Analytics；Analytics型活動；Analytics報表套裝；�
 description: 請依照必要的步驟，在您的Adobe [!DNL Target]和Adobe Analytics解決方案中實作[!DNL Target] (A4T)的Analytics。
 title: 如何為[!DNL Target] (A4T)實作Analytics？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: b5269b9e-01ef-449a-bb03-3dcc2cd68af7
 TQID: 'https://experienceleague.adobe.com/1e51ngQ1R8qogTPpEQ-mNo601s7zq2DGgKi62VhnfYA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1195'
 ht-degree: 18%
@@ -58,9 +60,9 @@ ht-degree: 18%
 
 ### 步驟5：啟用使用A4T的選項
 
-在[!DNL Target] UI中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**，然後選擇&#x200B;**[!UICONTROL 為每個活動選取]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**。
+在[!DNL Target] UI中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**，然後選擇每個活動的&#x200B;**[!UICONTROL Select]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**。
 
-* **[!UICONTROL 為每個活動選取]**&#x200B;可讓您在建立每個活動時選擇[!DNL Target]到[!DNL Analytics]。
+* 每個活動&#x200B;**[!UICONTROL Select]**&#x200B;可讓您在建立每個活動時選擇[!DNL Target]到[!DNL Analytics]。
 * **[!UICONTROL Adobe Analytics]**&#x200B;已將[!DNL Analytics]設為您建立的所有活動的報表來源。
 
 ## ![at.js badge](/help/main/assets/atjs.png) at.js實作的實作步驟{#section_73961BAD5BB4430A95E073DE5C026277}
@@ -213,9 +215,10 @@ Adobe建議您移除先前的整合，以簡化實作，也不必解決系統之
 
 ### 步驟10: 啟用以 Analytics 作為 Target 的報表來源的選項
 
-在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理>報表]**&#x200B;並選擇&#x200B;**[!UICONTROL 為每個活動選取]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;以啟用選項。
+在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理>報表]**，然後選擇每個活動的&#x200B;**[!UICONTROL Select]**&#x200B;或&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;以啟用選項。
 
-* **[!UICONTROL 為每個活動選取]**&#x200B;可讓您在建立每個活動時選擇[!DNL Target]到[!DNL Analytics]。
+* 每個活動&#x200B;**[!UICONTROL Select]**&#x200B;可讓您在建立每個活動時選擇[!DNL Target]到[!DNL Analytics]。
 * **[!UICONTROL Adobe Analytics]**&#x200B;已將[!DNL Analytics]設為您建立的所有活動的報表來源。
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

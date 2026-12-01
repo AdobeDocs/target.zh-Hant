@@ -4,6 +4,8 @@ description: 瞭解Adobe [!DNL Target] Recommendations中的實體。 實體會�
 title: 如何使用實體？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: ffe23eea-b914-4c86-ad54-c63c1cc1c0d7
 TQID: 'https://experienceleague.adobe.com/zfISb59XJ5qrD1-FA0syglPPswIL8cA0N0pBpY4tgIE'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '288'
 ht-degree: 1%

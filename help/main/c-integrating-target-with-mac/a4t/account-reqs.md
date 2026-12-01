@@ -3,6 +3,8 @@ keywords: Analytics作為報表來源；a4t；A4T；需求
 description: 瞭解如何使用Analytics for [!DNL Target] (A4T)設定在Adobe [!DNL Target]中建立Adobe Analytics型活動所需的使用者帳戶需求。
 title: A4T需要哪些使用者許可權需求？
 feature: Analytics for Target (A4T)
+role: Admin
+level: Intermediate
 solution: Target,Analytics
 exl-id: f56fc525-92da-4814-86c1-18b3a2765f37
 TQID: 'https://experienceleague.adobe.com/SGNIoARqe3yN4WvKF4JPIp0t0JCMiSgj--zrjt-ZXJQ'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '308'
 ht-degree: 31%
@@ -76,3 +78,5 @@ ht-degree: 31%
 ## Adobe [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
 
 不需要其他權限。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

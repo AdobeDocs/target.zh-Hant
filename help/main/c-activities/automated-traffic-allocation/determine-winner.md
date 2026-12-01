@@ -3,6 +3,8 @@ keywords: 自動化流量分配；鎖定目標；獲勝者；統計保證；信�
 description: 瞭解如何解譯[!UICONTROL 自動分配] A/B活動結果，並著重於提升度和信賴度等關鍵指標。
 title: 如何解譯[!UICONTROL 自動分配]報告？
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%
@@ -72,7 +74,7 @@ ht-degree: 3%
 
 **[!UICONTROL 自動分配]**&#x200B;活動的&#x200B;**[!UICONTROL 報表]**&#x200B;索引標籤會顯示下列圖：
 
-| 圖 | 說明 |
+| 數據 | 說明 |
 |---|---|
 | **控制體驗** | 第一個體驗（預設為體驗A）一律定義為&#x200B;**[!UICONTROL 報表]**&#x200B;標籤上的「控制」體驗。 在用來判斷體驗效能的模型中，此體驗不會被視為真正的統計控制，但會被視為報表中某些圖表的參考或基準。 |
 | **提升度** | 「提升度」值以及每個體驗的95%界限一律會參考定義的「控制」體驗進行計算。 「控制」體驗本身無法具有提升度，因此報告會顯示此體驗的空白「 — 」值。<br>不同於A/B測試，在&#x200B;**[!UICONTROL 自動分配]**&#x200B;測試中，如果體驗的執行效能比定義的控制項差，則不會報告負提升值。 而是顯示「 — 」。 |
@@ -107,3 +109,5 @@ ht-degree: 3%
 如需此專案以及其他限制和附註的詳細資訊，請參閱[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動&#x200B;*在* A4T支援中的[自動分配](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

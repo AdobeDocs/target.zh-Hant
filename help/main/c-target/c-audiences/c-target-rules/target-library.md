@@ -3,6 +3,8 @@ keywords: 鎖定目標;Target 資料庫;程式庫
 description: 瞭解如何使用預先建立的舊版對象來鎖定訪客。
 title: 我可以根據預先建立的鎖定目標規則鎖定訪客嗎？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 7d7b7768-8da4-4c0d-9362-7c1bd6602b61
 TQID: https://experienceleague.adobe.com/CsHCC82HHrlZ44W8msuqAs3iJSk5xzv1FUg9Dsoa0ig
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 206
+source-wordcount: '206'
 ht-degree: 33%
-
 ---
-
 # Target 資料庫
 
 使用[!DNL Adobe Target]根據預先建立的鎖定目標規則來鎖定使用者。
@@ -54,3 +54,5 @@ ht-degree: 33%
 * 定義對象類別
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

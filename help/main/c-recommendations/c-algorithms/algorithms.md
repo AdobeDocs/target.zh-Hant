@@ -4,6 +4,8 @@ description: 瞭解如何在Adobe [!DNL Target] [!DNL Recommendations]中使用�
 title: 如何在[!DNL Target]建議中使用條件？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Beginner, Intermediate
 exl-id: a6e4c857-f991-4293-9d33-8d7c2ca5dade
 TQID: 'https://experienceleague.adobe.com/Wo7I3piBQ7zwYF7kqRphDeWjcBCpyvIvTkwKK0t0f9U'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '743'
 ht-degree: 5%
@@ -81,7 +83,7 @@ Recommendations也可以根據自訂設定檔屬性的值。 例如，可根據�
 
 1. 在[建議的演演算法](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#rec-algo)區段中，從&#x200B;**[!UICONTROL 演演算法型別]**&#x200B;清單中選取&#x200B;**[!UICONTROL 以專案為基礎]**。
 
-1. 從&#x200B;**[!UICONTROL 演演算法]**&#x200B;清單中選取&#x200B;**[!UICONTROL 檢視過此專案、也檢視了該]**&#x200B;專案的使用者。
+1. Select **[!UICONTROL 瀏覽過此專案，但從**&#x200B;[!UICONTROL &#x200B;演演算法&#x200B;]&#x200B;**清單中檢視了]**&#x200B;專案的使用者。
 
 1. 從&#x200B;**[!UICONTROL 建議索引鍵]**&#x200B;清單Select自訂設定檔屬性（例如&#x200B;**[!UICONTROL 最近新增到觀看清單的節目]**）。
 
@@ -108,3 +110,5 @@ Recommendations也可以根據自訂設定檔屬性的值。 例如，可根據�
    >目前僅支援[!DNL Recommendations]活動的&#x200B;**[!UICONTROL 演演算法使用量]**&#x200B;功能。 **[!UICONTROL A/B測試]**、**[!UICONTROL 自動分配]**、**[!UICONTROL 自動鎖定目標]**&#x200B;以及&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動目前不支援此功能，這些活動包含[個建議作為選件](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 
    ![屬性與詳細資訊區段及使用狀況區段標示的條件詳細資料](../assets/criteria_3.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-algorithms.md}}

@@ -3,6 +3,8 @@ keywords: 重新導向；重新導向url；傳送至不同頁面
 description: 瞭解當您想要將訪客傳送至其他頁面而不是在相同頁面上顯示內容時，如何使用Adobe [!DNL Target]中的「重新導向至URL」選項。
 title: 我可以將頁面重新導向至不同的URL嗎？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 TQID: 'https://experienceleague.adobe.com/8Bh5z7SRWw3QqKQMHZck01GKVBtMufwLbw9JxLsSACU'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -72,3 +74,5 @@ ht-degree: 2%
 ## 已知問題
 
 at.js實作中的重新導向活動可能會導致預覽URL進入回圈，並重複傳送選件。 請改用[QA模式](/help/main/c-activities/c-activity-qa/activity-qa.md)來預覽及測試活動。 此問題不會影響實際傳送選件。 (TGT-23019)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

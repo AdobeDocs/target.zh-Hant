@@ -1,8 +1,10 @@
 ---
 keywords: 自訂參數;目標自訂參數;targetpageparams;目標 mbox 參數
-description: 瞭解如何將自訂引數傳遞至 [!DNL Adobe Target] 以用於對象。
+description: 瞭解如何將自訂引數傳遞至[!DNL Adobe Target]以用於對象。
 title: 我可以根據自訂引數鎖定訪客嗎？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 39%
-
 ---
-
 # 自訂參數
 
 自訂引數是[!DNL Adobe Target]中的mbox引數。 如果您將任何mbox引數傳遞至mbox，或使用`targetPageParams`函式，這些引數將會顯示在這裡，以供對象使用。
@@ -89,3 +89,5 @@ ht-degree: 39%
 * 定義對象類別
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

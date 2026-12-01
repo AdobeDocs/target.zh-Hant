@@ -3,6 +3,8 @@ keywords: 鎖定目標;客群;報表;成功量度
 description: 瞭解如何在[!DNL Adobe Target]中選擇符合報表對象使用者資格的成功量度。
 title: 我可以套用報表對象至成功量度嗎？
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 6b2f6669-6178-4da4-850d-8b1ce796a50d
 TQID: 'https://experienceleague.adobe.com/n3iyCzlY5oDOrCEqvo6nO51PvknlySPCMasQZ0JfIEM'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -73,3 +75,5 @@ ht-degree: 43%
 | --- | --- | --- | --- | --- | --- |
 | Audience1 | 已應用 | 已應用 | 已應用 | 已應用 | 已應用 |
 | Audience2 | 未套用 | 未套用 | 已應用 | 已應用 | 已應用 |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

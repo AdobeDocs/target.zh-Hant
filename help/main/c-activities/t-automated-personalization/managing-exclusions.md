@@ -4,6 +4,8 @@ description: 管理[!UICONTROL Automated Personalization] (AP)活動中的排除
 title: 如何管理[!UICONTROL Automated Personalization]活動中的排除專案？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: d9e9f2a2-5914-4b81-acae-eaf388646652
 TQID: 'https://experienceleague.adobe.com/ERpNwQPsIRBmU0vTZbGa-lYg30BYl-uJxA8UT0f6060'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '506'
 ht-degree: 4%
@@ -131,3 +133,5 @@ ht-degree: 4%
 
    ![exclude_content_form_3 image](assets/exclude_content_form_3.png)
 -->
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-managing-exclusions.md}}

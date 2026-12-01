@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: d917e1b4f0d3c70eccd6c5fa1df5f799093f1f41
+source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
 workflow-type: tm+mt
-source-wordcount: '1335'
-ht-degree: 71%
+source-wordcount: '1338'
+ht-degree: 70%
 ---
 
 # Adobe Target 商務從業者指南 {#using}
@@ -256,7 +256,7 @@ ht-degree: 71%
   + 產品建議 {#offers}
     + [開始使用優惠方案](c-experiences/c-manage-content/manage-content.md)
     + [建立產品建議資料夾](c-experiences/c-manage-content/create-content-folder.md)
-    + [上傳內容](c-experiences/c-manage-content/assets-upload.md)
+    + [上傳或刪除影像選件](c-experiences/c-manage-content/assets-upload.md)
     + [建立重新導向產品建議](c-experiences/c-manage-content/offer-redirect.md)
     + [建立遠端產品建議](c-experiences/c-manage-content/about-remote-offers.md)
     + [建立 JSON 產品建議](c-experiences/c-manage-content/create-json-offer.md)

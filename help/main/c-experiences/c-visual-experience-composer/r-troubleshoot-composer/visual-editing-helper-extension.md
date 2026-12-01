@@ -3,6 +3,8 @@ keywords: vec；視覺化體驗撰寫器； vec；iframe；擴充功能；瀏覽
 description: 探索為什麼有些網站可能無法可靠地在[!UICONTROL 視覺化體驗撰寫器] (VEC)中開啟。 [!UICONTROL Visual Editing Helper]瀏覽器擴充功能可讓您可靠地在VEC內載入網站。
 title: 如何使用[!UICONTROL Visual Editing Helper]擴充功能？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -107,3 +109,5 @@ ht-degree: 4%
 當網站載入[!DNL Adobe]產品([!DNL Target]、[!DNL AJO])的iFrame中時，擴充功能會將隨擴充功能整合的程式碼插入網站中，並下載來自[!DNL Adobe] CDN的說明檔案，以啟用視覺化撰寫。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

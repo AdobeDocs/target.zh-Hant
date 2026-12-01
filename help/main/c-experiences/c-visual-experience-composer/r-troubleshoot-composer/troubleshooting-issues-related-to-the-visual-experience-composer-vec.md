@@ -3,6 +3,8 @@ keywords: 鎖定目標；視覺化體驗撰寫器； VEC；疑難排解視覺化
 description: 瞭解如何疑難排解[!UICONTROL 視覺化體驗撰寫器] (VEC)中的問題。
 title: 如何疑難排解[!UICONTROL 視覺化體驗撰寫器]的相關問題？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -165,3 +167,5 @@ VEC會在`<iframe>`中載入網頁，而目前瀏覽器的安全性機制會防�
 檢查當頁面在編輯器中載入時，是否有任何CSS檔案影響可見度。 例如，頁面本文上的`overflow: hidden`屬性可能會導致捲動問題或觸發干擾編寫功能表的點選事件。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

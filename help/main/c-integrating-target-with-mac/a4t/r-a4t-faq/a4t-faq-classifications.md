@@ -3,6 +3,8 @@ keywords: faq；常見問題集；analytics for target；a4T；分類；分類�
 description: 尋找有關分類和使用[!UICONTROL Analytics for Target] (A4T)問題的解答。
 title: 我可以在哪裡找到有關使用A4T分類的資訊？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 875f6c1c-1bda-40a9-96f2-d58c00d91d20
 TQID: 'https://experienceleague.adobe.com/-BIklVbPaO9QGmnjN0eQdbLFXGA7c2sR-3s6OUli8BM'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 25%
@@ -57,3 +59,5 @@ activityId:experienceId:targettype:algorithmId|event
 您可以使用[瀏覽器匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=zh-Hant)或[FTP匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=zh-Hant)，經常從UI匯入分類檔案。 您也可以聯絡「工程服務」，連同點擊資料摘要一起取得此檔案作為查閱表。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

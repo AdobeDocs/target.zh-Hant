@@ -3,6 +3,8 @@ keywords: faq;常見問題集;analytics for target;a4T;提升度;隨選;報表�
 description: 為[!DNL Target] (A4T)使用Analytics時，尋找提升度和可信度的相關問題解答。 A4T可讓您對[!DNL Target]個活動使用Analytics報告。
 title: 哪裡可以找到A4T的提升度和可信度相關資訊？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 42fd179b-944a-4a0a-b299-85ea4a7ea244
 TQID: 'https://experienceleague.adobe.com/QirHdzsM8SfNeGdQPEPM51KUqD5TDFUQmaB4th4-htY'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 21%
@@ -74,3 +76,5 @@ ht-degree: 21%
 +++回答
 提升度和可信度在隨選或報表產生品中沒有作用，您也不能自行對連續變數做這種計算。 可手動針對二進位量度進行計算嗎?
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-lift-and-confidence.md}}

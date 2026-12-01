@@ -1,8 +1,10 @@
 ---
 keywords: 客群;客群規則;建立客群;建立客群
-description: 瞭解如何建立自訂對象，並將其儲存至 [!DNL Adobe Target] [!UICONTROL 對象]資料庫以用於活動。
+description: 瞭解如何建立自訂對象，並將其儲存至[!DNL Adobe Target] [!UICONTROL 對象]資料庫以用於活動。
 title: 如何建立受眾？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 50%
-
 ---
-
 # 在[!DNL Target]中建立對象
 
 建立自訂對象，並將其儲存至[!DNL Adobe Target] [!UICONTROL 對象]資料庫以用於您的活動。 您也可以複製現有對象，然後編輯以建立類似的對象並合併多個對象。
@@ -93,3 +93,5 @@ ht-degree: 50%
 * 定義對象類別
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

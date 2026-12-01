@@ -3,6 +3,8 @@ keywords: 建立A/B； A/B測試； A/B活動；新a/b活動；建立a/b
 description: 使用[!UICONTROL 視覺化體驗撰寫器] (VEC)直接在啟用[!DNL Target]的頁面上建立A/B測試活動。
 title: 如何建立A/B測試？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 10%
@@ -168,3 +170,5 @@ ht-degree: 10%
 1. 按一下&#x200B;**[!UICONTROL 儲存並關閉]**&#x200B;或&#x200B;**[!UICONTROL 儲存]**。
 
 建立活動後，**[!UICONTROL 總覽]**&#x200B;索引標籤會顯示有關活動的資訊，包括活動的圖表。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-test-create-ab.md}}

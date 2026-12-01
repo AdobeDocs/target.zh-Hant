@@ -3,6 +3,8 @@ keywords: customer journey analytics；customer journey analytics for target；c
 description: 在[!DNL Adobe Customer Journey Analytics]中使用[!DNL Target]報告以根據[!DNL Customer Journey Analytics]轉換量度和對象區段建立活動，並使用[!DNL Customer Journey Analytics]報告來檢查結果。
 title: 什麼是[!DNL Adobe Customer Journey Analytics]中的[!DNL Target]報告？
 feature: Integrations
+role: User, Admin
+level: Intermediate, Experienced
 exl-id: 67b20bf6-ffbe-4220-9455-cb3886bb9227
 TQID: https://experienceleague.adobe.com/bEwtqdwOsXyDbBUdxZKMl3I3LLTgxdxURvXjrfco-WI
 product_v2:
@@ -35,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea519da13a7a2e5dad0ea5303980347489b824df
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1935'
 ht-degree: 20%
@@ -114,7 +116,7 @@ ht-degree: 20%
    >
    >[!DNL Target] 活動上線後，報告來源無法再變更。
 
-1. 選取與您用於[!DNL Customer Journey Analytics]報告的資料相符的[!DNL Adobe Experience Platform]沙箱。 在此下拉式清單中，您只會看到您有權存取的沙箱。 如果清單中缺少一個或多個您擁有存取權的沙箱，請驗證您是否擁有該沙箱的存取權。 如果您持續遇到問題，請聯絡[客戶服務](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+1. Select符合您用於[!DNL Customer Journey Analytics]報告之資料的[!DNL Adobe Experience Platform]沙箱。 在此下拉式清單中，您只會看到您有權存取的沙箱。 如果清單中缺少一個或多個您擁有存取權的沙箱，請驗證您是否擁有該沙箱的存取權。 如果您持續遇到問題，請聯絡[客戶服務](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
    ![選取沙箱的選項](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 
@@ -229,3 +231,5 @@ ht-degree: 20%
    ![實驗中](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
 如果[!UICONTROL Experimentation]面板的成功量度顯示0、[!UICONTROL 轉換]、[!UICONTROL 提升度]和[!UICONTROL 信賴度]欄，則成功量度可能不會在與[!DNL Target]活動相同的事件中發生。 檢閱是否為您的[!DNL Target]維度啟用[持續性](#set-up-data-views)，以及它是否適合您的使用案例。 如需詳細資訊，請參閱[持續性](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

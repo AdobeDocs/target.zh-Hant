@@ -4,6 +4,8 @@ description: 探索如何使用[!UICONTROL Automated Personalization] (AP)活動
 title: 如何鎖定[!UICONTROL Automated Personalization]選件？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: 633308dd-437b-4525-a7f8-69656c7d89be
 TQID: 'https://experienceleague.adobe.com/AVqyD-Von-gzuVXC09N9qHY5hEe1QLQwSavCE0mp7Ok'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '494'
 ht-degree: 8%
@@ -83,3 +85,5 @@ ht-degree: 8%
 1. 按一下&#x200B;**[!UICONTROL 「完成」]**。
 
 鎖定目標規則現在套用至選取的選件，因此只有屬於指派對象的訪客才能看到這些選件。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

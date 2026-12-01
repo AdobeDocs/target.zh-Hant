@@ -3,6 +3,8 @@ keywords: 歡迎套件;target 歡迎套件;介紹;介紹;開始
 description: 您已在Adobe Target中建立第一個活動。 接下來呢？ 使用本文章中有關額外資源、培訓教學課程和操作影片的連結。
 title: 在哪裡可以找到更多有效使用 Target 的額外資源？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 76bd62e6-07fa-40b9-9d81-529a825500fb
 TQID: 'https://experienceleague.adobe.com/gnPAfU7eUX1v-Ku2KYzbn4l1SNqdLLtwcnpbVbiyrQM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '708'
 ht-degree: 77%
@@ -68,3 +70,5 @@ ht-degree: 77%
 * **Experience League**：探索您啟動體驗業務所需的指南、活動和訓練，並與Target社群連絡並找到想要的答案。 請參閲[Adobe Experience League Target 首頁](https://experienceleague.adobe.com/zh-hant#home)。
 * **Adobe Target 認證**：透過新的 Adobe Target 測驗，取得 Adobe 認證專家的地位。 —在此安排測驗或培訓課程。 請參閲[培訓與認證](/help/main/c-intro/training-and-certification.md)。
 * **Adobe Target 發行說明**：每個 [!DNL Target Standard] 和 [!DNL Target Premium] 版本的功能、增強功能和修正。 此外，也會隨附 Target API、SDK、JavaScript 程式庫 (at.js) 的發行說明，以及其他平台變更 (如適用)。 請參閲 [Target 發行說明 (最新)](/help/main/r-release-notes/release-notes.md)。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

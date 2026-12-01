@@ -3,6 +3,8 @@ keywords: 活動設定; A/B目標與設定; 報表設定; 目標量度; 成功�
 description: 探索如何使用[!UICONTROL 目標與設定]頁面來定義A/B活動目標。
 title: 如何在[!DNL Target] A/B活動中指定目標與設定？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -227,3 +229,5 @@ ht-degree: 18%
 ## 其他中繼資料 {#section_2E8917BEFB954480A4206B9E9E917F80}
 
 **[!UICONTROL 目標與設定]**&#x200B;頁面的&#x200B;**[!UICONTROL 其他中繼資料]**&#x200B;區段可讓您指定有關您的活動的任何資訊，這些資訊有助於您自己或其他團隊成員隨時掌握。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

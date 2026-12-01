@@ -3,6 +3,8 @@ keywords: 客群;客群規則;建立客群;建立客群;僅限活動;僅活動;�
 description: 瞭解如何在Adobe [!DNL Target]中建立單次使用的僅限於此活動的對象。
 title: 我可以建立只使用一次的受眾嗎？
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 5fe0507a-75d1-47bc-a941-8c8eeeaf3b75
 TQID: https://experienceleague.adobe.com/IWQT8Lw7uXxY8znUlzOIB-92M2sdjvMj91Ut-gAvZVU
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 30%
@@ -63,3 +65,5 @@ ht-degree: 30%
 
   * [建立及使用資料庫對象](/help/main/c-target/c-audiences/create-audience.md)，而非僅限於此活動的對象。
   * [將多個](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) （最多20個）資料庫對象合併為僅限於此活動的對象。 結合受眾時，即使結合的受眾儲存為僅限於此活動的受眾，仍可在個別資料庫受眾中使用包含和排除規則。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

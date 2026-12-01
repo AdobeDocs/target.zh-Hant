@@ -3,6 +3,8 @@ keywords: json選件；建立json選件
 description: 瞭解如何在中建立JSON選件，以用於[!UICONTROL 表單式體驗撰寫器]。
 title: 如何建立JSON選件？
 feature: Experiences and Offers
+role: User, Developer
+level: Experienced
 exl-id: 793665a4-4cd6-458f-8225-ba23e503a115
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '489'
 ht-degree: 29%

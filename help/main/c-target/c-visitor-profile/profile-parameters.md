@@ -3,6 +3,8 @@ keywords: 個人資料指令碼;個人資料指令碼屬性;個人資料指令�
 description: 瞭解儲存在訪客設定檔中的訪客特定屬性，這些屬性用於提供可以在Adobe [!DNL Target]活動中使用的資訊。
 title: 什麼是個人資料屬性？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -302,3 +304,5 @@ else if (mbox.param("adobeQA"))
 * 啟用和停用個人資料指令碼
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507916?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

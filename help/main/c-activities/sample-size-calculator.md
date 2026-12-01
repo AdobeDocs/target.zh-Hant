@@ -3,8 +3,10 @@ keywords: 樣本大小電腦；A/B；自動分配；統計顯著性；流量
 description: 使用Adobe Target樣本大小電腦來預估實驗持續時間、流量或最小可偵測效果。
 title: 樣本數計算器
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -106,7 +108,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 統計檢定力]**：偵測實際效果的可能性。 80%的電源可減少誤報，但需要更多流量或時間。
 
-1. 選取&#x200B;**[!UICONTROL 執行計算]**&#x200B;以產生預估值。 選取&#x200B;**[!UICONTROL 重設]**&#x200B;以清除目前的輸入並重新啟動。
+1. Select **[!UICONTROL 執行計算]**&#x200B;以產生預估值。 Select **[!UICONTROL 重設]**&#x200B;以清除目前的輸入，然後重新開始。
 
 在您完成必要欄位並執行計算之後，**[!UICONTROL 結果]**&#x200B;面板會顯示預估值。 如果必填欄位不完整，面板會提示您輸入缺少的值。
 
@@ -173,10 +175,12 @@ ht-degree: 34%
 
    * **[!UICONTROL 統計檢定力]**：偵測實際效果的可能性。 80%的電源可減少誤報，但需要更多流量或時間。
 
-1. 選取&#x200B;**[!UICONTROL 執行計算]**&#x200B;以產生預估值。 選取&#x200B;**[!UICONTROL 重設]**&#x200B;以清除目前的輸入並重新啟動。
+1. Select **[!UICONTROL 執行計算]**&#x200B;以產生預估值。 Select **[!UICONTROL 重設]**&#x200B;以清除目前的輸入，然後重新開始。
 
 在您完成必要欄位並執行計算之後，**[!UICONTROL 結果]**&#x200B;面板會顯示預估值。 如果必填欄位不完整，面板會提示您輸入缺少的值。
 
 ![](assets/calculator-cja-analytics-4.png)
 
 計算器提供規劃實驗時的預估值。 在決定執行活動的時長時，將結果連同您的實驗設計、預期流量、基準效能和統計需求一起使用。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

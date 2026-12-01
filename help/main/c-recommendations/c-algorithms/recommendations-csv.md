@@ -4,6 +4,8 @@ description: 瞭解如何上傳CSV檔案以自訂Adobe [!DNL Target] Recommendat
 title: 上傳自訂條件
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Experienced
 exl-id: 33434121-e0ae-4b82-b1dd-78b9738026cb
 TQID: 'https://experienceleague.adobe.com/8gSKOQxHGB5TPe6vdhjgy5sAFxN8O7dodITo7wgrR50'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '671'
 ht-degree: 14%
@@ -43,7 +45,7 @@ ht-degree: 14%
 
 1. 在[基本資訊](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#info)區段中填入資訊。
 
-1. 從&#x200B;**[!UICONTROL 選取演演算法型別]**&#x200B;下拉式清單中，選取&#x200B;**[!UICONTROL 自訂條件]**。 從&#x200B;**[!UICONTROL 演演算法]**&#x200B;下拉式清單中，選取&#x200B;**[!UICONTROL 自訂演演算法]**。
+1. 從&#x200B;**[!UICONTROL Select演演算法型別]**&#x200B;下拉式清單中，選取&#x200B;**[!UICONTROL 自訂條件]**。 從&#x200B;**[!UICONTROL 演演算法]**&#x200B;下拉式清單中，選取&#x200B;**[!UICONTROL 自訂演演算法]**。
 
    以自訂條件作為演演算法型別，以自訂演演算法作為演演算法![建議演演算法區段](../assets/criteria_create_9.png)
 
@@ -91,3 +93,5 @@ ht-degree: 14%
   | 憑證錯誤 | 提供伺服器上使用中帳戶的有效的使用者和密碼。 |
   | 找不到目錄 | 提供伺服器上存在的目錄。 |
   | 找不到檔案 | 提供伺服器上指定目錄中的檔案名稱。 |
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-csv.md}}

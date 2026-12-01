@@ -3,6 +3,8 @@ keywords: mvt；多變數測試；選件；組合
 description: 瞭解如何在Adobe [!DNL Target]中使用[!UICONTROL 視覺化體驗撰寫器] (VEC)來建立您要包含在[!UICONTROL 多變數測試] (MVT)中的選件。
 title: 如何在[!UICONTROL 多變數測試] (MVT)中建立組合？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8b5883de-de76-403d-ae20-c933a8665555
 TQID: 'https://experienceleague.adobe.com/3vxuP07ZViE1etmmvBdYVHIOrtZqRZfL3nE5RMHo9rU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '347'
 ht-degree: 29%
@@ -74,3 +76,5 @@ ht-degree: 29%
 每個 HTML 產品建議會變成該位置中的個別體驗。
 
 有關啟動測試前要包含多少組合以及如何檢閱這些組合的建議，請參閱[多變數測試最佳作法](/help/main/c-activities/c-multivariate-testing/best-practices.md#create)。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}

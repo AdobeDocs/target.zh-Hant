@@ -3,6 +3,8 @@ keywords: 摘要
 description: 檢視[!UICONTROL 多變數測試] (MVT)活動的摘要，其中提供您[!DNL Adobe Target]中活動的視覺化概觀。
 title: 如何檢視[!UICONTROL 多變數測試] (MVT)活動的摘要？
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8fcbd296-a1a9-42a1-ae46-edc861fc036a
 TQID: 'https://experienceleague.adobe.com/qPe34s7dkRzaGLO-ZUhiTxu3Dz5NUpVk7nBRLQBz7ZM'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '162'
 ht-degree: 9%

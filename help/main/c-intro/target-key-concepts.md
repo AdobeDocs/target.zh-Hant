@@ -3,6 +3,8 @@ keywords: 概觀和參考資料;活動類型;簡介
 description: 了解 Adobe Target 的基本概念。 此文章向您介紹 Target、其活動類型和其他功能。
 title: 如何使用 Target？
 feature: Overview
+role: User
+level: Beginner
 exl-id: c9555d79-d505-41ff-ba4b-ab94793f9efa
 TQID: 'https://experienceleague.adobe.com/l4bZ9esCTiZNakTrNp89n5mAeFci5dp0HCLZYV-GleA'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1540'
 ht-degree: 83%
@@ -169,3 +171,5 @@ Target 包含數種活動類型。 下表提供每種活動類型的概觀，以
 * 對活動中的被動報表使用對象
 
 >[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

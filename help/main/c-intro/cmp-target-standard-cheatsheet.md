@@ -3,6 +3,8 @@ keywords: Target Standard;faq;常見問答;速查表;速查表
 description: 探索關於使用[!DNL Target]中功能常見問題的清單，以及相關資訊和連結。
 title: 何處可以找到有關最佳化和個人化的問題和回答？
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -215,7 +217,7 @@ ht-degree: 48%
 **我如何使用[!DNL Target]的決策功能來獲得可以在單一頁面應用程式(SPA)或伺服器端整合中使用的體驗/選件？**
 
 +++檢視詳細資料
-使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)來達成您的目標。
+使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)來達成您的目標。
 
 +++
 
@@ -309,7 +311,7 @@ ht-degree: 48%
 +++檢視詳細資料
 請嘗試運用說明頁面中概述的[疑難排解資訊](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)。 如果這些方法都沒有效，請向 [Adobe 支援](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)求助。。
 
-我們也提供[表單式方法](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)可以排除您的障礙。
+我們也提供[表單式方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)可以排除您的障礙。
 
 也請閱讀[增強體驗撰寫器](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)何時與為何很實用。 您可能需要連絡您的IT部門，將Adobe的Proxy伺服器[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)也加入允許清單。
 
@@ -371,7 +373,7 @@ ht-degree: 48%
 **我是前[!DNL Target Classic]位使用者。 我可以在某些使用案例下使用我的 mbox 嗎？**
 
 +++檢視詳細資訊
-使用[表單式方法](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)來建立活動。
+使用[表單式方法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)來建立活動。
 
 +++
 
@@ -409,7 +411,7 @@ ht-degree: 48%
 **我可以使用[!UICONTROL Target]的決策功能來獲得可以在單一頁面應用程式(SPA)或伺服器端整合中使用的體驗/選件？**
 
 +++檢視詳細資料
-使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)來達成您的目標。
+使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)來達成您的目標。
 
 +++
 
@@ -498,3 +500,5 @@ ht-degree: 48%
 我們提供詳盡的 API 相關文件。 請參閱[傳送 API、NodeJS SDK 和推薦 API 說明文件](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-cmp-target-standard-cheatsheet.md}}

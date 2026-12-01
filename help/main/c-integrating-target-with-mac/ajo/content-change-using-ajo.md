@@ -1,9 +1,11 @@
 ---
 keywords: 最佳化；個人化；adobe journey optimizer；ajo；使用案例；案例；內容變更/ab測試；設定檔屬性；變更影像；交換影像
 description: 在Adobe Journey Optimizer中解鎖有效A/B測試內容變更的秘密
-title: 透過 [!DNL Adobe Journey Optimizer]中的A/B測試變更內容
-badgeBeta: label="Beta 版" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#beta newtab=true" tooltip=" [!DNL Adobe Target] 有哪些 Beta 版功能。"
+title: 透過[!DNL Adobe Journey Optimizer]中的A/B測試變更內容
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # 透過[!DNL Adobe Journey Optimizer]中的A/B測試變更內容
 
 此使用案例可協助您解除鎖定秘密，以在[!DNL Adobe Journey Optimizer]中有效A/B測試內容變更。
@@ -66,11 +66,11 @@ ht-degree: 1%
 
 1. 按一下[!UICONTROL 行銷活動]頁面右上角的&#x200B;**[!UICONTROL 建立行銷活動]**。
 
-1. 選取「**[!UICONTROL 已排程 — 行銷]**」（預設），然後按一下「**建立**」以顯示「[!UICONTROL 行銷活動]」詳細資訊頁面。
+1. Select **[!UICONTROL 已排程 — Marketing]** （預設），然後按一下「**建立**」以顯示[!UICONTROL 行銷活動]詳細資訊頁面。
 
 1. 在&#x200B;**[!UICONTROL 屬性]**&#x200B;區段中，為行銷活動提供描述性名稱和選擇性說明。
 
-1. （視條件而定）在&#x200B;**[!UICONTROL 對象]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL 選取對象]**&#x200B;並選擇所要的對象。
+1. （視條件而定）在&#x200B;**[!UICONTROL 對象]**&#x200B;區段中，按一下&#x200B;**[!UICONTROL Select對象]**&#x200B;並選擇所要的對象。
 
    針對此使用案例，您可以為[!UICONTROL 所有訪客] （預設值）啟用行銷活動。
 
@@ -90,7 +90,7 @@ ht-degree: 1%
 
    內容實驗可讓您變更訊息內容、主旨或寄件者，以定義多種處理方式，並為您的對象確定最佳組合。 如需詳細資訊，請參閱&#x200B;*Journey Optimizer檔案*&#x200B;中的[建立內容實驗](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/content-management/content-experiment/content-experiment){target=_blank}。
 
-1. 選取成功量度並按一下動作。
+1. Select成功量度和點選動作。
 
    按一下「說明」圖示，即可取得詳細資訊和相關文章的連結。
 
@@ -145,5 +145,7 @@ ht-degree: 1%
 
 >[!MORELIKETHIS]
 >
->[在&#x200B;*Journey Optimizer檔案*&#x200B;中使用網頁設計工具](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}
+>在&#x200B;*Journey Optimizer檔案中[使用網頁設計工具](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}*
 >[在&#x200B;*Journey Optimizer教學課程*&#x200B;中建立行銷活動](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-content-change-using-ajo.md}}

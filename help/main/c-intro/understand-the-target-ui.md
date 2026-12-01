@@ -3,6 +3,8 @@ keywords: target使用者介面；使用者介面；ui；公告；事件；通�
 description: 熟悉使用者介面，並尋找更深入資訊的連結，以協助您充份運用[!DNL Target]。
 title: 如何使用[!DNL Target] UI？
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -50,7 +52,7 @@ ht-degree: 23%
 
 *組織*&#x200B;是可讓管理員設定用戶、群組，以及控制 [!DNL Adobe Experience Cloud] 中單一登入存取的實體。 組織的作用就像一個登入公司，涵蓋所有的 [!DNL Experience Cloud] 產品和解決方案。 最常見的組織就是您的公司名稱。 不過，公司可以有許多組織。
 
-如果您的公司有多個組織，請從[!UICONTROL 組織]下拉式清單中選取所需的組織：
+如果您的公司有多個組織，請從[!UICONTROL 組織]下拉式清單中Select所需的組織：
 
 ![組織下拉式清單](/help/main/c-intro/assets/organizations.png)
 
@@ -147,17 +149,17 @@ ht-degree: 23%
    * [!UICONTROL 電子郵件]
    * [!DNL Slack]
 
-1. 選取您要視為高優先順序的類別。
+1. Select是您要視為高優先順序的類別。
 
    >[!NOTE]
    >
    >[!UICONTROL 新版本]和內容的更新是唯一適用於[!DNL Target]的通知類別。 其他類別適用於其他[!DNL Adobe]解決方案。
 
-1. 選取您希望警報在瀏覽器中顯示的通知。
+1. Select您想要看到警示的通知，會顯示在瀏覽器中。
 
    這些警報會出現在瀏覽器的右上角幾秒鐘。 您可以選擇檢視高優先順序類別、所有類別，或隱藏所有通知快顯視窗。 您也可以設定是否希望通知保持可見，直到關閉為止，或者您可以設定通知持續時間。
 
-1. 選取您想要接收通知電子郵件的頻率：
+1. Select您想要接收通知電子郵件的頻率：
 
    * [!UICONTROL 不要傳送電子郵件]
    * [!UICONTROL 即時通知]
@@ -225,3 +227,5 @@ ht-degree: 23%
 ## 可視化體驗撰寫器 (VEC)
 
 除了[!DNL Target] UI，您也應該熟悉VEC UI。 如需詳細資訊，請參閱[[!DNL Visual Experience Composer] 選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

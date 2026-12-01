@@ -3,6 +3,8 @@ keywords: 內容資料庫; 資產; 注釋; 複製; 刪除資產; 下載資產; �
 description: 瞭解如何管理Adobe [!DNL Target]選件資料庫中的程式碼和影像選件。 瞭解如何檢視優惠方案的詳細資訊，以及如何編輯、複製、移動或刪除優惠方案。
 title: 如何使用優惠資料庫中的內容？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '773'
 ht-degree: 31%
@@ -60,14 +62,14 @@ ht-degree: 31%
 
 在清單檢視中，![在[影像選件]索引標籤上暫留圖示](/help/main/c-experiences/c-manage-content/assets/list-view-hover.png)
 
-* **選取**：選取要執行下列動作的一或多個資料夾：
+* **Select**： Select要執行下列動作的一或多個資料夾：
 
   * 下載
   * 複製
   * 移動
   * 刪除（請參閱[刪除專案](#delete)時的考量事項。）
 
-  選取要執行下列動作的一或多個影像選件：
+  Select要執行下列動作的一或多個影像選件：
 
   * 共用
   * 下載
@@ -93,7 +95,7 @@ ht-degree: 31%
 
 此影片包括關於管理內容的資訊。 (4:56)
 
-* [Experience Cloud 資產資料庫](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=zh-Hant) 與 Target 內容庫之間的連線
+* [Experience Cloud 資產資料庫](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) 與 Target 內容庫之間的連線
 * 自訂 HTML 產品建議
 * 可視化體驗撰寫器中的自訂 HTML 產品建議
 

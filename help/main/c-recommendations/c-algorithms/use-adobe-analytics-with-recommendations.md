@@ -4,6 +4,8 @@ description: 瞭解如何在[!DNL Target Recommendations]中使用[!DNL Adobe An
 title: 使用 Adobe Analytics 和推薦
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d2b7e840-9546-4a8e-bec4-1ebea5a79672
 TQID: 'https://experienceleague.adobe.com/2ryixOT-YoKjDlMbqs8g2DJElNVmlCUFhbdZzpfSnNs'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 374d176c5c40826d958a8b87d220422466433690
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '736'
 ht-degree: 1%
@@ -100,3 +102,5 @@ ht-degree: 1%
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
 如需建立摘要的詳細資訊，請參閱[建立摘要](/help/main/c-recommendations/c-products/feeds.md#steps)。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-adobe-analytics-with-recommendations.md}}

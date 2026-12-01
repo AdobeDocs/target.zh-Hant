@@ -3,6 +3,8 @@ keywords: faq;常見問題集;analytics for target;a4T;重新導向;重新導向
 description: 尋找在使用Analytics for [!DNL Target] (A4T)時使用重新導向選件相關問題的解答。 A4T可讓您對[!DNL Target]個活動使用Analytics報告。
 title: 我可以在哪裡找到有關使用A4T重新導向選件的常見問題集？
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%
@@ -193,3 +195,5 @@ Adobe建議您洽詢IT團隊，確定`adobe_mc_ref`和`adobe_mc_sdid`已加入�
 否，對於使用A4T的活動，您必須使用內建的重新導向選件。 從[!DNL Target]的觀點來看，HTML選件是不透明的。 [!DNL Target]無法得知特定HTML片段包含可將重新導向具現化的JavaScript。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

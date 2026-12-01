@@ -3,6 +3,8 @@ keywords: 範本測試; 範本; 類似頁面上有相同體驗; 範本測試
 description: 瞭解如何使用Adobe [!DNL Target]視覺化體驗撰寫器(VEC)，在結構類似或包含相同範本元素的多個頁面上包含相同體驗。
 title: 我可以在類似頁面上包含相同體驗嗎？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 TQID: 'https://experienceleague.adobe.com/zk7U6g7gk7XkpWsEFQbwuCm7xbpIb1lCaZefxjn-39g'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -104,3 +106,5 @@ ht-degree: 17%
 1. 從&#x200B;**[!UICONTROL 選擇評估器]**&#x200B;下拉式清單中，選取&#x200B;**[!UICONTROL 包含]**，然後指定網域。
 
    ![活動](assets/vec_edit_3.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-temtest.md}}

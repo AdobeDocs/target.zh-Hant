@@ -1,8 +1,10 @@
 ---
 keywords: 客戶關係管理；客戶記錄服務；crs；crm；mbox3rdpartyid；客戶屬性；鎖定目標；csv；crm；adobe experience cloud人員
-description: 瞭解如何使用客戶關係管理(CRM)資料庫的企業客戶資料在 [!DNL Adobe Target]中鎖定內容。
+description: 瞭解如何使用客戶關係管理(CRM)資料庫的企業客戶資料在[!DNL Adobe Target]中鎖定內容。
 title: 什麼是客戶屬性？如何使用客戶屬性？
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 29%
-
 ---
-
 # 客戶屬性
 
 關於使用Customer Relationship Management (CRM)資料庫的企業客戶資料，在[!DNL Adobe Target]中使用[!DNL Adobe Experience Cloud People]服務中的客戶屬性的內容鎖定目標之資訊。
@@ -52,8 +52,8 @@ ht-degree: 29%
 * 您必須符合一些先決條件要求，才能在[!DNL People]服務中使用[!UICONTROL 客戶屬性]功能。 如需詳細資訊，請參閱&#x200B;*Experience Cloud介面與管理*&#x200B;指南中[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hant#section_BD38693AFBF34926BA28E964963B4EA0)的「上傳客戶屬性的先決條件」。
 * 請注意檔案上傳的限制，如&#x200B;*Experience Cloud介面與管理*&#x200B;指南中的[客戶屬性資料檔與來源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)所述。 最佳做法：
 
-   * 上傳單一大型檔案（在指定的[限制內](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)）。 單一大型檔案比多個較小檔案更適合。
-   * 如果您必須將上傳分割成數個檔案，請在提交新檔案之前確保檔案已完全處理。 在提交批次中的下一個檔案之前，請確定批次中的每個檔案都已完全處理。
+  * 上傳單一大型檔案（在指定的[限制內](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)）。 單一大型檔案比多個較小檔案更適合。
+  * 如果您必須將上傳分割成數個檔案，請在提交新檔案之前確保檔案已完全處理。 在提交批次中的下一個檔案之前，請確定批次中的每個檔案都已完全處理。
 
 * [!DNL Adobe]不保證CRM資料庫中100%的客戶屬性（訪客設定檔）資料會上線至[!DNL Experience Cloud]，因此可在[!DNL Target]中用於鎖定目標。 在目前的設計中，小部分資料（最多佔大型生產批次的0.1%）有可能不會上線。
 * 從[!DNL Experience Cloud]匯入至[!DNL Target]的客戶屬性資料存留期取決於訪客設定檔的存留期，預設為14天。 如需詳細資訊，請參閱[訪客設定檔存留期](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD)。
@@ -209,3 +209,5 @@ Edge 上的設定檔尚未更新。 作為解決方案，請要求您的客戶�
 此影片說明如何將離線CRM、服務檯、銷售點和其他行銷資料匯入[!DNL Experience Cloud People]服務，並使用訪客的已知ID將其與訪客建立關聯。
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

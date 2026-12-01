@@ -3,6 +3,8 @@ keywords: 體驗；JSON；AEM；Adobe Experience Manager；匯出至 Adobe Targe
 description: 瞭解如何在[!DNL Adobe Target]活動中使用[!DNL Adobe Experience Manager] [!UICONTROL 體驗片段]。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 體驗片段]？
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 400d0cde-e435-4cac-9bf0-64a6cad98995
 TQID: https://experienceleague.adobe.com/-W1ELJx0ajes6BPEVIiS8q6ebmRLTTgIrxvGMUEWEaM
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1449'
 ht-degree: 28%
@@ -158,7 +160,7 @@ ht-degree: 28%
 
 **使用[!UICONTROL 表單式體驗撰寫器]使用[!UICONTROL 體驗片段]：**
 
-1. 在[!DNL Target]中，在[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)中建立或編輯體驗時，在頁面上選取您要插入[!DNL AEM]內容的位置，按一下&#x200B;**[!UICONTROL 更多詳細資料]**&#x200B;圖示（![更多詳細資料圖示](/help/main/assets/icons/MoreSmall.svg)），然後選取&#x200B;**[!UICONTROL 變更體驗片段]**&#x200B;以顯示[!UICONTROL 變更體驗片段]對話方塊。
+1. 在[!DNL Target]中，在[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)中建立或編輯體驗時，在頁面上選取您要插入[!DNL AEM]內容的位置，按一下&#x200B;**[!UICONTROL 更多詳細資料]**&#x200B;圖示（![更多詳細資料圖示](/help/main/assets/icons/MoreSmall.svg)），然後選取&#x200B;**[!UICONTROL 變更體驗片段]**&#x200B;以顯示[!UICONTROL 變更體驗片段]對話方塊。
 
    ![experience_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
@@ -193,3 +195,5 @@ ht-degree: 28%
 >已移除在4:54討論的[!DNL AEM]深層連結功能。
 
 如需詳細資訊，請參閱&#x200B;*AEM Sites影片和教學課程*&#x200B;頁面上的[搭配Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html?lang=zh-Hant)使用[!UICONTROL 體驗片段]。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-experience-fragments-aem.md}}

@@ -3,6 +3,8 @@ keywords: 擷取分數; 分數
 description: 瞭解Adobe [!DNL Target]中的「擷取分數」參與量度，該量度會根據指派給網站上造訪頁面的值，計算彙總分數。
 title: 擷取分數量度是什麼？
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -75,3 +77,5 @@ ht-degree: 13%
 您可以併用兩種方法，但可能會導致分數高於預期值。 例如，您為三個[!DNL Target]請求中的每一個指派值10，而為第四個請求指派無分數，然後傳遞URL引數`?mboxPageValue=5`。 頁面的分數是50：對於指派值的三個請求為30，加上URL引數為20 （頁面上四個請求中的每一個為5）。
 
 您也可以針對需要花費金錢或不適合訪客瀏覽的特定頁面，來傳遞負值。 負值也會影響整體分數。 訪客從廣告觸及的頁面上可使用此技巧，以便您瞭解CPC有多少。 它也可用於支援或聯絡頁面，讓訪客致電或要求協助。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

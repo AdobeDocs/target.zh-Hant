@@ -3,6 +3,8 @@ keywords: 視覺化體驗撰寫器； VEC； WYSIWYG
 description: 瞭解在Adobe Target中使用視覺化體驗撰寫器(VEC)的基本知識。 VEC是WYSIWYG編輯器，可讓您輕鬆建立個人化體驗。
 title: 如何使用視覺化體驗撰寫器(VEC)？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 TQID: 'https://experienceleague.adobe.com/X4nfYuOtD3TVusnVIIEZhXwUdCZ-dMvbZeJlrkmI9Hs'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -114,3 +116,5 @@ ht-degree: 0%
 若要停止載入頁面，請在載入頁面時按一下&#x200B;**[!UICONTROL 取消載入]**。 在目前編輯工作階段期間，除非重新載入頁面，否則此活動的頁面會維持未載入狀態。
 
 按一下&#x200B;**[!UICONTROL 重新載入]**&#x200B;以繼續管理目前活動中的體驗，或新增修改。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

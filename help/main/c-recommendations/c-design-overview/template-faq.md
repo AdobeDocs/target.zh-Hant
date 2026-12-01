@@ -4,6 +4,8 @@ description: 常見問題集(FAQ)及其關於[!DNL Target Recommendations]設計
 title: 設計常見問題集
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 10%
@@ -82,3 +84,5 @@ ht-degree: 10%
 是. 若要在[!DNL Recommendations]設計中使用設定檔指令碼，請將名稱包裝在`\${...}`中。 例如，如果設定檔指令碼名為`user.basket`，請在設計中將其參照為`\${user.basket}`。 反斜線表示Velocity不會轉譯設定檔指令碼，因此在Velocity範本中無法對設定檔指令碼執行任何作業。 值會直接列印在頁面上。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

@@ -3,6 +3,8 @@ keywords: aem；experience manager；adobe experience manager；整合；整合�
 description: 瞭解如何在[!DNL Adobe Target]活動中使用[!DNL Adobe Experience Manager]體驗和內容片段。
 title: 如何使用[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 體驗片段]和[!UICONTROL 內容片段]？
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 exl-id: 6f1a02da-8f59-4a8b-8e97-c20444ef53c8
 TQID: https://experienceleague.adobe.com/OlgveSjoE0rh1orFsbEZVCSbjd3TKEk8fdBbbXtLxhA
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '412'
 ht-degree: 35%
@@ -66,3 +68,5 @@ ht-degree: 35%
 [!DNL Adobe Experience Manager] [!UICONTROL 體驗片段]和[!UICONTROL 內容片段]表面上看起來可能類似，但每個片段型別在不同使用案例中會扮演主要角色。
 
 如需[!UICONTROL 體驗片段]和[!UICONTROL 內容片段]如何相似、不同及使用時機的詳細資訊，請參閱[AEM Sites影片和教學課程指南](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/overview.html?lang=zh-Hant){target=_blank}中的[瞭解[!UICONTROL 內容片段]和[!UICONTROL 體驗片段]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=zh-Hant){target=_blank}。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

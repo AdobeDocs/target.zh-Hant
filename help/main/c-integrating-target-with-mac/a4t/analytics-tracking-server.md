@@ -3,6 +3,8 @@ keywords: analytics追蹤伺服器；A4T；Adobe Experience Cloud Debugger；Ado
 description: 瞭解如何在使用舊版at.js時，為使用Analytics for [!DNL Target] (A4T)的活動指定Analytics追蹤伺服器。
 title: 如何使用Analytics追蹤伺服器？
 feature: Analytics for Target (A4T)
+role: User, Developer
+level: Intermediate
 exl-id: 8066d6a6-661e-428b-9d5c-18537a80fb43
 TQID: 'https://experienceleague.adobe.com/mJM5kZPQfnWodzwQ3qDKxu1e1Oq2Y53fA2LpSB4SVSc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%
@@ -64,7 +66,7 @@ ht-degree: 17%
 
    >[!NOTE]
    >
-   >選取[!UICONTROL Analytics作為您的活動的報表Source]，以使[!UICONTROL 追蹤伺服器]欄位可用。
+   >Select [!UICONTROL Analytics作為您的[!UICONTROL 追蹤伺服器]欄位活動可用的報表Source]。
 
 ## 使用瀏覽器的開發人員工具取得[!DNL Analytics]追蹤伺服器
 
@@ -92,4 +94,6 @@ ht-degree: 17%
 
    >[!NOTE]
    >
-   >選取[!UICONTROL Analytics作為您的活動的報表Source]，以使[!UICONTROL 追蹤伺服器]欄位可用。
+   >Select [!UICONTROL Analytics作為您的[!UICONTROL 追蹤伺服器]欄位活動可用的報表Source]。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

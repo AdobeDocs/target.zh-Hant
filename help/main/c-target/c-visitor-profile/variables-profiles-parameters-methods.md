@@ -1,8 +1,10 @@
 ---
 keywords: 變數;輪廓;參數;內建輪廓;方法;url 變數;地理輪廓;第三方輪廓;mbox 變數;促銷活動變數;客戶屬性
 description: 檢視Adobe Target中適用於設定檔指令碼的各種設定檔、變數和引數的清單。
-title: 在 [!DNL Target]中使用哪些設定檔、變數和引數？
+title: '[!DNL Target]中使用了哪些設定檔、變數和引數？'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # 輪廓和變數字彙表
 
 此頁面列出在輪廓指令碼中很實用的輪廓、變數和參數。
@@ -116,3 +116,5 @@ ht-degree: 59%
 可在輪廓指令碼中參考客戶屬性 ，格式為 `crs.get('<Datasource Name>.<Attribute name>')`。
 
 這些屬性也可做為輪廓指令碼中的代號，以及直接用在產品建議中，不需要先使用輪廓指令碼。 Token的格式為： `${crs.datasourceName.attributeName}`。 請注意，應該從任何API呼叫中移除`datasourceName`中的空格。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

@@ -4,6 +4,8 @@ description: 瞭解摘要如何使用CSV檔案、[!DNL Google Product Search]摘
 title: 如何在[!DNL Target Recommendations]中使用[!UICONTROL 摘要]？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7b336a9e-23f4-4b09-9c8f-b9cb68162b1b
 TQID: 'https://experienceleague.adobe.com/lXXX8XEXGtt1DDMI63Ck4AbCGDjzkxs60oW2nEnc0Go'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 22eb14463a76adc797e57420cac0f646be3d3f00
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2810'
 ht-degree: 25%
@@ -254,7 +256,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 為摘要指定描述性名稱。
 
-1. 選取&#x200B;**[!UICONTROL Source型別]**。
+1. Select a **[!UICONTROL Source型別]**。
 
    * **[!UICONTROL CSV]**
    * **[!UICONTROL Google產品摘要]**
@@ -412,3 +414,5 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 >[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-feeds.md}}

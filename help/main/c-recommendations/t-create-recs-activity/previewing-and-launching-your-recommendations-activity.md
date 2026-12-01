@@ -3,6 +3,8 @@ keywords: Recommendations；選件；預覽；啟動；狀態；條件；演演�
 description: 瞭解如何預覽Adobe [!DNL Target] Recommendations活動，以確保在啟動活動之前結果可用。
 title: 如何預覽和啟動Recommendations活動？
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -157,3 +159,5 @@ CSV下載檔案一定會反映後端條件執行後產生的結果。
 1. 暫停修改的活動（活動2），並將設定和條件交換給原始活動（活動1）。
 1. 預覽原始活動（活動1）並確認結果如所需。
 1. 重新啟用原始活動（活動1）。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

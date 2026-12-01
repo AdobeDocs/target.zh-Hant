@@ -4,6 +4,8 @@ description: 瞭解[!DNL Adobe Target]收集並使用哪些資料來建置其機
 title: 系統會收集哪些資料來建置機器學習演演算法？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7114a6d6-4779-471e-9b91-646aa49e102a
 TQID: 'https://experienceleague.adobe.com/eXEeFKovZmtYqcIe0dNda7f0J-nWgfW5mB1Mxv9Zp6U'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2038'
 ht-degree: 48%
@@ -156,3 +158,5 @@ ht-degree: 48%
 | 訪客輪廓 - 活動的總造訪次數 | 指定特定活動的造訪次數。 如果之前沒有任何造訪，則會傳回 0 (零)。 | 雙倍（僅限正整數） 1、2、3等。 | SES_PREVIOUS_VISIT_COUNT |
 | 訪客輪廓 - 包含轉換之活動的總造訪次數 | 指定造訪期間至少有一個轉換時，特定活動的造訪/工作階段數目。 | 雙倍 | SES_CUMULATIVE_SUCCESSNS |
 | 訪客輪廓 - 不包含轉換之活動的造訪次數 | 不包含轉換之特定活動的造訪/工作階段數目。 此值在轉換後會重設為零，或者若從未發生轉換，則會出現 -1。 | 雙倍（僅限正整數） 1、2、3等。 | SES_SUCCESS_RECENCY |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

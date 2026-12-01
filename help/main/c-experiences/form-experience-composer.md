@@ -3,6 +3,8 @@ keywords: 表單式體驗撰寫器; 表單式撰寫器; 細分
 description: 瞭解如何使用Adobe [!DNL Target]表單式體驗撰寫器來建立非視覺體驗。 當VEC無法使用或不實用的情況下，使用此撰寫器。
 title: 如何使用表單式體驗撰寫器？
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 TQID: 'https://experienceleague.adobe.com/X67IwQIWaOUNZECFjyXCAFsxEr3-FunVIhlRugKsWm8'
 product_v2:
@@ -21,141 +23,134 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '990'
-ht-degree: 35%
+source-wordcount: '891'
+ht-degree: 4%
 ---
-# 表單式體驗撰寫器
+# 表單式體驗撰寫器 {#form-experience-composer}
 
-[!DNL Adobe Target] [!UICONTROL 表單式體驗撰寫器]是一種非視覺化體驗和選件建立介面，適合在[!UICONTROL 視覺化體驗撰寫器] (VEC)無法使用或不實用的情況下，用於建立可供[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標]、[!UICONTROL Automated Personalization]和[!UICONTROL Recommendations]活動使用的體驗。 例如，您可以使用表單式體驗撰寫器，建立可在電子郵件、資訊站和語音助理中傳送的體驗和選件。
+>[!BEGINSHADEBOX]
 
-如果您正在建立[!UICONTROL Recommendations]活動，則沒有體驗。 選擇您的條件和設計。 如果您選擇多個條件或設計，[!UICONTROL Target]會自動產生體驗。
+**在此頁面上：**&#x200B;瞭解如何使用[!DNL Adobe Target] **[!UICONTROL 表單式體驗撰寫器]**&#x200B;為活動建立體驗和選件。
 
-1. 按一下&#x200B;**[!UICONTROL 建立活動]**，然後選取您要建立的活動型別。
+>[!ENDSHADEBOX]
 
-   [!UICONTROL 表單式體驗撰寫器]可用於[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標]、[!UICONTROL Automated Personalization]和[!UICONTROL Recommendations]活動。
+**[!UICONTROL 表單式體驗撰寫器]**&#x200B;是建立活動體驗與選件的非視覺化介面。 當&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)無法使用或不實際時（例如，在電子郵件、資訊站和語音助理中傳送體驗和選件），請將其用於&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL 體驗鎖定目標]**、**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動。
 
-1. 從[!UICONTROL 建立活動]對話方塊中的Select **[!UICONTROL 表單]**。
+**[!UICONTROL Recommendations]**&#x200B;活動不包含體驗。 請改為選取條件和設計。 選取數個條件或設計時，[!DNL Target]會自動產生體驗。
 
-1. （視條件而定）如果您是[Target Premium客戶](/help/main/c-intro/intro.md#premium)，請從&#x200B;**[!UICONTROL 選擇Workspace]**&#x200B;下拉式清單中選擇[工作區](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)。
+## 開啟撰寫器
 
-   [[!UICONTROL 選擇工作區]](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)選項是[Target Premium](/help/main/c-intro/intro.md)功能，如果您的組織有[!UICONTROL Target Standard]授權，則可能無法顯示。
+從活動建立對話方塊開始，以開啟&#x200B;**[!UICONTROL 表單式體驗撰寫器]**。
 
-1. 選擇屬性。
+1. 按一下&#x200B;**[!UICONTROL 建立活動]**，然後選取活動型別： **[!UICONTROL A/B測試]**、**[!UICONTROL 體驗鎖定目標]**、**[!UICONTROL Automated Personalization]**&#x200B;或&#x200B;**[!UICONTROL 建議]**。
+
+1. 在&#x200B;**[!UICONTROL 建立活動]**&#x200B;對話方塊中，選取&#x200B;**[!UICONTROL 表單]**。
+
+   ![](assets/form_1.png)
+
+1. （視條件而定）針對[!DNL Target Premium]客戶，從&#x200B;**[!UICONTROL 選擇Workspace]**&#x200B;下拉式清單中選取[工作區](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)。
+
+   **[!UICONTROL 選擇Workspace]**&#x200B;選項是[[!DNL Target Premium]](/help/main/c-intro/intro.md#premium)功能，可能不會以[!DNL Target Standard]授權顯示。
+
+1. Select a屬性。
 
 1. 按一下&#x200B;**[!UICONTROL 建立]**。
 
-   [!UICONTROL 表單式體驗撰寫器]開啟。
+   撰寫器隨即開啟。 **[!UICONTROL Recommendations]**&#x200B;活動的畫面不同，因為該活動型別沒有體驗。
 
-   如果您要建立[!UICONTROL Recommendations]活動，此畫面會不同。 [!UICONTROL Recommendations]活動不包含體驗。
+## 設定活動
 
-1. &#x200B;
-   1. 按一下「**[!UICONTROL 重新命名]**」圖示（「![重新命名」圖示](/help/main/assets/icons/MoreSmallListVert.svg)），按一下「**[!UICONTROL 重新命名]**」，指定活動的名稱，然後按一下「**[!UICONTROL 儲存]**」。
+每個活動都需要名稱、至少一個位置以及合格對象。
 
-   活動名稱的開頭不能是下列任一字元：
+1. 按一下「**[!UICONTROL 重新命名]**」圖示（「![重新命名」圖示](/help/main/assets/icons/MoreSmallListVert.svg)）、按一下「**[!UICONTROL 重新命名]**」、輸入活動的名稱，然後按一下「**[!UICONTROL 儲存]**」。
 
-   | 字元 | 說明 |
-   |--- |--- |
-   | `=` | 等號 |
-   | `+` | 加號 |
-   | `-` | 減號 |
-   | `@` | 「@」符號 |
+   {{activity-name-rules}}
 
-   活動名稱不能包含下列任一字元順序：
+1. 從&#x200B;**[!UICONTROL Select位置]**&#x200B;下拉式清單中，從可用位置清單中選取位置。
 
-   | 字元順序 | 說明 |
-   |--- |--- |
-   | ;= | 分號，等於 |
-   | ;+ | 分號，加號 |
-   | ;- | 分號，減號 |
-   | ;@ | 分號， At sign |
-   | ,= | 逗號，等於 |
-   | ,+ | 逗號，加號 |
-   | ,- | 逗號，減號 |
-   | ,@ | 逗號， At sign |
-   | `[`&quot; | 左方括弧，雙引號 |
-   | &quot;`]` | 雙引號，右方括弧 |
-
-1. 選取位置。
-
-   當您按一下[!UICONTROL Select位置]方塊時，會顯示可用位置清單。 選取這些位置中的一個。
-
-   您也可以輸入此處未列出的位置。 如果您尚未在頁面上建立或檢視 mbox，則此項目相當實用。 輸入位置的名稱。 輸入尚未存在的位置時請注意。 如果拼字或大寫不符合進行 mbox 呼叫時使用的拼字或大寫，將不會傳送活動。 手動輸入的位置會儲存至可用位置清單。 下次您嘗試選取手動輸入的位置時，將會從[!UICONTROL Select位置]下拉式清單中取得該活動的位置。
+   您也可以輸入未列出的位置，例如尚未在頁面上建立或檢視mbox時。 請謹慎輸入地點名稱：如果拼字或大寫與mbox呼叫不同，則活動不會傳送。 手動輸入的位置會儲存到該活動的位置清單中，以便從&#x200B;**[!UICONTROL Select位置]**&#x200B;下拉式清單中再次選取。
 
    >[!NOTE]
    >
-   >在活動建立期間建立手動輸入的位置不會自動建立新位置。 位置名稱僅會儲存在活動內容中。 位置是在有內容傳遞呼叫時建立。 建立位置之後，就可在其他活動中使用，以便從可用位置的下拉式清單中建立對象等。
+   >手動輸入的位置僅會儲存在活動內容中。 它是在進行內容傳遞呼叫時建立。 之後，它便可在其他活動、對象和其他位置下拉式清單中使用。
 
-1. 按一下「新增對象細分」**&#x200B;**，為此活動選擇一個或多個[對象](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然後按一下「完成」**&#x200B;**。
+   ![](assets/form_2.png)
 
-   在[!UICONTROL 表單式體驗撰寫器]中，精簡已取代為完整的對象功能。 現有活動的微調已移轉至[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
+1. 按一下&#x200B;**[!UICONTROL 新增對象細分]**，選取一或多個[對象](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然後按一下&#x200B;**[!UICONTROL 完成]**。
 
-1. 選取您要在該位置中顯示的內容類型。
+   在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中，完整的對象功能已取代細分。 現有活動的微調已移轉至[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
 
-1. 針對您選取的內容類型指定內容。
+## 將內容新增至位置 {#add-content}
 
-   **變更 HTML 產品建議:** 選擇 HTML 產品建議。
+從&#x200B;**[!UICONTROL Content]**&#x200B;區段的進階功能表（![進階功能表圖示](/help/main/assets/icons/MoreSmallList.svg)）中，選取要在位置中傳送的內容型別，然後指定該內容。 可用的選項取決於活動型別。
 
-   **變更影像產品建議:** 選擇儲存在 Target 內容資料庫中的影像。
+![](assets/form_3.png)
 
-   您也可以新增連結至影像 (點進、目的地、登陸等等)。
+### Select現有內容
 
-   1. 按一下[!UICONTROL 「變更影像選件」]。
-   1. 選取需要的影像，然後按一下[!UICONTROL 「編輯連結」]。
-   1. 指定您的網站上需要的 URL 或頁面，然後按一下[!UICONTROL 「更新」]。
+使用這些選項來傳遞[!DNL Target]中已存在的內容。
 
-   **變更 JSON 產品建議:** 選擇 JSON 產品建議。
+* **[!UICONTROL 變更HTML選件]**：選取現有的HTML選件。
+* **[!UICONTROL 變更JSON選件]**：選取現有的JSON選件。
+* **[!UICONTROL 變更影像選件]**：選取儲存在[!DNL Target]內容資料庫中的影像。 若要新增連結至影像（點進、目的地、登陸頁面等）：
 
-   **變更體驗片段：**&#x200B;選擇體驗片段。 如需詳細資訊，請參閱[體驗片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)。
+  1. 按一下&#x200B;**[!UICONTROL 「變更影像選件」]**。
+  1. Select影像，然後按一下&#x200B;**[!UICONTROL 編輯連結]**。
+  1. 輸入URL或選取網站頁面，然後按一下[更新]。**&#x200B;**
 
-   **變更重新導向選件：**&#x200B;選擇重新導向選件。 如需詳細資訊，請參閱[建立重新導向選件](/help/main/c-experiences/c-manage-content/offer-redirect.md)。
+* **[!UICONTROL 變更體驗片段]**：選取體驗片段。 請參閱[體驗片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)。
+* **[!UICONTROL 變更內容片段]**：選取內容片段。 請參閱[內容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)。
+* **[!UICONTROL 變更重新導向選件]**：選取現有的重新導向選件。 請參閱[建立重新導向選件](/help/main/c-experiences/c-manage-content/offer-redirect.md)。
+* **[!UICONTROL 變更遠端選件]**：選取現有的遠端選件。 請參閱[建立遠端選件](/help/main/c-experiences/c-manage-content/about-remote-offers.md)。
 
-   **變更遠端選件：**&#x200B;選擇遠端選件。 如需詳細資訊，請參閱[建立遠端選件](/help/main/c-experiences/c-manage-content/about-remote-offers.md)。
+### 建立新內容
 
-   **建立 HTML 產品建議:**
+使用這些選項為位置建立新的代碼選件。
 
-   1. 按一下[!UICONTROL 「選件」]，然後選取[!UICONTROL 「代碼選件」]索引標籤。
-   1. 按一下[!UICONTROL 建立] > [!UICONTROL HTML選件]。
-   1. 輸入產品建議名稱。
-   1. 在「程式碼」方塊中，輸入或貼上 HTML 程式碼。
-   1. 按一下[!UICONTROL 「儲存」]。
+**建立HTML選件：**
 
-   **建立 JSON 產品建議:**
+1. 在&#x200B;**[!UICONTROL 內容]**&#x200B;區段的進階功能表（![進階功能表圖示](/help/main/assets/icons/MoreSmallList.svg)）中，按一下&#x200B;**[!UICONTROL 建立HTML選件]**。
+1. 輸入選件名稱。
+1. 在&#x200B;**[!UICONTROL 代碼]**&#x200B;方塊中輸入或貼上HTML代碼。
+1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
-   1. 按一下[!UICONTROL 「選件」]，然後選取[!UICONTROL 「代碼選件」]索引標籤。
-   1. 按一下「[!UICONTROL 建立] > [!UICONTROL JSON 選件]」。
-   1. 輸入產品建議名稱。
-   1. 在「程式碼」方塊中，輸入或貼上 JSON 程式碼。
-   1. 按一下[!UICONTROL 「儲存」]。
+**建立JSON選件：**
 
-   **新增建議：**
+1. 在&#x200B;**[!UICONTROL 內容]**&#x200B;區段的進階功能表（![進階功能表圖示](/help/main/assets/icons/MoreSmallList.svg)）中，按一下&#x200B;**[!UICONTROL 建立JSON選件]**。
 
-   針對Recommendations活動，內容下拉式清單會提供[!UICONTROL 新增建議]選項。 按一下&#x200B;**[!UICONTROL 「新增建議」]**，然後選取頁面類型。 然後遵循介面中定義的步驟來[建立Recommendations 活動](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md)。
+1. 輸入選件名稱。
 
-   在表單式體驗撰寫器選取「Recommendations」條件時，已有直接連結，可連結至選取的條件卡片，讓您輕鬆快速編輯條件。
+1. 在&#x200B;**[!UICONTROL 代碼]**&#x200B;方塊中輸入或貼上JSON代碼。
 
-   從[!DNL Target]三步驟引導式工作流程的[!UICONTROL 鎖定目標]頁面：
+1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
-   **新增優惠決定：**
+### 新增建議或優惠決定
 
-   將在[!DNL Adobe Journey Optimizer] (AJO)中建立的選件新增至[!DNL Adobe Target]活動，以使用offer decisioning在您的網站或行動網站上向訪客呈現最佳動態選件和體驗。 此選項僅適用於手動[!UICONTROL A/B測試]和[!UICONTROL 體驗鎖定目標] (XT)活動。
+* **[!UICONTROL 新增建議]**：可用於&#x200B;**[!UICONTROL 建議]**&#x200B;活動。 在Select中指定頁面型別，然後依照介面的步驟操作。 所選條件卡片也包含編輯這些條件的直接連結。 請參閱[建立建議活動](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)。
+* **[!UICONTROL 新增優惠決定]**：僅適用於手動&#x200B;**[!UICONTROL A/B測試]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動，可在三步驟引導式工作流程的&#x200B;**[!UICONTROL 鎖定目標]**&#x200B;頁面上取得。 將在[!DNL Adobe Journey Optimizer]中建立的選件新增至活動，以透過Offer Decisioning提供最佳的動態選件和體驗。 請參閱[使用優惠決定](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)。
 
-   如需詳細資訊，請參閱[使用優惠決定](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)。
+## 完成活動
 
-1. （選擇性，適用於[!UICONTROL A/B測試]、[!UICONTROL Automated Personalization]和[!UICONTROL 體驗鎖定目標]活動）若要對其他位置重複此程式，請按一下&#x200B;**[!UICONTROL 新增位置]**&#x200B;並設定位置與內容。
-1. 按一下&#x200B;**[!UICONTROL 下一步]**，然後照常對您的活動型別完成活動建立步驟。
+定義內容後，視需要新增更多位置，並繼續活動工作流程。
 
-* [建立 A/B 測試](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
-* [建立體驗鎖定目標活動](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
-* [建立建議活動](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
+1. （選擇性，適用於&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]**&#x200B;活動）若要在其他位置傳送內容，請按一下&#x200B;**[!UICONTROL 新增位置]**，然後設定位置和內容。
+
+1. 按一下「下一步&#x200B;**&#x200B;**」，然後完成活動型別的其餘步驟：
+
+   * [建立 A/B 測試](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
+   * [建立體驗鎖定目標活動](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
+   * [建立推薦活動](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
 
 ## 訓練影片：表單式撰寫器![教學課程徽章](/help/main/assets/tutorial.png)
 
-此影片提供表單式撰寫器的示範。
+此影片示範下列主題：
 
-* 使用表單式體驗撰寫器建立活動
-* 瞭解使用表單式體驗撰寫器與可視化體驗撰寫器的時機
-* 使用細分來鎖定位置
+* 使用&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;建立活動。
+* 瞭解何時使用&#x200B;**[!UICONTROL 表單式體驗撰寫器]**，而非&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**。
+* 使用細分來鎖定位置。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507889?captions=chi_hant)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

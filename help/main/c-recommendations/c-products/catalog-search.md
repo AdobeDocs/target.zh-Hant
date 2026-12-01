@@ -4,6 +4,8 @@ description: 瞭解如何使用[!DNL Recommendations] [!UICONTROL 目錄搜尋]�
 title: 如何使用[!DNL Recommendations] [!UICONTROL 目錄搜尋]？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 925fea97-e2c5-4883-84e3-fd357a8ee8d9
 TQID: 'https://experienceleague.adobe.com/en3hkFsDjEE86Tc-3vPSiZFy0K47SftZMN6RW0INNic'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 3883dc9752db0a2427f70cb3036fe060c440361a
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '551'
 ht-degree: 7%
@@ -146,3 +148,5 @@ You can create [collections](/help/main/c-recommendations/c-products/collections
    >
    >The [!UICONTROL Advanced Search] functionality is case-insensitive; however, products returned at the time of delivery are based on case-sensitive search. This mismatch might lead to confusion. Ensure that you consider case-sensitivity when you create collections or exclusions based on results using the [!UICONTROL Advanced Search] functionality. For example, if you perform a search for "Holiday," that initial search lists results containing "Holiday" and "holiday." If you then create a catalog with the intent to return products containing "holiday," only products containing "holiday" are returned. Products containing "Holiday" are not returned. Exclusions are handled in a similar fashion.
 -->
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-catalog-search.md}}

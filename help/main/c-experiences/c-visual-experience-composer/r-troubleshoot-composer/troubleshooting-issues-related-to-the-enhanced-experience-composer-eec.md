@@ -3,6 +3,8 @@ keywords: 鎖定目標; EEC; 可視化體驗撰寫器; 疑難排解增強體驗�
 description: 瞭解如何疑難排解[!DNL Adobe Target] [!UICONTROL 增強體驗撰寫器] (EEC)在某些情況下有時會發生的問題。
 title: 如何疑難排解[!UICONTROL 增強體驗撰寫器]的相關問題？
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -194,3 +196,5 @@ EEC不會載入無法在公用IP位址上存取的內部QA URL。 將用於EEC P
 請確定環境中未封鎖Proxy IP位址。 這些位址列在[允許列出EEC Proxy](#eec-ip-addresses)的IP位址。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

@@ -3,6 +3,8 @@ keywords: 優先順序; 體驗建立; 體驗; 客群; 切換體驗; 可視化體
 description: 瞭解訪客如何隨著其設定檔的演化，在[!DNL Adobe Target] [!UICONTROL 體驗鎖定目標] (XT)活動中的體驗之間切換。
 title: 訪客可以在[!UICONTROL 體驗鎖定目標]活動中切換體驗嗎？
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -94,3 +96,5 @@ ht-degree: 20%
 使用單一體驗&#x200B;**[!UICONTROL 體驗鎖定目標]**&#x200B;活動，即使訪客不再符合將其放在該體驗中對象的資格，訪客仍會停留在體驗中。 如果這不是您預期的行為，您可以建立另一個體驗，鎖定在相反的對象（例如，與「美國」相對的「非美國」）。 作為另一個選項，您可以建立&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動，以100%流量分配鎖定在您需要的對象，如下列範例所示：
 
 ![優先順序一體驗](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

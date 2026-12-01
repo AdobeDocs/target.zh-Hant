@@ -3,6 +3,8 @@ keywords: Automated Personalization；ap；上傳資料；離線資料；個人�
 description: 瞭解如何在[!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP)和[!UICONTROL 自動鎖定目標]活動中建立個人化模型時上傳離線資料。
 title: 如何上傳用於Personalization演演算法的資料？
 feature: Automated Personalization, Auto-Target
+role: Developer, User
+level: Intermediate, Experienced
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
@@ -65,3 +67,5 @@ ht-degree: 7%
 * 檢閱[!DNL Target]自動收集哪些資料（[目標Personalization演演算法的資料收集](/help/main/c-activities/t-automated-personalization/ap-data.md)），如此一來您便不會傳送重複的資訊。 例如，[!DNL Target]使用IP位址來判斷訪客的郵遞區號。 不必以單獨的變數傳遞此資訊。
 * 請勿在相同的屬性或變數中傳遞多個值。 如果串連多個變數，[!DNL Target]個人化演演算法會將每個字串視為唯一值，這會減少個人化資訊的值。
 * 使用令人難忘且有意義的命名慣例，讓您的[Personalization Insights報表](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)更易於理解。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

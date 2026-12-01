@@ -3,6 +3,8 @@ keywords: 客群;客群規則;建立客群;建立客群;鎖定目標客群;報�
 description: 瞭解如何在[!DNL Adobe Target]中使用對象。
 title: 如何使用「對象清單」？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 7af7f101-f550-4fdc-bcd9-90e4107b0415
 TQID: https://experienceleague.adobe.com/nILXQc8jdwte7CL1S0v7NDmyeh72N8yeI-gwBP2wz8g
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '847'
 ht-degree: 27%
@@ -31,7 +33,7 @@ ht-degree: 27%
 
 可使用鎖定目標之處皆可使用對象。 鎖定目標活動時，您有以下選項：
 
-* 從[!UICONTROL 對象]清單中選取可重複使用的對象
+* 從[!UICONTROL 對象]清單中Select可重複使用的對象
 * [建立活動特定對象](/help/main/c-target/creating-activity-only-audience.md)並鎖定該對象
 * [結合多個對象](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)以建立隨選對象
 
@@ -140,3 +142,5 @@ Keep the following points in mind as you work with imported audiences:
 * 對活動中的被動報表使用對象
 
 >[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

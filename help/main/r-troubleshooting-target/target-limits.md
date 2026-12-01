@@ -3,6 +3,8 @@ keywords: 字元限制;mbox 參數;批次傳送 api;輪廓參數;限制;內建�
 description: 檢視影響[!DNL Adobe Target]中活動和其他元素的字元限制和其他限制清單。
 title: '[!DNL Adobe Target]中的各種字元、大小和其他限制是什麼？'
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -365,3 +367,5 @@ ht-degree: 73%
 * **建議的限制**：每個定位規則值2,500個字元。
 * **建議的限制**：各個鎖定目標規則中每個客群 50,000 個不重複的值。
 * **建議的限制**：每個活動 100,000 個不重複的鎖定目標規則值。
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

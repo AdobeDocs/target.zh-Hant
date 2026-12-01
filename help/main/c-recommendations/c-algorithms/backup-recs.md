@@ -4,6 +4,8 @@ description: 瞭解如何在Adobe [!DNL Target Recommendations]中使用備份�
 title: 使用備份推薦
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 070aa8ef-5691-4106-b5cf-45eb9f6f334c
 TQID: 'https://experienceleague.adobe.com/TziWJoAuEdCqa7uMTpX0O0InnlnjtbPXP-0wzQ-FCM0'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -62,3 +64,5 @@ ht-degree: 18%
 使用備份建議通常是初始設定期間與實作團隊討論的一部分。 若要在實施後變更備份建議設定，請聯絡客戶經理。
 
 當&#x200B;**[!UICONTROL 部分設計呈現]** （請參閱[備份內容](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)）未啟用且無法填滿設計時，將改為顯示備份建議（啟用時）或預設內容。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

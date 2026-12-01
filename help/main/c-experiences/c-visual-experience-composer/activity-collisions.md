@@ -3,6 +3,8 @@ keywords: 鎖定目標；衝突；衝突
 description: 在Adobe Target中正確設定活動，防止相同頁面上發生內容傳遞衝突。
 title: 如何避免活動衝突？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 1af90dd1-69c9-41ec-8785-095dcc557b32
 TQID: 'https://experienceleague.adobe.com/R6cwp4KnoYPO9Wxr47HswtBX6jKPJ0i-UGdtA1ZHawU'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -53,3 +55,5 @@ ht-degree: 18%
 * 如果某個活動目前不在作用中，則不會發生衝突。 只有當非使用中活動變為使用中時，才可能發生衝突。
 * 如果具有相同優先順序和相同對象的兩個已上線活動之間可能發生衝突，則會發生衝突。 可以變更優先順序或狀態以防止衝突。
 * 如果對象不同，則仍可能會發生衝突，因為特定訪客可能屬於多個對象。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

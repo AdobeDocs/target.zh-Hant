@@ -3,6 +3,8 @@ keywords: 建議索引鍵；建議邏輯；目前類別；自訂屬性；上次�
 description: 瞭解如何根據索引鍵使用建議，這些索引鍵使用訪客行為內容來顯示[!UICONTROL 建議]活動中的相關結果。
 title: 如何讓[!UICONTROL 建議]以[!UICONTROL 建議金鑰]為依據？
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -243,3 +245,5 @@ if (tier) return tier;
 弱網站相似性可能會為具有不同產品集合和不同網站行為的客戶提供最佳結果。
 
 此邏輯可與下列建議金鑰搭配使用： **[!UICONTROL 目前專案]**、**[!UICONTROL 上次購買的專案]**、**[!UICONTROL 上次檢視的專案]**、**[!UICONTROL 檢視次數最多的專案]**。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

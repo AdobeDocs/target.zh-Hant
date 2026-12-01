@@ -3,6 +3,8 @@ keywords: Experience Cloud Audiences;對象
 description: 瞭解Adobe Experience Cloud Audiences如何讓Experience Cloud應用程式通訊並與其他Adobe應用程式共用網站訪客的相關資訊。
 title: 如何在Target中使用Adobe Experience Cloud Audiences？
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 4502e77d-1310-41f3-8d14-ba69692df1af
 TQID: https://experienceleague.adobe.com/p56TdIW44Ben1VdjbBBJptKai9pHhPx4ptc8IzmbtiE
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 119
+source-wordcount: '120'
 ht-degree: 13%
-
 ---
-
 # Experience Cloud 客群
 
 [!DNL Adobe Experience Cloud audiences]讓[!DNL Experience Cloud]應用程式能夠通訊並分享網站訪客的相關資訊，讓每個應用程式都可以使用相同的資料。

@@ -3,6 +3,8 @@ keywords: 報表；封鎖ip位址；封鎖來自ip位址的訪客；下載報表
 description: 精通[!DNL Adobe Target]的報告功能以最佳化您的活動，進而增強決策能力並提高ROI。
 title: 如何檢視報表？
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -97,3 +99,5 @@ ht-degree: 24%
 您可封鎖來自特定 IP 位址的訪客，不計算在報表中。 例如，此選項有助於封鎖來自內部訪客的報告資料。
 
 [連絡客戶服務](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)以設定IP篩選器。 使用[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T)作為報表來源時，此篩選不適用。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

@@ -4,6 +4,7 @@ description: 如果趨勢在測試期間持續不變，預估如果每位訪客�
 title: 我該如何估計收入成長？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: a3c5e20e-f5d5-4b6f-b169-59d5916584ab
 TQID: 'https://experienceleague.adobe.com/eWWLgz5vRvlFKz5k52nASWHGRx4uzbxbPqcWD8sSzBE'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%
@@ -62,3 +63,5 @@ ht-degree: 84%
 在設定活動的目標時，「預計值」欄位提供目標的值。 此值可讓 Target 計算預估收入提升度。 此欄位為可選; 不過，任何非收入量度的遞增收入若沒有它即無法計算。 資料類型為貨幣。 此欄位會在使用者指出滿足目標所採取的動作之後逐漸顯示。
 
 如果 100% 的訪客看到勝出體驗，Target 報表頂端會顯示預估收入。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

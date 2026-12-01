@@ -3,6 +3,8 @@ keywords: ajo；adobe journey optimizer；adobe journey optimizer target整合�
 description: 將[!DNL Adobe Target Recommendations]與[!DNL Adobe Journey Optimizer]整合。
 title: 如何在使用[!DNL Adobe Journey Optimizer]的客戶歷程中使用[!DNL Target Recommendations]？
 feature: Integrations
+role: User
+level: Intermediate
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 badgeBeta: label="Beta 版" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#beta newtab=true" tooltip="[!DNL Adobe Target]中有哪些Beta功能。"
 hide: true
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%
@@ -62,3 +64,5 @@ ht-degree: 3%
 * **[!DNL Adobe Journey Optimizer]在網站造訪後傳送大量電子郵件給合格訪客，以建議熱門專案**：此使用案例是以造訪網站的訪客為基礎，但未檢視任何特定專案。 電子郵件會大量傳送給符合特定對象資格的所有訪客，例如：
 
   假設訪客沒有檢視任何特定手錶。 或許訪客只是按一下網站各處，然後檢視了類別頁面或部落格專案。 因此，[!DNL Target]設定檔沒有最近檢視專案的相關特定資訊。 在此情況下，[!DNL Target Recommendations]會使用[備份建議](/help/main/c-recommendations/c-algorithms/backup-recs.md)，讓[!DNL Journey Optimizer]可以傳送包含影像和網站熱門專案連結的電子郵件，以讓訪客回訪，並可能進行購買。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

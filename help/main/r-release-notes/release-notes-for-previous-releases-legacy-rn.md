@@ -3,7 +3,7 @@ keywords: 發行說明；發行前說明；未來的增強功能；未來的修�
 description: 檢視 Adobe Target 舊版版本包含的功能、增強功能與修復清單。
 title: 舊版版本包含哪些功能？
 feature: Release Notes
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: d3be5a0b3925c78cf468c89aa3fc3ee82c32b7c1
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 47%
@@ -1477,7 +1477,7 @@ Adobe Target現在包含新的深入分析儀表板，提供貴組織如何將Ta
 * 修正在[!UICONTROL 視覺化體驗撰寫器]內對體驗所做的修改無法顯示或在UI中顯示不一致的問題。 (TGT-TGT-53381)
 * 修正更新VEC中，[!UICONTROL 管理內容]區段無法顯示體驗縮圖替代文字的問題。 此問題使得使用者難以識別檔案，尤其是當檔案名稱太長或截斷時。 (TGT-52291)
 * 修正客戶在VEC活動中設定[!UICONTROL 頁面傳送]規則時遇到錯誤驗證錯誤的錯誤。 具體而言，在輸入文字值時，類似「等於任何」和「不等於任何」的運運算元會觸發「運運算元型別的輸入無效」，即使應該支援文字亦然。 (TGT-52629)
-* 修正當使用「選取選件」按鈕選取選件時，更新UI的[!UICONTROL 修改]面板中導致不一致行為的幾個問題。 UI未取代現有的選件，而是新增了一個重複專案，並嘗試與任一選件互動導致主控台錯誤，例如`selectorNotFound`。 此外，有些選件不會顯示「選取選件」按鈕，只會顯示可編輯的屬性。 (TGT-53321)
+* 修正當使用「Select選件」按鈕選取選件時，更新UI的[!UICONTROL 修改]面板中導致不一致行為的幾個問題。 UI未取代現有的選件，而是新增了一個重複專案，並嘗試與任一選件互動導致主控台錯誤，例如`selectorNotFound`。 此外，部分選件不會顯示「Select選件」按鈕，僅顯示可編輯的屬性。 (TGT-53321)
 * 修正更新[!DNL Target] UI中，在活動設定期間進行的HTML程式碼變更未持續存在於變化頁面上的問題，即使這些變更已正確儲存給控制組。 儘管嘗試了多次並在沒有頁面分組的情況下重新建立測試，變異頁面始終無法保留修改，影響內容交付和QA驗證。 (TGT-53436)
 * 修正更新VEC中頁面傳送規則中「等於任何」運運算元無法接受輸入值的問題。 跨所有mbox設定客戶引數時，選取此運運算元會導致「無效輸入」錯誤，無法建立規則。 (TGT-52623)
 
@@ -2349,7 +2349,7 @@ For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/
 
 此更新使用最新的[!DNL Adobe Spectrum]設計系統，標準化不一致的設計模式，並引進新的增強功能，包括下列專案：
 
-* **大量選件管理**：同時選取並刪除或移動多個選件。
+* **大量選件管理**： Select並同時刪除或移動多個選件。
 
 * **[!UICONTROL 程式碼編輯器]升級**：使用語法醒目提示和行編號重新整理HTML和JSON編輯器。
 
@@ -2936,7 +2936,7 @@ For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/
 
 | 功能 | 詳細資料 |
 | --- | --- |
-| [!UICONTROL 視覺化體驗撰寫器] (VEC) | 新增 [Web 元件](https://developer.mozilla.org/en-US/docs/Web/Web_Components)的支援。 在自訂元素及其內部元素上，可建立和測試個人化體驗和產品建議。<br>如需詳細資訊，請參閱[可視化體驗撰寫器選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#custom)。 |
+| [!UICONTROL 視覺化體驗撰寫器] (VEC) | 新增 [Web 元件](https://developer.mozilla.org/en-US/docs/Web/Web_Components)的支援。 在自訂元素及其內部元素上，可建立和測試個人化體驗和產品建議。<br>如需詳細資訊，請參閱[可視化體驗撰寫器選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)。 |
 
 ### [!DNL Target Standard/Premium] 21.10.4 (2021 年 10 月 21 日)
 
@@ -3546,9 +3546,9 @@ Target 1.0.1 版本已修正下列問題：
 
 | 功能/增強功能 | 說明 |
 | --- | --- |
-| 可視化體驗撰寫器 (VEC) | **新增 VEC 功能表選項**：當您在 VEC 中按一下頁面元素時，會出現一個功能表，顯示該元素類型的可用選項。<ul><li>您現在可以使用[!UICONTROL 樣式>背景]選項，變更背景影像和所選元素的顏色。 (TGT-15001)</li></ul>檢視[視覺化體驗選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#styles)中的&#x200B;*樣式*。<br>**點選追蹤改善**：我們已改善VEC和單頁應用程式(SPA) VEC內設定點選追蹤的程式。<ul><li>選取要在點擊追蹤中使用的元素時，所有可用元素的名稱都會顯示在右側的修改面板中，讓您快速輕鬆地選取所需元素。</li><li>三步驟引導式活動工作流程的[!UICONTROL 目標與設定]頁面會顯示數字，代表針對點選追蹤所選取的元素數目。 您可以將游標移至此數字上，查看所有所選元素的名稱。 (TGT-33878)</li></ul>請參閱[點擊追蹤](/help/main/c-activities/r-success-metrics/click-tracking.md)。 |
+| 可視化體驗撰寫器 (VEC) | **新增 VEC 功能表選項**：當您在 VEC 中按一下頁面元素時，會出現一個功能表，顯示該元素類型的可用選項。<ul><li>您現在可以使用[!UICONTROL 樣式>背景]選項，變更背景影像和所選元素的顏色。 (TGT-15001)</li></ul>檢視[視覺化體驗選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)中的&#x200B;*樣式*。<br>**點選追蹤改善**：我們已改善VEC和單頁應用程式(SPA) VEC內設定點選追蹤的程式。<ul><li>選取要在點擊追蹤中使用的元素時，所有可用元素的名稱都會顯示在右側的修改面板中，讓您快速輕鬆地選取所需元素。</li><li>三步驟引導式活動工作流程的[!UICONTROL 目標與設定]頁面會顯示數字，代表針對點選追蹤所選取的元素數目。 您可以將游標移至此數字上，查看所有所選元素的名稱。 (TGT-33878)</li></ul>請參閱[點擊追蹤](/help/main/c-activities/r-success-metrics/click-tracking.md)。 |
 | 單頁應用程式視覺化體驗撰寫器 (SPA VEC) | **引導式工作流程**：此全新引導式工作流程可協助您瞭解應如何設定頁面傳送規則設定，以讓活動在單頁應用程式中成功執行和運作。 (TGT-33718)<br>請參閱[單頁應用程式(SPA)視覺化體驗撰寫器](/help/main/c-experiences/spa-visual-experience-composer.md#page-delivery-settings)。<br>**複製修改**：您現在可以使用SPA VEC定義修改，然後複製該修改，以用於單頁應用程式中的其他檢視。 (TGT-33882)<br>請參閱[單頁應用程式 (SPA) Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md)。 |
-| ![Premium 徽章](/help/main/assets/premium.png) Automated Personalization (AP) 和自動鎖定目標 | **使用特定體驗作為控制**：建立 AP 或自動鎖定目標活動時，您可以選取要用來作為控制的體驗。 此功能可讓您根據活動中設定的流量配置百分比，將整個控制流量傳送至特定體驗。 接著，您可以根據該體驗之控制流量，評估個人化流量的效能報表。 將繼續提供目前的控制選項 (隨機提供的體驗)。 （TGT-32801、TGT-26572和TGT-26571）<br>請參閱[選取Automated Personalization或自動鎖定目標活動的控制權](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。<br>**Personalization Insights報表**：當訪客在特定位置看到特定內容時，可讓行銷人員方便使用的屬性命名，可提供更具意義的資訊。 (TGT-33421 和 TGT-34957)<br>請參閱[Target 個人化演算法的資料收集](/help/main/c-activities/t-automated-personalization/ap-data.md)。 |
+| ![Premium 徽章](/help/main/assets/premium.png) Automated Personalization (AP) 和自動鎖定目標 | **使用特定體驗作為控制**：建立 AP 或自動鎖定目標活動時，您可以選取要用來作為控制的體驗。 此功能可讓您根據活動中設定的流量配置百分比，將整個控制流量傳送至特定體驗。 接著，您可以根據該體驗之控制流量，評估個人化流量的效能報表。 將繼續提供目前的控制選項 (隨機提供的體驗)。 （TGT-32801、TGT-26572和TGT-26571）<br>檢視[Select控制Automated Personalization或自動鎖定目標活動](/help/main/c-activities/t-automated-personalization/experience-as-control.md)。<br>**Personalization Insights報表**：當訪客看到特定位置中的特定內容時，可讓行銷人員方便使用的屬性命名可提供更具意義的資訊。 (TGT-33421 和 TGT-34957)<br>請參閱[Target 個人化演算法的資料收集](/help/main/c-activities/t-automated-personalization/ap-data.md)。 |
 | ![Premium 徽章](/help/main/assets/premium.png) 推薦 | 建立「最近查看的項目」邏輯時，您可以使用「先前建議購買的項目」切換按鈕。 (TGT-34030)<br>如需詳細資訊，請參閱「建立條件」中的[最近檢視的專案](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#previously-purchased)。 |
 | Google Chrome SameSite Cookie 原則 | Google 最近宣佈自 Chrome 76 起 (該版本預定在 2019 年 7 月 30 日發行)，開發人員必須明確指定哪些 Cookie 可以跨多個網站運作，以及哪些 Cookie 可以追蹤使用者。<br>在產業大幅演進並為消費者打造更安全 Web 環境的同時，Target 全心致力於提供個人化體驗，同時符合並超越訪客對於隱私權的期望。請參閱 <br>[Google Chrome SameSite Cookie 原則](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/google-chrome-samesite-cookie-policies.html?lang=zh-Hant){target=_blank}。 |
 
@@ -3589,7 +3589,7 @@ Target 1.0.1 版本已修正下列問題：
 
 | 功能/增強功能 | 說明 |
 | --- | --- |
-| [!UICONTROL 可視化體驗撰寫器] | [!UICONTROL 視覺化體驗撰寫器] (VEC)包含以下增強功能，讓您的工作變得更輕鬆、更有效率：<ul><li>設定點擊追蹤時，現在已可使用 DOM 路徑功能。<br>如需詳細資訊，請參閱[點擊追蹤](/help/main/c-activities/r-success-metrics/click-tracking.md#considerations)。</li><li>使用樣式面板檢視或編輯所選元素的現有樣式的值。 您也可以新增其他樣式。<br>若要存取樣式面板，請按一下VEC中的頁面元素，然後按一下[!UICONTROL 編輯] > [!UICONTROL 樣式]。<br>樣式面板會顯示在VEC的右側。 此面板包含可讓您編輯或新增至所選元素的樣式清單。 如果您習慣使用階層式樣式表 (CSS) 或如果您收到來自開發人員的程式碼，即時 CSS 編輯器可讓您檢視變更及新增樣式。<br>如需詳細資訊，請參閱&#x200B;*可視化體驗撰寫器選項*&#x200B;中的[樣式](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#styles)。</li><li>RTF編輯器現在支援巢狀HTML5元素。<br>HTML5規格允許巢狀專用的全新標籤組合。 舊版 RTF 編輯器不支援 HTML5 規範允許的全新巢狀標記。 因此，VEC 中選取的所有巢狀元素無法正確地處理，導致了意外的 HTML 變更。 (TGT-33618)<br>如需詳細資訊，請參閱&#x200B;*可視化體驗撰寫器選項*&#x200B;中的[編輯文字/HTML](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#edit-text-html)。</li> |
+| [!UICONTROL 可視化體驗撰寫器] | [!UICONTROL 視覺化體驗撰寫器] (VEC)包含以下增強功能，讓您的工作變得更輕鬆、更有效率：<ul><li>設定點擊追蹤時，現在已可使用 DOM 路徑功能。<br>如需詳細資訊，請參閱[點擊追蹤](/help/main/c-activities/r-success-metrics/click-tracking.md#considerations)。</li><li>使用樣式面板檢視或編輯所選元素的現有樣式的值。 您也可以新增其他樣式。<br>若要存取樣式面板，請按一下VEC中的頁面元素，然後按一下[!UICONTROL 編輯] > [!UICONTROL 樣式]。<br>樣式面板會顯示在VEC的右側。 此面板包含可讓您編輯或新增至所選元素的樣式清單。 如果您習慣使用階層式樣式表 (CSS) 或如果您收到來自開發人員的程式碼，即時 CSS 編輯器可讓您檢視變更及新增樣式。<br>如需詳細資訊，請參閱&#x200B;*可視化體驗撰寫器選項*&#x200B;中的[樣式](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)。</li><li>RTF編輯器現在支援巢狀HTML5元素。<br>HTML5規格允許巢狀專用的全新標籤組合。 舊版 RTF 編輯器不支援 HTML5 規範允許的全新巢狀標記。 因此，VEC 中選取的所有巢狀元素無法正確地處理，導致了意外的 HTML 變更。 (TGT-33618)<br>如需詳細資訊，請參閱&#x200B;*可視化體驗撰寫器選項*&#x200B;中的[編輯文字/HTML](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)。</li> |
 
 #### 增強功能、修正和變更
 
@@ -3761,7 +3761,7 @@ Target 1.0.1 版本已修正下列問題：
  <tbody> 
   <tr> 
    <td colname="col1"> <p>體驗 </p> </td> 
-   <td colname="col2"> <p>您現在可以複製體驗鎖定目標 (XT) 活動中的體驗，不必從頭再次建立體驗，即可進行微幅變更。 A/B 測試已可使用此功能。 (TGT-31504) </p> <p>請參閱<a href="https://experienceleague.adobe.com/docs/target/using/activities/experience-targeting/create-targeting/xt-add-experience.html?lang=zh-Hant&?lang=zh-Hant" format="html" scope="external">建立體驗</a>。 </p> </td> 
+   <td colname="col2"> <p>您現在可以複製體驗鎖定目標 (XT) 活動中的體驗，不必從頭再次建立體驗，即可進行微幅變更。 A/B 測試已可使用此功能。 (TGT-31504) </p> <p>請參閱<a href="https://experienceleague.adobe.com/docs/target/using/activities/experience-targeting/create-targeting/xt-add-experience.html??lang=zh-Hant" format="html" scope="external">建立體驗</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1" class="premium"> <p>Automated Personalization (AP) 活動的產品建議 </p> </td> 
@@ -3839,7 +3839,7 @@ target/r_release-notes-2018.xml
   </tr> 
   <tr> 
    <td colname="col1"> <p>可視化體驗撰寫器 (VEC) </p> </td> 
-   <td colname="col2"> <p>已將<span class="wintitle">「插入在前」</span>動作新增至 VEC。 類似於現有的<span class="wintitle">「插入在後」</span>選項。 在頁面上選取元素時，可以按一下<span class="wintitle">「插入在前」</span>，並選擇您要插入影像、HTML 或文字。 插入的元素會出現在選取的元素之前。 (TGT-30473) 請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>已將<span class="wintitle">「插入在前」</span>動作新增至 VEC。 類似於現有的<span class="wintitle">「插入在後」</span>選項。 在頁面上選取元素時，可以按一下<span class="wintitle">「插入在前」</span>，並選擇您要插入影像、HTML 或文字。 插入的元素會出現在選取的元素之前。 (TGT-30473) 請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -3880,7 +3880,7 @@ target/r_release-notes-2018.xml
    <td colname="col2"> <p> 
      <ul id="ul_406B95728467496CA6CC5892F88B69FE"> 
       <li id="li_6D717868FB204A3A95832E709773B424"> <p>您可以沿著 Target UI 的側面垂直固定「修改」面板，也可以水平固定在底部。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#concept_B3A6E9EE3A60406DB640E205EA1745B5" format="dita" scope="local">修改</a>。 </p> </li> 
-      <li id="li_27750AFBCB3E4CB8B0B53592B2447E59"> <p>我們已經對各種 VEC 動作進行分組，讓您的工作更迅速、也更有效率。 (TGT-30472) </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </li> 
+      <li id="li_27750AFBCB3E4CB8B0B53592B2447E59"> <p>我們已經對各種 VEC 動作進行分組，讓您的工作更迅速、也更有效率。 (TGT-30472) </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </li> 
       <li id="li_27FEBEE245E64ADF9ADF561C6CBBDE8F"> <p>多虧有了更大的編輯視窗，您可以更有效率地編輯產品建議。 (TGT-31052) </p> </li> 
      </ul> </p> </td> 
   </tr> 
@@ -4342,7 +4342,7 @@ target/r_release-notes-2018.xml
    <td colname="col2"> <p> 
      <ul id="ul_BD0C5B260E7E4F139FBC1FBA286C0B81"> 
       <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>Target 現在支援在產品建議資料庫中建立 JSON 產品建議，以用於表單式體驗撰寫器。 請參閱<a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local">建立 JSON 產品建議</a>。 (TGT-27064) </p> </li> 
-      <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>您現在可以在每個產品建議的定義快顯卡中，檢視參考代碼產品建議的活動。 此功能不適用影像產品建議。 檢視<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">選件</a>。 (TGT-26277) </p> </li> 
+      <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>您現在可以在每個產品建議的定義快顯卡中，檢視參考代碼產品建議的活動。 此功能不適用影像產品建議。 檢視<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">選件</a>。 (TGT-26277) </p> </li> 
      </ul> </p> </td> 
   </tr> 
   <tr> 
@@ -4460,8 +4460,8 @@ target/r_release-notes-2018.xml
    <td colname="col1"> <p>產品建議 </p> </td> 
    <td colname="col2"> <p> 
      <ul id="ul_667DDEDDC5284C8393F8BCA5CD9EF12A"> 
-      <li id="li_E00DB93297EC4100B46E42D867757DAA"> <p>您現在可以在產品建議資料庫中的快顯卡檢視產品建議定義詳細資料，而不需開啟產品建議。 (TGT-26377) </p> <p> <img src="assets/offer-card.png" id="image_1980AE8E9BED424085CC482C773C20EC" /> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">產品建議</a>。 </p> </li> 
-      <li id="li_F71AC4FDAC0E4BEE81D39490E82686C0"> <p>您可以在建立活動時於產品建議選取器中複製和編輯產品建議和資料夾。 (TGT-26936) </p> <p> <img src="assets/offer-picker.png" id="image_1077A6C7A8DD40FB9370CB55BD7260E5" /> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">產品建議</a>。 </p> </li> 
+      <li id="li_E00DB93297EC4100B46E42D867757DAA"> <p>您現在可以在產品建議資料庫中的快顯卡檢視產品建議定義詳細資料，而不需開啟產品建議。 (TGT-26377) </p> <p> <img src="assets/offer-card.png" id="image_1980AE8E9BED424085CC482C773C20EC" /> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">產品建議</a>。 </p> </li> 
+      <li id="li_F71AC4FDAC0E4BEE81D39490E82686C0"> <p>您可以在建立活動時於產品建議選取器中複製和編輯產品建議和資料夾。 (TGT-26936) </p> <p> <img src="assets/offer-picker.png" id="image_1077A6C7A8DD40FB9370CB55BD7260E5" /> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">產品建議</a>。 </p> </li> 
      </ul> </p> </td> 
   </tr> 
   <tr> 
@@ -5026,7 +5026,7 @@ target/r_release-notes-2018.xml
       <li id="li_EA529EF4EBC2416E9D3B9E7251E7AAAB"> <p>「內容」頁面已重新命名為「產品建議」。 此外，現在右側有兩個索引標籤，用來分隔代碼產品建議與影像產品建議。 </p> <p>在此版本以前，如果您在相同的資料夾中有程式碼和影像，Target 會將它們分割到兩個重複的資料夾。 </p> </li> 
       <li id="li_9574FA6BDCFB4BAB938273BF7F4B21C8"> <p>透過 Target Classic、Adobe Experience Manager (AEM)、Adobe Mobile Services (AMS) 和 API 建立的產品建議，現在會在 Target Standard/Premium 使用者介面中顯示。 在 Target Classic 中建立的產品建議可在 Target Standard/Premium 中編輯。 (TGT-15738) </p> <p> 在過去兩年中使用這些方法更新的產品建議將會顯示在 Target Standard/Premium 中 (即 2015 年 1 月之後版本)。 </p> </li> 
       <li id="li_CAD67C9EBB564525ABD2269D918275F8"> <p>您現在可以依來源和類型篩選產品建議。 </p> </li> 
-     </ul> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">產品建議</a>。 </p> <p>已對地理位置鎖定目標進行下列增強: </p> <p> 
+     </ul> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">產品建議</a>。 </p> <p>已對地理位置鎖定目標進行下列增強: </p> <p> 
      <ul id="ul_DD8B50F980B8447A8C37EA96530D8949"> 
       <li id="li_348E04AB29B14E6F83E3A7E7BF7D75B8"> <p>您現在可以直接使用 <span class="codeph">profile.geolocation</span> 值做為產品建議、外掛程式等中的 Token。 (TNT-25967) </p> </li> 
      </ul> </p> <p>如需詳細資訊，請參閱<a href="/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670" format="dita" scope="local">地理</a>。 </p> </td> 
@@ -5882,11 +5882,11 @@ target/r_release-notes-2015.xml
   </tr> 
   <tr> 
    <td colname="col1"> 可在 Visual Experience Composer 中為 MVT 和 Automated Personalization 活動選取背景顏色 </td> 
-   <td colname="col2"> <p>檢色器可讓您在編輯 Automated Personalization 和多變數測試活動時，設定背景顏色。 </p> <p>此功能先前只適用於 A/B 和體驗定位活動。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>檢色器可讓您在編輯 Automated Personalization 和多變數測試活動時，設定背景顏色。 </p> <p>此功能先前只適用於 A/B 和體驗定位活動。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 可在 Visual Experience Composer 中為 MVT 和 Automated Personalization 活動編輯 RTF 文字和 HTML </td> 
-   <td colname="col2"> <p> 編輯 Automated Personalization 和多變數測試活動時，可在類似文書處理器的視窗中格式化文字和 HTML。 </p> <p> 此功能先前只適用於 A/B 和體驗定位活動。 </p> <p>透過新增 HTML 標記或套用樣式，這些動作提供 RTF 格式的文字編輯功能。 您可以在 RTF 格式編輯器的來源檢視中看到其為任何動作進行的這些修改。 使用者可以在 RTF 格式編輯器中按下 HTML 按鈕來查看來源檢視。 RTF 格式編輯器新增的樣式可能干擾客戶網站的樣式。 在此情況中，使用者可以前往來源檢視並編輯修改以將它們與其網站的風格對應。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p> 編輯 Automated Personalization 和多變數測試活動時，可在類似文書處理器的視窗中格式化文字和 HTML。 </p> <p> 此功能先前只適用於 A/B 和體驗定位活動。 </p> <p>透過新增 HTML 標記或套用樣式，這些動作提供 RTF 格式的文字編輯功能。 您可以在 RTF 格式編輯器的來源檢視中看到其為任何動作進行的這些修改。 使用者可以在 RTF 格式編輯器中按下 HTML 按鈕來查看來源檢視。 RTF 格式編輯器新增的樣式可能干擾客戶網站的樣式。 在此情況中，使用者可以前往來源檢視並編輯修改以將它們與其網站的風格對應。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1" class="premium"> <p class="Premium">推薦 </p> <p class="Premium">表格型建議 </p> </td> 
@@ -5965,11 +5965,11 @@ target/r_release-notes-2015.xml
   </tr> 
   <tr> 
    <td colname="col1"> 可在 Visual Experience Composer 中編輯 RTF 文字和 HTML </td> 
-   <td colname="col2"> <p>在 Visual Experience Composer 中編輯 A/B 和體驗定位活動時，可以使用文字格式化選項。 您可選擇字型、選取字型樣式、變更文字對齊方式，以及其他標準文字格式化選項。 修改 HTML 時，您可在 HTML 的程式碼檢視和 RTF 編輯之間切換。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>在 Visual Experience Composer 中編輯 A/B 和體驗定位活動時，可以使用文字格式化選項。 您可選擇字型、選取字型樣式、變更文字對齊方式，以及其他標準文字格式化選項。 修改 HTML 時，您可在 HTML 的程式碼檢視和 RTF 編輯之間切換。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 可在 Visual Experience Composer 中選取背景顏色 </td> 
-   <td colname="col2"> <p>檢色器可讓您在 Visual Experience Composer 中編輯 A/B 和體驗定位活動時，設定背景顏色。 如果設定了背景影像，則此選項無法使用。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>檢色器可讓您在 Visual Experience Composer 中編輯 A/B 和體驗定位活動時，設定背景顏色。 如果設定了背景影像，則此選項無法使用。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 封存活動 </td> 
@@ -6559,7 +6559,7 @@ target/r_release-notes-2014.xml
   </tr> 
   <tr> 
    <td colname="col1"> 插入元素 </td> 
-   <td colname="col2"> <p>除了修改現有內容以外，您現在可以新增任何類型的元素至您的頁面。 新增文字、代碼、清單和更多內容來建立完全不同的體驗進行測試。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>除了修改現有內容以外，您現在可以新增任何類型的元素至您的頁面。 新增文字、代碼、清單和更多內容來建立完全不同的體驗進行測試。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -6589,15 +6589,15 @@ target/r_release-notes-2014.xml
   </tr> 
   <tr> 
    <td colname="col1"> 還原/取消復原 </td> 
-   <td colname="col2"> <p>您可以在編輯工作階段期間，還原您對作業所進行的變更。 您也可以取消復原還原的變更。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>您可以在編輯工作階段期間，還原您對作業所進行的變更。 您也可以取消復原還原的變更。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 移動元素 </td> 
-   <td colname="col2"> <p>您可以移動頁面上的元素。 與「重新排列元素」不同，「移動」不會移動其他元素來為已移動的元素騰出空間。 使用方向鍵來微調此移動。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>您可以移動頁面上的元素。 與「重新排列元素」不同，「移動」不會移動其他元素來為已移動的元素騰出空間。 使用方向鍵來微調此移動。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 調整大小元素 </td> 
-   <td colname="col2"> <p>您可以調整頁面上的元素大小。 選取「調整大小」時，元素的一角便會出現控點，可讓您拖曳該角進行大小調整。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
+   <td colname="col2"> <p>您可以調整頁面上的元素大小。 選取「調整大小」時，元素的一角便會出現控點，可讓您拖曳該角進行大小調整。 </p> <p>請參閱<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">可視化體驗撰寫器選項</a>。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 設定觀眾時鎖定位置 </td> 

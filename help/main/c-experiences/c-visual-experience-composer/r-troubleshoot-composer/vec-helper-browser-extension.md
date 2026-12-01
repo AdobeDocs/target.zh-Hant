@@ -3,6 +3,8 @@ keywords: vec;可視化體驗撰寫器; vec;iframe;擴充功能;瀏覽器
 description: 探索為什麼有些網站可能無法可靠地在[!UICONTROL 視覺化體驗撰寫器] (VEC)中開啟。 VEC Helper瀏覽器擴充功能可讓您可靠地在VEC內載入網站。
 title: 如何使用[!UICONTROL 視覺化體驗撰寫器] (VEC) Helper擴充功能？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -118,3 +120,5 @@ SW可以快取網頁本身、靜態資源（例如JS、CSS、IMG和AJAX請求）
   * 網站無法載入VEC。 此訊息會建議安裝VEC Helper瀏覽器擴充功能。
   * 網站上尚未實作at.js。 此訊息會建議安裝擴充功能。
   * 擴充功能已啟用並支援載入工作。 如有需要，擴充功能會插入at.js程式庫，或協助您可靠地在VEC中開啟網站，系統就會顯示訊息。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

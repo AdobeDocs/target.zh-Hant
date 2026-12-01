@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;錯誤;陷阱;失誤;重要性;獲勝者;差異;統計;�
 description: 瞭解在[!DNL Adobe Target]和其他測試解決方案中執行A/B測試時，如何避免許多公司最常見的陷阱和錯誤。
 title: 該如何避免常見的 A/B 測試錯誤？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -222,3 +224,5 @@ ht-degree: 75%
 * 在測試開始之前計算樣本大小 (訪客數目)。
 * 在停止測試之前，等待達到計算的樣本大小。
 * 在進行測試後分割或評估多個替代項時，調整信賴水準。例如，使用 Bonferroni 校正。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

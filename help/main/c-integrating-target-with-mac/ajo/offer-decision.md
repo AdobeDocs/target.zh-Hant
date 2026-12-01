@@ -1,8 +1,10 @@
 ---
 keywords: 視覺化體驗撰寫器選項；體驗撰寫器選項；體驗選項；優惠決定；優惠決定；ajo；journey optimizer
-description: 瞭解如何將在 [!DNL Adobe Journey Optimizer] 中建立的優惠決定新增至活動。
+description: 瞭解如何將在[!DNL Adobe Journey Optimizer]中建立的優惠決定新增至活動。
 title: 如何使用優惠決定？
 feature: Integrations
+role: User
+level: Intermediate
 exl-id: cec46d5c-bb5e-4cc9-8785-370f158d3f8e
 badge: label="舊版" type="Informative"
 TQID: https://experienceleague.adobe.com/xEae4As4rNbPv-an3Iu8PCMzxftSAmN4iu0PEq6VDFQ
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7ececdaa52eb07e65f62723a09961f1471921e1a
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 1018
-ht-degree: 3%
-
+source-wordcount: '1019'
+ht-degree: 4%
 ---
-
 # 使用報價決策
 
 將[!DNL Adobe Target]與[!DNL Adobe Journey Optimizer]優惠決定搭配使用，以決定並為您的網頁和行動裝置上的訪客傳遞下一個最佳優惠。
@@ -92,15 +92,15 @@ ht-degree: 3%
 
    視覺化體驗撰寫器中的![選項功能表](assets/options-menu.png)
 
-1. 在VEC右側的&#x200B;**[!UICONTROL 新增優惠決定]**&#x200B;邊欄中，選取所需的沙箱，然後按一下選取優惠決定.placement。
+1. 在VEC右側的&#x200B;**[!UICONTROL 新增優惠決定]**&#x200B;邊欄中，選取所需的沙箱，然後按一下Select優惠決定.placement。
 
    [!DNL Adobe Experience Platform]中的[沙箱](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=zh-Hant){target=_blank}可讓您將執行個體分割到虛擬環境中。 例如，您可能有生產環境和測試環境。 [!DNL Adobe Journey Optimizer]中的[位置](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=zh-Hant){target=_blank}有助於確保正確的優惠方案內容顯示在正確位置。
 
    ![新增優惠決定對話方塊中的「沙箱」和「位置」下拉式清單](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 
-1. 選取想要的優惠位置和優惠決定，然後按一下[新增]。**&#x200B;**
+1. Select所需的優惠位置和優惠決定，然後按一下&#x200B;**[!UICONTROL 新增]**。
 
-   ![選取優惠決定對話方塊](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
+   ![Select優惠決定對話方塊](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
 
    您的網站會顯示在VEC中，您可以在其中的[!UICONTROL 修改]邊欄中看到新建立的優惠決定。 您可以按一下[!UICONTROL 優惠決定]邊欄底部[!UICONTROL 優惠預覽]下的優惠以檢查優惠決定。
 
@@ -129,3 +129,5 @@ ht-degree: 3%
 * [!DNL Target]報告不提供優惠決定層級報告。
 
 * 將包含優惠決定之[!DNL Target]體驗的[QA連結](/help/main/c-activities/c-activity-qa/activity-qa.md)視覺化，會影響[!DNL Adobe Journey Optimizer]中針對這些優惠決定所設定的頻率上限。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

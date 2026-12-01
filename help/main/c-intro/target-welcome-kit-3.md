@@ -3,6 +3,8 @@ keywords: 歡迎套件;target 歡迎套件;介紹;簡介;開始
 description: 學習概述經驗證過程的六個步驟，在於 Adobe Target 中建立活動之前改進測試與個人化構想。
 title: 我要如何開發測試和個人化概念？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -110,3 +112,5 @@ ht-degree: 88%
 * 定義並執行計畫以實施成功體驗。
 
 例如，如果您的燈箱活動成功增加首次訪客購買，您可能會想要保持此活動持續進行。 請務必使用歡迎套件中的執行摘要範本，將測試帶來的價值傳達給利害相關人和主管。 考慮如何重新運用這項學習；或許您可以針對首次購買者提供第二個產品建議，讓每位客戶獲得更多價值。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

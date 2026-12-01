@@ -3,6 +3,8 @@ keywords: mbox;mbox3rdPartyId;輪廓同步中;輪廓同步;PCID
 description: 瞭解如何使用mbox3rdPartyId，這是您組織的訪客ID，例如會籍ID或您組織的忠誠度計畫。
 title: 如何對mbox3rdPartyId使用即時設定檔同步？
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 18%
@@ -80,3 +82,4 @@ ht-degree: 18%
   >
   >如果您必須交替使用這兩種方法，請確定`setCustomerID`/`customerIds`使用的清單中的第一個ID是`thirdPartyId`/`mbox3rdPartyId`使用的專案，反之亦然。
 
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}

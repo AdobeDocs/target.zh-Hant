@@ -3,6 +3,8 @@ keywords: Target；報表；報表設定；多個量度；量度；顯示的量�
 description: 瞭解如何使用Adobe Target選取要在報表中檢視的多個量度。
 title: 如何在報表中檢視多個量度？
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -55,3 +57,5 @@ ht-degree: 55%
    您一次只能展開一個量度/欄。 再按一次箭頭可折疊欄。
 
 1. （視條件而定）在[!UICONTROL 圖表檢視]中檢視報表時，您可以從下拉式清單中選取個別要顯示的量度。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: Real-Time Customer Data Platform;RTCDP;個人化;aep 客群;adobe experience platform 客群;輪廓屬性
-description: 了解如何使用 [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) 整合服務，以提供更豐富的客戶資料和更有影響力的個人化功能。
-title: 我如何整合  [!DNL Target] 和 [!DNL Real-Time Customer Data Platform]？
+description: 瞭解如何使用[!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP)整合服務，以提供更豐富的客戶資料和更有影響力的個人化功能。
+title: 如何將[!DNL Target]與[!DNL Real-Time Customer Data Platform]整合？
 feature: Integrations
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 1c066b62-91a2-4b8c-807a-3cc56fca7778
 TQID: https://experienceleague.adobe.com/0Zw98ulFxHFH-PdV8tmocpOXYCKR2ciKtqFKwD44iiM
 product_v2:
@@ -31,13 +33,11 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6d72a6d0a1de27d8cd0286c799e61028d6419761
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 1239
-ht-degree: 67%
-
+source-wordcount: '1240'
+ht-degree: 65%
 ---
-
 # 整合 [!DNL Real-Time Customer Data Platform]
 
 [!DNL Real-Time Customer Data Platform] (RTCDP)，建置在 [!DNL Adobe Experience Platform] 上，可幫助公司整合來自多個企業來源的已知和匿名資料。 RTCDP 可讓您建立客戶輪廓，並且可將這些輪廓用來即時提供跨所有管道和裝置的個人化客戶體驗。
@@ -122,9 +122,9 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 若要建立 JSON 產品建議以與 [!DNL Target] 共用 AEP/Unified 輪廓屬性。
 
-1. 在[建立JSON選件](/help/main/c-experiences/c-manage-content/create-json-offer.md)時，從&#x200B;**[!UICONTROL 選取來源]**&#x200B;清單中選取&#x200B;**[!UICONTROL Adobe Experience Platform]**。
-1. 從&#x200B;**[!UICONTROL 選取設定檔沙箱名稱]**&#x200B;清單中，選取所需的沙箱。
-1. 從&#x200B;**[!UICONTROL 選取設定檔屬性]**&#x200B;清單中，選取所要的屬性。
+1. 在[建立JSON選件](/help/main/c-experiences/c-manage-content/create-json-offer.md)時，從&#x200B;**[!UICONTROL Select來源]**&#x200B;清單中選取&#x200B;**[!UICONTROL Adobe Experience Platform]**。
+1. 從&#x200B;**[!UICONTROL Select設定檔沙箱名稱]**&#x200B;清單中，選取所需的沙箱。
+1. 從&#x200B;**[!UICONTROL Select設定檔屬性]**&#x200B;清單中，選取所需的屬性。
 1. （選擇性）從&#x200B;**[!UICONTROL 插入預設值]**&#x200B;清單中，選取所要的值。
 1. 按一下「**[!UICONTROL 新增]**」。
 
@@ -182,3 +182,5 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 ### [!DNL Adobe Target] 部落格和影片：同一頁面增強的個人化
 
 [[!DNL Adobe]宣佈使用 [!DNL Adobe Target] 和 [!DNL Real-time Customer Data Platform]的同頁增強型Personalization](https://blog.adobe.com/en/publish/2021/10/05/adobe-announces-same-page-enhanced-personalization-with-adobe-target-real-time-customer-data-platform){target=_blank}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-integrating-with-rtcdp.md}}

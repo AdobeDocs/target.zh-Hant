@@ -3,6 +3,8 @@ keywords: mvt;多變數測試;多變數測試最佳做法;mvt 最佳做法;mvt �
 description: 瞭解如何改善效能、避免問題，以及修正在[!DNL Adobe Target]中建立和執行[!UICONTROL 多變數測試]活動時可能會發生的已知問題。
 title: '[!UICONTROL 多變數測試]活動的最佳實務是什麼？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
@@ -104,3 +106,5 @@ ht-degree: 30%
 * **如果您編輯使用[!DNL Analytics]型量度的活動（顯示旋轉圖示）時未載入報表套裝，**&#x200B;請將量度切換為[!DNL Target]個量度，然後再次切換為[!DNL Analytics]型量度。 報表套裝現在應該會載入。
 
 * **遵循包含一或多個A/B測試的MVT測試**，以決定最適合您想要的結果。 一旦您判斷哪個位置和內容最有助於符合您的目標，您可以執行 A/B 測試來進一步細分結果。 例如，當您知道哪些位置最重要時，請相互測試兩個特定影像，或比較call to action的措辭或顏色。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

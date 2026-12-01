@@ -3,6 +3,8 @@ keywords: 鎖定目標； Analytics；追蹤伺服器； Analytics for Target；
 description: 瞭解如何在[!DNL Adobe Target]中設定活動以使用[!DNL Adobe Analytics]作為報表來源(A4T)。
 title: 如何在[!DNL Target]中使用[!DNL Analytics]資料？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -41,7 +43,7 @@ Analytics for Target (A4T)會測量資料和量度為[!DNL Adobe Analytics]的[!
 
 建立活動之前，請先建立其目標，例如提高每位訪客帶來的收入(RPV)或增加購物車的點按次數。 然後選擇測量此目標的最終成功量度。 任何時候都可以在[!DNL Analytics]中選取其他量度，但您仍須指定此測試預計會影響的一個量度。
 
-## 選取Analytics作為報表來源 {#select-reporting-source}
+## Select Analytics作為報表來源 {#select-reporting-source}
 
 >[!NOTE]
 >
@@ -60,3 +62,5 @@ Analytics for Target (A4T)會測量資料和量度為[!DNL Adobe Analytics]的[!
 設定目標不會妨礙您使用其他量度來評估測試結果。 然而，目標會識別您想要透過測試改善的專案。
 
 訪客完成目標後，該訪客將不再納入活動中。 如果訪客在完成活動後重新進入活動，則該訪客會計為新訪客。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

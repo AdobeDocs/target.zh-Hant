@@ -3,6 +3,8 @@ keywords: 表單式體驗撰寫器; 表單式撰寫器; 細分
 description: 瞭解如何使用Adobe [!DNL Target]表單式體驗撰寫器來建立非視覺體驗。 當VEC無法使用或不實用的情況下，使用此撰寫器。
 title: 如何使用表單式體驗撰寫器？
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 39%
@@ -28,7 +30,7 @@ ht-degree: 39%
 
    [!UICONTROL 表單式體驗撰寫器]可用於[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標]、[!UICONTROL Automated Personalization]和[!UICONTROL Recommendations]活動。
 
-1. 從[!UICONTROL 建立活動]對話方塊中選取&#x200B;**[!UICONTROL 表單]**。
+1. 從[!UICONTROL 建立活動]對話方塊中的Select **[!UICONTROL 表單]**。
 
 1. （視條件而定）選擇工作區和屬性。
 
@@ -43,9 +45,9 @@ ht-degree: 39%
 1. 按一下「[!UICONTROL 未命名活動]」以命名活動。
 1. 選取位置。
 
-   當您按一下[!UICONTROL 選取位置]方塊時，會顯示可用位置清單。 選取這些位置中的一個。
+   當您按一下[!UICONTROL Select位置]方塊時，會顯示可用位置清單。 選取這些位置中的一個。
 
-   您也可以輸入此處未列出的位置。 如果您尚未在頁面上建立或檢視 mbox，則此項目相當實用。 輸入位置的名稱。 輸入尚未存在的位置時請注意。 如果拼字或大寫不符合進行 mbox 呼叫時使用的拼字或大寫，將不會傳送活動。 手動輸入的位置會儲存至可用位置清單。 下次您嘗試選取手動輸入的位置時，將會從該活動的[!UICONTROL 選取位置]下拉式清單中取得該位置。
+   您也可以輸入此處未列出的位置。 如果您尚未在頁面上建立或檢視 mbox，則此項目相當實用。 輸入位置的名稱。 輸入尚未存在的位置時請注意。 如果拼字或大寫不符合進行 mbox 呼叫時使用的拼字或大寫，將不會傳送活動。 手動輸入的位置會儲存至可用位置清單。 下次您嘗試選取手動輸入的位置時，將會從[!UICONTROL Select位置]下拉式清單中取得該活動的位置。
 
    >[!NOTE]
    >

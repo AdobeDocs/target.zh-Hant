@@ -3,6 +3,8 @@ keywords: 歡迎套件;target 歡迎套件;介紹;簡介;開始
 description: 以高層級方式檢視 Adobe Target。 了解可用的活動、頻道、實施、整合等。
 title: 在哪裡可以找到 Target 的高層級簡介？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -165,3 +167,5 @@ ht-degree: 72%
 * 假設我們知道某些專案正常或不正常的原因。 假設我們不需要測試某樣事物。 例如，我們總是按從最高價格到最低價格的預設來列出酒店客房。
 * 你是根據假設行事的嗎？ 我們不需要測試，我們已經檢查分析。 (我們需要檢查分析，但可能有更多是無法從分析得知的。)
 * 還是說，你有最佳化的心態？ 我們測試一切。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

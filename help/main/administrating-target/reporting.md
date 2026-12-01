@@ -4,6 +4,7 @@ description: 使用[!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe Customer
 title: 如何在[!DNL Target]中設定報表？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
@@ -56,14 +57,14 @@ ht-degree: 21%
 
 設定可決定用於您的結果和報表資料的選項。
 
-選取活動的報告來源： [!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe Customer Journey Analytics]。 在建立活動時，您也可以選擇根據活動選取報表來源，作為三步驟引導式工作流程的一部分。
+Select您的活動的報告來源，[!DNL Target]、[!DNL Adobe Analytics]或[!DNL Adobe Customer Journey Analytics]。 在建立活動時，您也可以選擇根據活動選取報表來源，作為三步驟引導式工作流程的一部分。
 
 選擇報表來源時，請考量下列資訊:
 
-* **[!DNL Adobe Target]**：如果在此將報表來源設為&#x200B;**[!DNL Target]**，便不允許建立或啟用使用[!DNL Analytics]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須將報表來源變更為&#x200B;**[!UICONTROL 為每個活動選取]**。
-* **[!DNL Adobe Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須將報表來源變更為&#x200B;**[!UICONTROL 為每個活動選取]**。
-* **[!DNL Adobe Customer Journey Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Customer Journey Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Analytics]作為報表來源的活動。 您必須將報表來源變更為&#x200B;**[!UICONTROL 為每個活動選取]**。
-* **為每個活動選取**：如果在此將報表來源設為&#x200B;**[!UICONTROL 為每個活動選取]**，您可以建立並啟用所選報表來源支援的活動。
+* **[!DNL Adobe Target]**：如果在此將報表來源設為&#x200B;**[!DNL Target]**，便不允許建立或啟用使用[!DNL Analytics]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;**將報表來源變更為** Select。
+* **[!DNL Adobe Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;**將報表來源變更為** Select。
+* **[!DNL Adobe Customer Journey Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Customer Journey Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;**將報表來源變更為** Select。
+* **每個活動的Select**：如果在此將每個活動的報表來源設為&#x200B;**[!UICONTROL Select]**，您可以建立並啟用所選報表來源支援的活動。
 
 在決定您的報表來源時，請考慮下列資訊：
 
@@ -110,3 +111,5 @@ ht-degree: 21%
 視您的設定而定，優先順序的UI和選項可能有所不同。 您可以使用低、中或高的舊版設定，或是您可以從 0 到 999 啟用微調優先順序。
 
 如果將多個活動指派至具有相同客群的相同位置，則會使用優先順序。 如果將兩個以上活動指派至位置，則會顯示具有最高優先順序的活動。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}
