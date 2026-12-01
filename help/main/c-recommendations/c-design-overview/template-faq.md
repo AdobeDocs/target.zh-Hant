@@ -2,7 +2,7 @@
 keywords: 建議;常見問題;faq
 description: 常見問題集(FAQ)及其關於[!DNL Target Recommendations]設計的回答。
 title: 設計常見問題集
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

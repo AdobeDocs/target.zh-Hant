@@ -2,7 +2,7 @@
 keywords: 流量估算器；automated personalization；ap；估算流量
 description: 使用[!UICONTROL 流量估算程式]評估您是否有足夠的流量讓[!UICONTROL Automated Personalization]活動成功。
 title: 成功的[!UICONTROL Automated Personalization]活動需要多少流量？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Automated Personalization
 role: User
 level: Intermediate

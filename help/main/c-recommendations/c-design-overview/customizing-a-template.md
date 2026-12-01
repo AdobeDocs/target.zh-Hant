@@ -2,7 +2,7 @@
 keywords: 自訂設計;velocity;小數點;逗號;自訂設計
 description: 瞭解如何使用開放原始碼[!DNL Velocity]設計語言來自訂[!DNL Target] Recommendations中的建議設計。
 title: 使用 Velocity 自訂設計
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

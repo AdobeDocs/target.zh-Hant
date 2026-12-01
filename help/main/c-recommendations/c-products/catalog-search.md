@@ -2,7 +2,7 @@
 keywords: 目錄搜尋；目錄；搜尋；排除；集合；篩選器；推薦
 description: 瞭解如何使用[!DNL Recommendations] [!UICONTROL 目錄搜尋]來尋找產品或內容、從目錄中移除專案等等。
 title: 如何使用[!DNL Recommendations] [!UICONTROL 目錄搜尋]？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User
 level: Intermediate
