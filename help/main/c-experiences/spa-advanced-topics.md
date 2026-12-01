@@ -131,7 +131,7 @@ at.js 2.x透過`triggerView()`函式支援適用於SPA的A4T，前提是已實�
 
 ![頁面傳送選項對話方塊](/help/main/c-experiences/assets/page-delivery.png)
 
-使用上方顯示的&#x200B;**[!UICONTROL 頁面傳送]**&#x200B;設定，當訪客直接在`https://www.adobe.com` *上登陸或在任何包含`https://www.adobe.com/products`的URL上執行*&#x200B;時，就會符合[!DNL Target]活動並加以執行。 此設定適用於任何多頁應用程式，其中與頁面的每次互動都會叫用頁面重新載入，因為at.js接著會擷取符合使用者導覽之目標URL的活動。
+使用上方顯示的&#x200B;**[!UICONTROL 頁面傳送]**&#x200B;設定，當訪客直接在`https://www.adobe.com/tw` *上登陸或在任何包含`https://www.adobe.com/tw/products`的URL上執行*&#x200B;時，就會符合[!DNL Target]活動並加以執行。 此設定適用於任何多頁應用程式，其中與頁面的每次互動都會叫用頁面重新載入，因為at.js接著會擷取符合使用者導覽之目標URL的活動。
 
 SPA的運作方式不同，因此&#x200B;**[!UICONTROL 頁面傳送]**&#x200B;的設定方式必須允許將所有動作套用至SPA VEC活動中定義的檢視。
 

@@ -134,7 +134,7 @@ SPA VEC不支援自動鎖定目標，但自動鎖定目標A/B活動仍可在已�
 | --- | --- |
 | [目標分析 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | 是 |
 | [Experience Cloud 客群](/help/main/c-integrating-target-with-mac/mmp.md) | 是 |
-| [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | 是 |
+| [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant){target=_blank} | 是 |
 | [AEM 體驗片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | 是 |
 
 ## 支援的功能 {#supported-features}
