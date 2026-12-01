@@ -3,6 +3,8 @@ keywords: 內容; 建立資料夾; 資產; 移動資料夾; 複製資料夾; 刪
 description: 如何在優惠資料庫中建立資料夾？
 title: 瞭解如何在Adobe [!DNL Target]選件資料庫中建立資料夾以存放程式碼和影像選件以及其他資料夾。
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '278'
 ht-degree: 16%
@@ -52,11 +54,11 @@ ht-degree: 16%
    名稱不能包含下列字元：百分比符號`%`、斜線`/`、反斜線`\`、冒號`:`、星號`*`、問號`?`、雙引號`"`、方括弧`[`、方括弧`]`、加號： `+`、直立線： `|`、句號： `.`、數字元號： `#`、大括弧： `{`、大括弧`}`、插入號`^`或分號`;`。 您可以使用連字型大小( `- `)取代這些字元。
 
 1. （選擇性）編輯&#x200B;**[!UICONTROL 名稱]**。
-1. （選擇性）選取&#x200B;**[!UICONTROL 私人]**&#x200B;核取方塊。
+1. （選用） Select **[!UICONTROL 私人]**&#x200B;核取方塊。
 
    指定該資料夾為私密，因此只有您可以看見它並查看其內容。
 
-1. （選擇性）選取&#x200B;**[!UICONTROL 可在清單檢視中重新排序]**&#x200B;核取方塊。
+1. （選擇性）Select清單檢視中的&#x200B;**[!UICONTROL 可重新排序]**&#x200B;核取方塊。
 
    指定您和其他人可以重新排序資料夾在[!UICONTROL 清單檢視]中的位置。
 

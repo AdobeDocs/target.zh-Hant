@@ -3,6 +3,8 @@ keywords: 概覽和參考
 description: 瞭解訪客設定檔，其中包含您的訪客如何使用您的頁面和其他最佳化內容位置的資訊。
 title: 什麼是訪客設定檔？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 199085a6-1519-4c73-8189-33b4ea4fff24
 TQID: https://experienceleague.adobe.com/oE6rx35AP7WCsWB00kFckBb0rRQ0DGeKHZIXlZmbye0
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 33%
@@ -38,6 +40,6 @@ ht-degree: 33%
 - [訪客輪廓存留期](visitor-profile-lifetime.md)
 - [輪廓屬性](profile-parameters.md)
 - [類別親和性](category-affinity.md)
-- [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant)
+- [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 - [mbox3rdPartyID 的即時輪廓同步](3rd-party-id.md)
 - [輪廓和變數字彙表](variables-profiles-parameters-methods.md)

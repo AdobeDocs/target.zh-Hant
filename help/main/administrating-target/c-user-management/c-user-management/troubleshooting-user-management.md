@@ -4,6 +4,7 @@ description: 有關在 Adobe Target 中管理使用者的疑難排解資訊。
 title: 如何透過使用者管理進行疑難排解？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 4848b811-04f8-4857-8309-f5d3f9086197
 TQID: 'https://experienceleague.adobe.com/EnqgqdxG6QiRrLCzhgq2oErL-PNsHBcXRfMbp094cxI'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 085b75c108111c88655413dfa343979e1e1483ff
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 64%
@@ -34,3 +35,4 @@ ht-degree: 64%
 ## 我邀請了使用者加入 Target，但其名稱未出現在「使用者」清單中 (「管理 > 使用者」)。 {#section_13A1A9697BA44537BA569C81CF136160}
 
 在新使用者使用其Adobe Experience Cloud帳戶登入，然後登入[!DNL Target Standard/Premium]之前，您不會在[!UICONTROL 使用者]頁面上看見新使用者列出。
+

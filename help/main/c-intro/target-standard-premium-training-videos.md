@@ -3,6 +3,8 @@ keywords: 培訓影片;youtube;影片;影片 培訓;教學課程;教學課程;�
 description: 觀看訓練影片，協助您充份運用[!DNL Target] Standard和[!DNL Target] Premium。
 title: 我可以在哪裡找到[!DNL Target]培訓影片？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 649eaf48-210c-4192-b727-53f0d146a1e2
 TQID: 'https://experienceleague.adobe.com/-jBPe4kOv1SBOEooHqskLy5s0DC5PiAGMTEjk4SkLCs'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '164'
 ht-degree: 85%
@@ -60,6 +62,6 @@ ht-degree: 85%
 
 ## Adobe [!DNL Target] 教學課程 {#tutorials}
 
-若要取得 [!DNL Target] 概念與工具的簡介影片，請前往 [Adobe Target 教學課程](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=zh-Hant&?lang=zh-Hant)頁面。
+若要取得 [!DNL Target] 概念與工具的簡介影片，請前往 [Adobe Target 教學課程](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html??lang=zh-Hant)頁面。
 
 ![Adobe Target 教學課程](/help/main/c-intro/assets/adobe-target-tutorials-new.png)

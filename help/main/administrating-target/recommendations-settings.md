@@ -2,9 +2,10 @@
 keywords: 建議；實作recommendations；使用者端代碼；驗證Token；垂直產業；篩選不相容模式；預設主機群組；縮圖基底；產生驗證Token；驗證Token；
 description: 瞭解如何設定[!DNL Adobe Target Recommendations]的設定。
 title: 如何設定Recommendations的設定？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 5dbae0d9-897f-4e0a-b013-0e9ad6654150
 TQID: 'https://experienceleague.adobe.com/cv-jSXG4lc-kTUwbPj-EWgDa-PLNtdAHMWJDgzbGhYk'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '133'
 ht-degree: 0%
@@ -48,4 +49,4 @@ ht-degree: 0%
 * 指定縮圖基底URL
 * 設定自訂屬性金鑰
 
-如需詳細資訊，請參閱&#x200B;**[!DNL Adobe Target]開發人員指南**&#x200B;中的[計畫和實作建議](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations){target=_blank}。
+如需詳細資訊，請參閱&#x200B;**[!DNL Adobe Target]開發人員指南**&#x200B;中的[計畫和實作建議](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}。

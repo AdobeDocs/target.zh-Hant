@@ -3,6 +3,8 @@ keywords: 內容; 資產; 管理內容; 產品建議; 管理資產; 進入選擇
 description: 瞭解如何使用Adobe Target中的選件資料庫來管理程式碼和影像選件。
 title: 我該如何管理程式碼和影像選件？
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: d8c24656-64d6-4a4b-a5f2-bcde57180007
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 16%
@@ -99,10 +101,10 @@ ht-degree: 16%
 
 This video includes information about managing offers.
 
-* Connection between the [Experience Cloud Asset Library](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=zh-Hant) and the Target Content Library 
+* Connection between the [Experience Cloud Asset Library](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) and the Target Content Library 
 * Custom HTML Offers 
 * Custom HTML Offer in the [!UICONTROL Visual Experience Composer]
 
->[!VIDEO](https://video.tv.adobe.com/v/3507961?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)
 
 -->

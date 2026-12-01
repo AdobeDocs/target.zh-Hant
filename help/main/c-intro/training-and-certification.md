@@ -3,6 +3,8 @@ keywords: 培訓;認證;目標;線上課程;課程;課程;課程
 description: 尋找Adobe訓練服務提供的Adobe [!DNL Target]課程與認證。
 title: 在哪裡可以找到培訓和認證課程？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 72c4ed91-2d27-4f58-aaf9-3470b2fa7b65
 TQID: 'https://experienceleague.adobe.com/zRETFTsjEf-GvFMPUrIZI3ICGRO1v1KSOBVTXDHk2GI'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '94'
 ht-degree: 89%

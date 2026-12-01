@@ -3,6 +3,8 @@ keywords: 可視化體驗撰寫器; VEC; 輪播
 description: 瞭解如何建立可以在Adobe [!DNL Target]視覺化體驗撰寫器(VEC)中編輯的輪播。
 title: 如何在視覺化體驗撰寫器中建立輪播？
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 50bc11d2-c9fc-4b53-8218-49842b59269a
 TQID: 'https://experienceleague.adobe.com/RN04MJgC49BI2-h2e-i-kgSRTejpLHzKACm-hOv2VCE'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 2%

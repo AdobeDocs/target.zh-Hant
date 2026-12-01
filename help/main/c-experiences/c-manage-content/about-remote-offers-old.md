@@ -3,6 +3,8 @@ keywords: 遠端選件；遠端選件選取矩陣；快取內容；動態內容�
 description: 瞭解如何使用Adobe [!DNL Target]中的遠端選件來主控外部內容（CMS或其他系統中的內容）。 探索您為何要使用遠端選件。
 title: 如何建立遠端選件？
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,14 +15,14 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1107'
 ht-degree: 38%
 ---
 # 建立遠端產品建議
 
-使用遠端產品建議來主控 所參考且位於 [!DNL Adobe Target]&#x200B;[!DNL Target] 外部的內容，並傳遞至使用者的網站。 基於方便使用或安全性理由，此內容可能位於內容管理(CMS)或其他系統中。
+使用遠端產品建議來主控 所參考且位於 [!DNL Adobe Target][!DNL Target] 外部的內容，並傳遞至使用者的網站。 基於方便使用或安全性理由，此內容可能位於內容管理(CMS)或其他系統中。
 
 >[!NOTE]
 >
@@ -137,7 +139,7 @@ ht-degree: 38%
 
    ![變更遠端選件選項](/help/main/c-experiences/c-manage-content/assets/change-remote-offer.png)
 
-1. 從[!UICONTROL 選取遠端選件]對話方塊中選取所需的遠端選件，然後按一下&#x200B;**[!UICONTROL 完成]**。
+1. 從[!UICONTROL Select遠端選件]對話方塊Select所需的遠端選件，然後按一下&#x200B;**[!UICONTROL 完成]**。
 
 1. 完成活動的設定。
 
@@ -171,4 +173,4 @@ ht-degree: 38%
 * 瞭解使用表單式體驗撰寫器與可視化體驗撰寫器的時機
 * 使用細分來鎖定位置
 
->[!VIDEO](https://video.tv.adobe.com/v/3507889?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
