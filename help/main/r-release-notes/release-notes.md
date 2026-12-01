@@ -45,7 +45,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>同事進入點已新增至活動清單</strong><br/></th>
+<th>[!BADGE New]{type=Positive} <strong>同事進入點已新增至活動清單</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>[！BADGE New]{type=Positive} <strong>已新增對Adobe Target</strong><br/>的Safari支援</th>
+<th>[!BADGE New]{type=Positive} <strong>已新增對Adobe Target</strong><br/>的Safari支援</th>
 </tr>
 </thead>
 <tbody>
