@@ -16,7 +16,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
 source-wordcount: '86'
 ht-degree: 65%
@@ -25,4 +25,4 @@ ht-degree: 65%
 
 使用 Analytics 做為您的 Target (A4T) 報表來源，可讓您存取 Target 活動的 Analytics 報表。
 
-如需 A4T 報表的詳細資訊，請參閱 [Adobe Analytics 作為 Adobe Target (A4T) 的報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)一節中的 [&#x200B; A4T 報表](/help/main/c-integrating-target-with-mac/a4t/reporting.md#concept_716AF8D545AD404EAAEE99A6DB7B9483)。
+如需 A4T 報表的詳細資訊，請參閱 [Adobe Analytics 作為 Adobe Target (A4T) 的報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)一節中的 [&#x200B; A4T 報表](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)。

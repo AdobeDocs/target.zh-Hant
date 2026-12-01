@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # [!DNL Adobe Target] MCP伺服器工具參考 {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解[!DNL Adobe Target] MCP伺服器公開哪些工具、引數、傳回值以及每個工具的範例提示。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP伺服器可供&#x200B;**公用Beta**&#x200B;中的所有客戶使用。 目前在&#x200B;**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**&#x200B;和&#x200B;**ChatGPT**&#x200B;中支援。
 
-此頁面是[!DNL Adobe Target] MCP伺服器公開之所有工具的完整參考。 對於每個工具，您都會找到說明、引數詳細資訊、傳回值以及自然語言提示範例。 如需設定指示和使用案例，請參閱[開始使用](target-mcp-get-started.md)和[使用案例和逐步說明](target-mcp-use-cases.md)。
+此參考資料說明[!DNL Adobe Target] MCP伺服器公開的所有工具。 每個工具都有說明、引數、傳回值以及自然語言提示範例。 如需設定指示和使用案例，請參閱[開始使用](target-mcp-get-started.md)和[使用案例和逐步說明](target-mcp-use-cases.md)。
 
 >[!IMPORTANT]
 >
@@ -46,10 +52,10 @@ ht-degree: 14%
 
 ## 先決條件 {#tools-prerequisites}
 
-您的[!DNL Adobe Target]角色會決定您可用的工具：
+使用者的[!DNL Adobe Target]角色決定可用的工具：
 
 * **觀察者**&#x200B;角色或更新版本：存取所有唯讀工具
-* **編輯者**&#x200B;角色或更新版本：存取讀取工具與寫入工具（建立、更新）
+* **編輯者**&#x200B;角色或更新版本：存取讀取工具和寫入工具（建立、更新）
 * **核准者**&#x200B;角色：存取所有工具，包括啟用和停用
 
 如需完整的安裝指示，請參閱[開始使用](target-mcp-get-started.md)。
@@ -83,7 +89,7 @@ ht-degree: 14%
 |---|---|---|---|
 | `limit` | 整數 | 無 | 要傳回的活動數上限（伺服器上限： 200） |
 | `offset` | 整數 | 無 | 為分頁要略過的活動數 |
-| `sort_by` | string | 否 | 排序依據的欄位。 遞減順序以`-`為前置詞（例如，`-modifiedAt`）。 選項： `id`、`name`、`state`、`priority`、`startsAt`、`endsAt`、`lifetimeStart`、`lifetimeEnd`、`createdAt`、`createdBy`、`modifiedAt`、`modifiedBy`、`type`、`thirdPartyId` |
+| `sort_by` | string | 否 | 排序依據的欄位。 前置詞以`-`遞減順序（例如，`-modifiedAt`）。 選項： `id`、`name`、`state`、`priority`、`startsAt`、`endsAt`、`lifetimeStart`、`lifetimeEnd`、`createdAt`、`createdBy`、`modifiedAt`、`modifiedBy`、`type`、`thirdPartyId` |
 | `state` | string | 否 | 依活動狀態篩選： `approved` （即時/作用中）、`deactivated` （非作用中）、`paused`、`saved` （草稿） |
 | `activity_type` | string | 否 | 依型別篩選： `ab` （A/B測試）、`xt` （體驗鎖定目標）、`abt` (Automated Personalization)、`auto_allocate` （自動分配）、`mvt` （多變數測試）、`recs` （建議） |
 | `name_contains` | string | 否 | 篩選名稱包含此字串（不區分大小寫）的活動 |
@@ -183,7 +189,7 @@ ht-degree: 14%
 
 更新現有的A/B測試、體驗鎖定目標或Automated Personalization活動。
 
-使用讀取 — 修改 — 寫入模式：擷取目前狀態、合併您的變更、驗證並傳送更新。 支援A/B測試、體驗鎖定目標和Automated Personalization活動；自動分配、多變數測試和Recommendations活動為唯讀。 結構化`goal`、`audience_ids`和`additional_metrics`引數僅支援A/B測試和體驗鎖定目標；Automated Personalization活動接受純欄位合併更新。
+使用讀取 — 修改 — 寫入模式：擷取目前狀態、合併要求的變更、驗證並傳送更新。 支援A/B測試、體驗鎖定目標和Automated Personalization活動；自動分配、多變數測試和Recommendations活動為唯讀。 結構化`goal`、`audience_ids`和`additional_metrics`引數僅支援A/B測試和體驗鎖定目標；Automated Personalization活動接受純欄位合併更新。
 
 | 參數 | 類型 | 必要 | 說明 |
 |---|---|---|---|
@@ -365,7 +371,7 @@ ht-degree: 14%
 
 **工具：** `list_target_offers`
 
-列出您[!DNL Target]租使用者中的所有優惠。
+列出[!DNL Target]租使用者中的所有優惠。
 
 擷取具有選擇性篩選功能的內容選件分頁清單。
 
@@ -458,7 +464,7 @@ ht-degree: 14%
 
 **工具：** `list_target_audiences`
 
-列出您[!DNL Target]租使用者中的所有對象。
+列出[!DNL Target]租使用者中的所有對象。
 
 | 參數 | 類型 | 必要 | 說明 |
 |---|---|---|---|
@@ -514,7 +520,7 @@ ht-degree: 14%
 
 **工具：** `list_target_mboxes`
 
-列出您[!DNL Target]租使用者中的所有mbox。
+列出[!DNL Target]租使用者中的所有mbox。
 
 | 參數 | 類型 | 必要 | 說明 |
 |---|---|---|---|
@@ -565,7 +571,7 @@ ht-degree: 14%
 
 **工具：** `list_target_properties`
 
-列出您[!DNL Target]租使用者中的所有屬性。
+列出[!DNL Target]租使用者中的所有屬性。
 
 屬性可組織活動並控制存取。
 
@@ -590,7 +596,7 @@ ht-degree: 14%
 | 參數 | 類型 | 必要 | 說明 |
 |---|---|---|---|
 | `activity_id` | 整數 | 是 | 活動的唯一識別碼 |
-| `report_interval` | string | 否 | 報告的時段（例如`last7days`、`last30days`或自訂日期範圍） |
+| `report_interval` | string | 否 | 報告的時段（例如，`last7days`、`last30days`或自訂日期範圍） |
 
 **傳回：**&#x200B;體驗層級量度（訪客、轉換、轉換率）、提升度計算、統計信賴度及收入量度（如果已設定）。
 
@@ -623,7 +629,7 @@ ht-degree: 14%
 
 依名稱搜尋活動並取得其效能報表。
 
-當您知道活動名稱但不知道其ID時，這很有用。
+在活動名稱已知但其ID未知時很有用。
 
 | 參數 | 類型 | 必要 | 說明 |
 |---|---|---|---|
@@ -647,7 +653,7 @@ ht-degree: 14%
 | 參數 | 類型 | 必要 | 說明 |
 |---|---|---|---|
 | `activity_id` | 整數 | 是 | [!DNL Target]活動的唯一識別碼 |
-| `report_interval` | string | 否 | 報告的時段（例如`last7days`、`last30days`或自訂日期範圍） |
+| `report_interval` | string | 否 | 報告的時段（例如，`last7days`、`last30days`或自訂日期範圍） |
 
 **傳回：**&#x200B;活動的分析端量度，包括直接從[!DNL Adobe Analytics]取得的訪客計數、轉換、收入和體驗提升度。
 
@@ -683,7 +689,7 @@ ht-degree: 14%
 
 **工具：** `list_target_response_tokens`
 
-列出您[!DNL Target]租使用者中的所有回應Token。
+列出[!DNL Target]租使用者中的所有回應權杖。
 
 擷取所有已設定的回應Token，包括內建和自訂。
 
@@ -789,10 +795,10 @@ ht-degree: 14%
 | `name` | string | 是（建立） | 條件的唯一名稱 |
 | `criteriaTitle` | string | 否 | 透過`$criteria.title`顯示設計中使用的標題 |
 | `description` | string | 否 | 條件的說明 |
-| `key` | string | 是（建立/更新，大多數型別） | 建議金鑰（例如`CURRENT`、`LAST_VIEWED`、`LAST_PURCHASED`、`MOST_VIEWED`、`PROFILE_ATTRIBUTE`） |
-| `type` | string | 是（建立/更新，大多數型別） | 建議邏輯（例如`VIEWED_BOUGHT`、`BOUGHT_CF`、`VIEWED_CF`、`SITE_AFFINITY`、`SIMILARITY`） |
+| `key` | string | 是（建立/更新，大多數型別） | 建議金鑰（例如，`CURRENT`， `LAST_VIEWED`， `LAST_PURCHASED`， `MOST_VIEWED`， `PROFILE_ATTRIBUTE`） |
+| `type` | string | 是（建立/更新，大多數型別） | 建議邏輯（例如，`VIEWED_BOUGHT`， `BOUGHT_CF`， `VIEWED_CF`， `SITE_AFFINITY`， `SIMILARITY`） |
 | `configuration` | 物件 | 是（建立/更新） | 包含規則、屬性加權、價格篩選和其他系列專屬設定 |
-| `daysCount` | string | 因情況而異 | 已考量的歷史時間範圍（例如`ONE_DAY`到`TWO_MONTHS`） |
+| `daysCount` | string | 因情況而異 | 考量的歷史時間範圍（例如，`ONE_DAY`到`TWO_MONTHS`） |
 
 `list_target_criteria`和`get_target_criteria`傳回最少的、跨系列條件中繼資料(`id`、`name`、`criteriaTitle`、`criteriaGroup`)。 搭配`criteria_type`使用`list_target_criteria_by_type` / `get_target_criteria_by_type` （或`create_target_criteria` / `update_target_criteria`）以使用完整、型別特定的組態。 每個系列的欄位需求不同 — 如需完整的每種型別結構描述，請參閱[!DNL Adobe] [Recommendations API參考](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"}。
 
@@ -911,7 +917,7 @@ ht-degree: 14%
 |---|---|---|
 | 活動 | 13 | `list_target_activities`, `get_activity`, `create_ab_activity`, `create_xt_activity`, `update_activity`, `update_activity_schedule`, `update_activity_state`, `update_activity_name`, `update_activity_priority`, `add_activity_variant`, `update_traffic_split`, `update_variant_offer`, `remove_activity_variant` |
 | 產品建議 | 5 | `list_target_offers`, `get_target_offer`, `create_target_offer`, `create_target_json_offer`, `update_target_offer` |
-| 對象 | 4 | `list_target_audiences`, `get_target_audience`, `create_target_audience`, `update_target_audience` |
+| 客群 | 4 | `list_target_audiences`, `get_target_audience`, `create_target_audience`, `update_target_audience` |
 | mbox | 3 | `list_target_mboxes`, `get_target_mbox`, `list_target_mbox_profile_attributes` |
 | 屬性 | 1 | `list_target_properties` |
 | 報表 | 4 | `get_activity_performance_report`, `get_activity_orders_report`, `get_activity_report_by_name`, `get_a4t_report` |
@@ -925,7 +931,7 @@ ht-degree: 14%
 
 ## 相關資源 {#tools-related}
 
-* [使用MCP使用者端](target-mcp.md)
+* [概觀](target-mcp.md)
 * [[!DNL Adobe Target]管理員API參考](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

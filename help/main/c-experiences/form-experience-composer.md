@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -100,7 +100,7 @@ ht-degree: 4%
   1. Select影像，然後按一下&#x200B;**[!UICONTROL 編輯連結]**。
   1. 輸入URL或選取網站頁面，然後按一下[更新]。**&#x200B;**
 
-* **[!UICONTROL 變更體驗片段]**：選取體驗片段。 請參閱[體驗片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)。
+* **[!UICONTROL 變更體驗片段]**：選取體驗片段。 請參閱[體驗片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)。
 * **[!UICONTROL 變更內容片段]**：選取內容片段。 請參閱[內容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)。
 * **[!UICONTROL 變更重新導向選件]**：選取現有的重新導向選件。 請參閱[建立重新導向選件](/help/main/c-experiences/c-manage-content/offer-redirect.md)。
 * **[!UICONTROL 變更遠端選件]**：選取現有的遠端選件。 請參閱[建立遠端選件](/help/main/c-experiences/c-manage-content/about-remote-offers.md)。

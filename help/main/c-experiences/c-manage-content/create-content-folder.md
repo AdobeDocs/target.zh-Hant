@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ ht-degree: 4%
 1. 按一下&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**。
 1. 按一下&#x200B;**[!UICONTROL 建立資料夾]**。
 
-![產品建議頁面](assets/offers-1.png)
+   ![產品建議頁面](assets/offers-1.png)
 
 1. 輸入描述資料夾的名稱。
 1. （視條件而定）當帳戶是[Target Premium](/help/main/c-intro/intro.md#premium)且使用[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)時，請選取資料夾的工作區。

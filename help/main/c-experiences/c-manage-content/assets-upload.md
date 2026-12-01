@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # 上傳或刪除影像選件 {#upload-image-offers}
@@ -43,7 +43,7 @@ ht-degree: 0%
 1. 瀏覽至要新增的影像，選取影像，然後按一下[開啟]。**&#x200B;**
 1. 如有必要，請編輯影像的檔案名稱，然後按一下&#x200B;**[!UICONTROL 上傳]**。
 
-## 刪除影像選件或資料夾
+## 刪除影像選件或資料夾 {#delete-image-offers}
 
 刪除會從資料庫中移除影像選件或資料夾。 若要刪除影像選件或資料夾：
 
@@ -54,5 +54,7 @@ ht-degree: 0%
    * 在[!UICONTROL 清單檢視]中，按一下清單左側的縮圖。
 
 1. 按一下&#x200B;**[!UICONTROL 刪除]**&#x200B;圖示（ ![刪除圖示](/help/main/assets/icons/DeleteOutline.svg) ）。
+
+刪除資料夾之前，請參閱[刪除專案時的注意事項](/help/main/c-experiences/c-manage-content/assets-working.md#delete)。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -217,7 +217,7 @@ ht-degree: 48%
 **我如何使用[!DNL Target]的決策功能來獲得可以在單一頁面應用程式(SPA)或伺服器端整合中使用的體驗/選件？**
 
 +++檢視詳細資料
-使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)來達成您的目標。
+使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)來達成您的目標。
 
 +++
 
@@ -275,7 +275,7 @@ ht-degree: 48%
 +++ 檢視詳細資料
 查看產品的下列方面:
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant)
 * [客群](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -390,7 +390,7 @@ ht-degree: 48%
 
 
 +++檢視詳細資料
-我們提供[重新導向 URL 功能](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94)，可讓您將使用者重新導向至所選擇的頁面 (使用或不使用目前的查詢參數)。
+我們提供[重新導向 URL 功能](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)，可讓您將使用者重新導向至所選擇的頁面 (使用或不使用目前的查詢參數)。
 
 +++
 
@@ -411,7 +411,7 @@ ht-degree: 48%
 **我可以使用[!UICONTROL Target]的決策功能來獲得可以在單一頁面應用程式(SPA)或伺服器端整合中使用的體驗/選件？**
 
 +++檢視詳細資料
-使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)來達成您的目標。
+使用功能強大的[表單式活動](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)搭配 [JSON 產品建議](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)來達成您的目標。
 
 +++
 
@@ -422,7 +422,7 @@ ht-degree: 48%
 +++檢視詳細資料
 查看產品的下列方面:
 
-* [目標分析 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [目標分析 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant)
 * [客群](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -442,7 +442,7 @@ ht-degree: 48%
 **我無法在執行活動之前定義客群。 我發現[!DNL Target]個活動中報表對象的這個方面很具限制性。 我怎麼做才能讓此程式簡單點？**
 
 +++檢視詳細資料
-這是可方便使用 [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 的位置。 如果您有[!DNL Adobe Analytics]，只要選擇來源作為[!DNL Analytics]即可，這樣即可免除此限制。 現在您可以隨時對任何對象執行分析，而且您不需要預先定義報表對象。
+這是可方便使用 [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的位置。 如果您有[!DNL Adobe Analytics]，只要選擇來源作為[!DNL Analytics]即可，這樣即可免除此限制。 現在您可以隨時對任何對象執行分析，而且您不需要預先定義報表對象。
 
 +++
 
@@ -463,7 +463,7 @@ ht-degree: 48%
 **我應該如何解譯報表？**
 
 +++檢視詳細資料
-[!DNL Target]團隊嘗試使用如[信賴區間列、提升度界限、顯著性/信賴度和多個量度選項、表格和圖形檢視、執行平均值等等](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)等功能，儘可能以直覺的方式製作報表，以進行強大且簡便的報告分析。 如果您使用[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)活動進行進一步分析對象，則可檢視[!DNL Analytics]。
+[!DNL Target]團隊嘗試使用如[信賴區間列、提升度界限、顯著性/信賴度和多個量度選項、表格和圖形檢視、執行平均值等等](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)等功能，儘可能以直覺的方式製作報表，以進行強大且簡便的報告分析。 如果您使用[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)活動進行進一步分析對象，則可檢視[!DNL Analytics]。
 
 +++
 

@@ -51,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -140,7 +140,7 @@ ht-degree: 72%
 
 | 整合 | 詳細資料 |
 | --- | --- |
-| Adobe Experience Cloud | [!DNL Target] 與其他 [!DNL Adobe Experience Cloud] 解決方案一起提供嵌入式功能，可大規模個人化體驗。 將 [!DNL Target] 的強大功能與 [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md)、[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)、[Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md)、[Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) 和 [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) (AEM) 一起運用。 |
+| Adobe Experience Cloud | [!DNL Target] 與其他 [!DNL Adobe Experience Cloud] 解決方案一起提供嵌入式功能，可大規模個人化體驗。 將 [!DNL Target] 的強大功能與 [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md)、[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)、[Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md)、[Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) 和 [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) (AEM) 一起運用。 |
 | Target APIs (Premium) | [!UICONTROL Target]提供超過40種API，您可用來將Adobe Target與第一方、第二方和第三方系統整合。 [了解詳情](/help/main/api/api-overview.md)。 |
 
 ## 請記住

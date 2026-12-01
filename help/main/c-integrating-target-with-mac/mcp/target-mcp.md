@@ -2,7 +2,7 @@
 solution: Target
 product: target
 title: Adobe Target MCP伺服器概述
-description: 瞭解Adobe Target MCP伺服器是什麼、其主要功能，以及它如何連線至您的AI助理。
+description: 瞭解Adobe Target MCP伺服器是什麼、其功用以及如何將Target連線至AI助理。
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
 role: User, Developer
@@ -23,26 +23,30 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1029'
+source-wordcount: '1057'
 ht-degree: 0%
 ---
 # [!DNL Adobe Target] MCP伺服器 {#target-mcp}
 
-[!DNL Adobe Target] MCP整合可讓您直接從AI助理檢查、分析及管理A/B測試和個人化活動。 將[!DNL Target]的實驗和個人化資料轉換為純語言的工作流程 — 稽核您的實驗組合、檢閱效能報表、探索對象和選件、建立活動並進行更新，而不需導覽UI或撰寫API呼叫。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解[!DNL Adobe Target] MCP伺服器是什麼、它有什麼功能，以及它如何將[!DNL Target]連線到AI小幫手。
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] MCP整合可讓AI助理直接存取A/B測試和個人化活動，以檢查、分析和管理它們。 [!DNL Target]的實驗和個人化資料可透過簡單語言的工作流程取得：稽核實驗組合、檢閱效能報表、探索對象和選件、建立活動及進行更新，而不需導覽UI或撰寫API呼叫。
 
 >[!AVAILABILITY]
 >
 >**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**&#x200B;和&#x200B;**ChatGPT**&#x200B;目前支援[!DNL Adobe Target] MCP伺服器。 未來版本將新增對其他MCP相容應用程式的支援。
 
-
 ## 什麼是模型內容通訊協定？ {#mcp-overview}
 
-行銷和最佳化團隊越來越仰賴聊天式應用程式和開發人員工具（例如Anthropic Claude、OpenAI ChatGPT、Cursor和Microsoft Copilot Studio）來簡化日常工作。 這些應用程式支援&#x200B;**模型內容通訊協定(MCP)**，這是開放標準，可讓應用程式以統一的方式將後端工具公開給大型語言模型(LLM)。
+行銷和最佳化團隊的日常工作越來越仰賴聊天式應用程式和開發人員工具，例如Anthropic Claude、OpenAI ChatGPT、Cursor和Microsoft Copilot Studio。 這些應用程式支援&#x200B;**模型內容通訊協定(MCP)**，這是開放標準，可讓應用程式以統一的方式將後端工具公開給大型語言模型(LLM)。
 
-[!DNL Adobe Target]現在提供MCP伺服器，直接在任何MCP相容應用程式中呈現實驗和個人化作業。 [!DNL Adobe Target]作為決策和執行層，而AI助理處理推理和解釋 — 讓團隊更快存取最佳化深入分析，無需導覽多個產品熒幕或針對[!DNL Adobe Target] REST API撰寫查詢。
-
+[!DNL Adobe Target]提供MCP伺服器，讓任何MCP相容應用程式都可以使用實驗與個人化作業。 [!DNL Adobe Target]充當決策和執行層，而AI助理會處理推理和解釋。 然後，團隊無需導覽數個產品熒幕或針對[!DNL Adobe Target] REST API撰寫查詢，即可獲得最佳化前瞻分析。
 
 >[!IMPORTANT]
 >
@@ -54,21 +58,21 @@ ht-degree: 0%
 
 ## 主要功能 {#mcp-capabilities}
 
-[!DNL Adobe Target] MCP伺服器提供活動、對象、選件及實作組態的讀取和寫入存取權。 透過整合，您可以：
+[!DNL Adobe Target] MCP伺服器提供活動、對象、選件及實作組態的讀寫存取權。 整合支援下列工作：
 
-* **檢查並稽核實驗** — 取得任何活動的狀態、效能、變更記錄和QA預覽連結，而不需瀏覽UI。
-* **分析結果** — 擷取A/B、XT、AP和自動鎖定目標活動的效能、收入和A4T報表。
-* **探索活動** — 列出、檢查及分析A/B和XT活動。
-* **建立和更新活動** — 建立新的A/B和體驗鎖定目標活動、更新設定、管理流量分割、新增或移除變體，以及控制活動狀態（啟用、暫停、停用）。
-* **探索及管理對象和選件** — 清單、檢查、建立和更新對象、HTML選件和JSON選件。
-* **管理Recommendations** — 列出、檢查、建立及更新條件、集合、設計、促銷活動及排除專案，並搜尋產品目錄。 需要Target Premium權益。
-* **稽核實作** — 檢閱at.js設定、回應Token和每個實體的修訂歷史記錄。
+* **檢查並稽核實驗**：取得任何活動的狀態、效能、變更記錄和QA預覽連結，而不需導覽UI。
+* **分析結果**：擷取A/B、XT、AP和自動鎖定目標活動的效能、收入和A4T報表。
+* **探索活動**：列出、檢查及分析A/B和XT活動。
+* **建立和更新活動**：建立A/B和體驗鎖定目標活動、更新設定、管理流量分割、新增或移除變體，以及控制活動狀態（啟用、暫停、停用）。
+* **探索及管理對象和選件**：清單、檢查、建立和更新對象、HTML選件和JSON選件。
+* **管理Recommendations**：列出、檢查、建立及更新條件、集合、設計、促銷活動及排除專案，並搜尋產品目錄。 這需要[!DNL Target Premium]權益。
+* **稽核實作**：檢閱at.js設定、回應Token和每個實體的修訂歷史記錄。
 
-[!DNL Adobe Target] MCP伺服器會公開11個類別中的62種工具 — 從活動建立和報告，到對象管理、QA預覽和Recommendations設定。 如需完整的引數參考，請參閱[MCP伺服器工具參考](target-mcp-tools-reference.md)。
+[!DNL Adobe Target] MCP伺服器會公開11個類別中的62種工具，從活動建立和報告，到對象管理、QA預覽和Recommendations設定。 如需完整的引數參考，請參閱[MCP伺服器工具參考](target-mcp-tools-reference.md)。
 
-若要探索您可以使用[!DNL Adobe Target] MCP伺服器做什麼 — 包括逐步提示逐步說明 — 請參閱[使用案例和逐步說明](target-mcp-use-cases.md)。
+如需使用[!DNL Adobe Target] MCP伺服器的工作範例，包括逐步提示逐步說明，請參閱[使用案例和逐步說明](target-mcp-use-cases.md)。
 
-若要將[!DNL Adobe Target] MCP伺服器連線到您的AI小幫手（包括先決條件、使用者端特定組態和疑難排解），請參閱[開始使用](target-mcp-get-started.md)。
+若要將[!DNL Adobe Target] MCP伺服器連線到AI小幫手，包括先決條件、使用者端特定組態和疑難排解，請參閱[開始使用](target-mcp-get-started.md)。
 
 ## 常見問題集 {#mcp-faq}
 
@@ -77,39 +81,39 @@ ht-degree: 0%
 [!DNL Adobe Target] MCP伺服器目前可用於&#x200B;**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**&#x200B;和&#x200B;**ChatGPT**。 未來版本可能會新增對其他MCP相容應用程式的支援。
 +++
 
-+++我可以透過MCP存取哪些[!DNL Adobe Target]物件？
++++哪些[!DNL Adobe Target]物件可透過MCP使用？
 
-您可以存取和管理活動(A/B、XT、AP)、對象、選件、屬性、mbox、回應Token、at.js設定、A4T報表、實體修訂記錄和Recommendations設定（條件、集合、設計、促銷活動、排除和目錄搜尋）。 MCP伺服器會公開62種工具，包括讀取和寫入作業。 Recommendations工具需要Target Premium權益，但在非Premium帳戶中無法使用。
+MCP伺服器可讓您存取活動(A/B、XT、AP)、對象、選件、屬性、mbox、回應Token、at.js設定、A4T報表、實體的修訂歷史記錄，以及Recommendations設定（條件、集合、設計、促銷活動、排除和目錄搜尋）。 其62種工具涵蓋讀取和寫入作業。 Recommendations工具需要[!DNL Target Premium]權益，且無法用於其他帳戶。
 +++
 
 +++MCP伺服器可以建立或修改活動嗎？
 
-是. MCP伺服器支援寫入操作，包括建立A/B和體驗鎖定目標活動、更新活動設定、管理流量分割、新增或移除變體、啟用、暫停和停用活動。 寫入操作需要編輯器角色或更高版本；啟用和停用需要核准者角色。
+是. MCP伺服器支援寫入操作，包括建立A/B和體驗鎖定目標活動、更新活動設定、管理流量分割、新增或移除變體，以及啟用、暫停和停用活動。 寫入操作需要編輯器角色或更高角色，而啟用和停用需要核准者角色。
 +++
 
-+++我需要開發人員存取權才能使用MCP伺服器嗎？
++++使用MCP伺服器是否需要開發人員存取權？
 
-無. MCP伺服器是專為行銷和技術人員所設計。 行銷人員可以在任何支援的MCP使用者端中使用自然語言提示與其互動，而開發人員則可以在Claude Code或Cursor等工具中使用它。
+無. MCP伺服器是專為行銷和技術人員所設計。 行銷人員透過任何受支援MCP使用者端中的自然語言提示與其互動，而開發人員可在克勞德程式碼或游標等工具中使用它。
 +++
 
-+++我的[!DNL Adobe Target]資料是否已傳送給MCP使用者端提供者？
++++[!DNL Adobe Target]資料是否傳送至MCP使用者端提供者？
 
-當您提交提示時，MCP使用者端可能會傳送相關內容（包括MCP伺服器傳回的[!DNL Adobe Target]資料）到其模型以進行處理。 在連線到生產資料之前，請檢閱MCP使用者端提供者的隱私權和資料處理原則。 Adobe的資料處理受[Adobe隱私權原則](https://www.adobe.com/tw/privacy.html)和[資料保護條款](https://www.adobe.com/go/dpt-ww)所規範。
+提交提示時，MCP使用者端可能會將相關內容（包括MCP伺服器傳回的[!DNL Adobe Target]資料）傳送至其模型以進行處理。 在連線到生產資料之前，請檢閱MCP使用者端提供者的隱私權和資料處理原則。 Adobe的資料處理受[Adobe隱私權原則](https://www.adobe.com/tw/privacy.html)和[資料保護條款](https://www.adobe.com/go/dpt-ww)所規範。
 +++
 
 +++寫入操作是否會對已上線的活動造成非預期的變更？
 
-寫入工具包括安全註解和確認閘道，如此一來，在未明確使用者確認的情況下，不會執行任何狀態變更動作。 Adobe建議您在生產中使用寫入工具之前，先在沙箱環境中測試整合，並在確認之前，仔細檢閱所有MCP啟動的動作。
+寫入工具包括安全註解和確認閘道，因此除非使用者明確確認，否則不會執行任何狀態變更動作。 Adobe建議您在生產中使用寫入工具之前，先在沙箱環境中測試整合，並在確認之前，仔細檢閱所有MCP啟動的動作。
 +++
 
-+++我在[!DNL Adobe Target]中需要哪些許可權？
++++[!DNL Adobe Target]需要哪些許可權？
 
-**觀察者**&#x200B;角色或更高層級授予所有唯讀工具的存取權。 寫入工具（建立、更新）需要&#x200B;**編輯者**&#x200B;或更新的角色。 狀態變更工具（啟用、停用）需要&#x200B;**核准者**&#x200B;角色。 如果您不確定目前的存取層級，請連絡您的[!DNL Adobe Target]系統管理員。
+**觀察者**&#x200B;角色或更高版本授與所有唯讀工具的存取權。 寫入工具（建立、更新）需要&#x200B;**編輯器**&#x200B;角色或更新的版本。 狀態變更工具（啟用、停用）需要&#x200B;**核准者**&#x200B;角色。 若對目前的存取層級有任何疑問，請連絡[!DNL Adobe Target]管理員。
 +++
 
-+++我可以跨多個Target組織或屬性使用MCP伺服器嗎？
++++MCP伺服器可以在數個Target組織或屬性間運作嗎？
 
-MCP伺服器會將作業範圍限定在與您驗證的Adobe IMS憑證關聯的組織。 如果您有權存取該組織內的多個屬性，您可以使用`list_target_properties`工具依屬性查詢，並相應地篩選後續請求。
+MCP伺服器會將作業限制在與已驗證Adobe IMS憑證關聯的組織。 `list_target_properties`工具可存取該組織內的數個屬性，因此會列出這些屬性，並可依屬性篩選下列請求。
 +++
 
 ## 相關資源 {#mcp-related}

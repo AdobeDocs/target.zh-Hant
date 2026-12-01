@@ -1,7 +1,7 @@
 ---
 keywords: 遠端選件；快取內容；動態內容；url型別
-description: 瞭解如何在[!DNL Target]中運用遠端選件，託管來自CMS或其他系統的外部內容。
-title: 如何建立遠端選件？
+description: 瞭解如何建立在[!DNL Target]外部託管內容的遠端選件，以及如何選擇快取與動態遠端選件。
+title: 建立遠端選件
 feature: Experiences and Offers
 role: User, Developer
 level: Intermediate
@@ -23,20 +23,24 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1148'
-ht-degree: 24%
+source-wordcount: '1278'
+ht-degree: 6%
 ---
-# 建立遠端產品建議
+# 建立遠端選件 {#create-remote-offers}
 
-使用遠端選件在[!DNL Adobe Target]外部託管內容，允許[!DNL Target]參照此內容並將其傳遞給使用者網站。 基於方便使用或安全理由，此內容可以位於內容管理系統(CMS)或其他系統中。
+>[!BEGINSHADEBOX]
 
-您可以在[!UICONTROL 選件] > [!UICONTROL 代碼選件]頁面或[Forms體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建立遠端選件。 您無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中建立或套用遠端選件。 內容會插入[!DNL Target]要求位置，因此這些位置可能不適合全域[!DNL Target]要求。
+**在此頁面上：**&#x200B;瞭解如何建立在[!DNL Target]外部託管內容的遠端選件，以及如何選擇快取與動態遠端選件。
 
-遠端產品建議的一些範例包括:
+>[!ENDSHADEBOX]
 
-* 版本各異的交互銷售
+遠端選件包含在[!DNL Adobe Target]外部託管的內容。 [!DNL Target]參考此內容並將其傳送至網站。 基於方便使用或安全性理由，內容可以位於內容管理系統(CMS)或其他系統中。
+
+遠端選件的範例包括：
+
+* 不同版本的交叉銷售
 * 動態購物車訊息
 * 表單
 * 計算器
@@ -45,9 +49,13 @@ ht-degree: 24%
 * 資訊站
 * 語音助理
 
+>[!NOTE]
+>
+>可以在&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**&#x200B;頁面或[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建立遠端選件。 無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中建立或套用這些內容，因為內容會插入到[!DNL Target]要求位置，而此位置很可能不適合全域[!DNL Target]要求。
+
 ## 使用遠端選件的最佳作法 {#section_7718512D08E14121B6F6B8C38134F4BC}
 
-在活動中使用遠端產品建議的最佳作法:
+下列最佳實務適用於活動中的遠端選件。
 
 * 支援遠端選件，位置如下：
 
@@ -57,119 +65,54 @@ ht-degree: 24%
 
 * 不支援遠端選件：
 
-  * [進階功能](/help/main/c-intro/intro.md#premium) (Automated Personalization (AP)、自動鎖定目標和Recommendations)
-  * Multivariate Testing (MVT)，因為依賴VEC而不支援遠端選件。
+  * [進階功能](/help/main/c-intro/intro.md#premium)： Automated Personalization (AP)、自動鎖定目標和Recommendations
+  * Multivariate Testing (MVT)仰賴VEC且VEC不支援遠端選件
 
-* 如果您的選件與[!DNL Target]要求位於相同的網域中，使用[!UICONTROL Cached]選項可讓您使用相對URL來說明您的選件位置。
+* 當優惠方案與[!DNL Target]請求位於相同的網域時，**[!UICONTROL 站上快取]**&#x200B;選項可允許優惠方案位置的相對URL。 當活動從中繼伺服器移至生產環境時，內容仍可存取，無需手動變更URL。
 
-  這表示當您將活動從中繼伺服器移至生產環境時，無需手動變更URL即可自動存取內容。
+* 對於涉及伺服器動態產生資料的測試，**[!UICONTROL 站上動態]**&#x200B;選項可能是正確的選擇。
+* 若要僅測試現有遠端選件內容的外觀，請使用[!UICONTROL 視覺化體驗撰寫器]來變更內容管理系統傳回內容的外觀與風格。
+* [遠端選件選擇矩陣](#reference_B23BEDD29DDD47709A7651AFD27E776B)有助於選擇最適合特定案例的選件型別。 如有疑問，請洽詢客戶代表。
 
-* 如果測試包含伺服器動態產生的資料，[!UICONTROL 「動態」]選項可能才是正確的選擇。
-* 如果您只打算測試現有遠端選件內容的外觀，請使用[!UICONTROL 可視化體驗撰寫器]，以變更內容管理系統所傳回的內容的外觀和風格。
-* 使用[遠端選件選擇矩陣](#reference_B23BEDD29DDD47709A7651AFD27E776B) （如下）協助您選擇最適合您特定案例的選件。 若您有任何疑問，請洽詢您的帳戶代表。
+## [!UICONTROL 站上快取]和[!UICONTROL 站上動態] URL {#url-type}
 
-## 從[!UICONTROL 代碼選件]頁面建立遠端選件
+遠端選件的URL型別會決定內容是從[!DNL Target]提供還是從主控它的系統提供。
 
-1. 按一下&#x200B;**[!UICONTROL 「選件」]**，然後選取&#x200B;**[!UICONTROL 「代碼選件」]**&#x200B;索引標籤。
-
-1. 按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
-
-1. 在[!UICONTROL 建立遠端選件]對話方塊中，提供選件的描述性名稱。
-
-   描述性名稱可協助您和其他人在[!UICONTROL 選件]資料庫中快速找到選件。
-
-1. （視條件而定）如果您有[Target Premium帳戶](/help/main/c-intro/intro.md#premium)，請選取所需的[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
-
-1. 指定重新導向URL型別。
-
-   如需詳細資訊，請參閱下列[重新導向URL型別： [!UICONTROL 站上快取]或[!UICONTROL 站上動態]](#url-type)。
-
-1. 指定遠端選件的絕對遠端URL。
-
-1. 按一下&#x200B;**[!UICONTROL 建立]**。
-
-## 使用[!UICONTROL 表單式體驗撰寫器]建立遠端選件
-
-1. 使用[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)建立活動時，請選取位置以顯示&#x200B;**[!UICONTROL 內容]**&#x200B;區段。
-1. 按一下&#x200B;**[!UICONTROL 內容]**&#x200B;下拉式清單，按一下&#x200B;**[!UICONTROL 清單]**&#x200B;圖示（![清單](/help/main/assets/icons/MoreSmallList.svg)），然後按一下&#x200B;**[!UICONTROL 變更遠端選件]**。
-
-1. 按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
-
-1. 為選件提供描述性名稱。
-
-   描述性名稱可協助您和其他人在[!UICONTROL 資產]資料庫中快速尋找選件。
-
-1. （視條件而定）如果您有[Target Premium帳戶](/help/main/c-intro/intro.md#premium)，請選取所需的[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md##section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
-
-1. 指定重新導向URL型別。
-
-   如需詳細資訊，請參閱下列[重新導向URL型別： [!UICONTROL 站上快取]或[!UICONTROL 站上動態]](#url-type)。
-
-1. 指定遠端選件的遠端URL。
-
-1. 按一下&#x200B;**[!UICONTROL 建立]**。
-
-## 重新導向URL型別： [!UICONTROL 現場快取]或[!UICONTROL 現場動態] {#url-type}
-
-下列資訊可協助您瞭解這兩個選項之間的差異：
-
-### [!UICONTROL 站上快取] URL
+### [!UICONTROL 站上快取] URL {#onsite-cached}
 
 快取遠端選件的內容是從[!DNL Target]提供。
 
-每兩小時，[!DNL Target]會從遠端URL擷取內容，然後將內容儲存在[!DNL Target]內。 當訪客載入的網站具有包含遠端選件的體驗時，[!DNL Target]會提供選件。
+每兩小時，[!DNL Target]會從遠端URL擷取內容，並將其儲存在[!DNL Target]中。 當訪客載入的網站具有包含遠端選件的體驗時，[!DNL Target]會傳遞選件。
 
-快取遠端選件提供增強的安全性，因為登入[!DNL Target]的人員無法變更內容。 若要變更內容，使用者必須登入內容管理或其他系統，然後在那裡變更內容。
+快取的遠端選件提供增強的安全性：登入[!DNL Target]的使用者無法變更內容。 變更內容需要登入內容管理系統或其他系統並在那裡變更它。
 
-您可以為快取遠端產品建議指定絕對或相對 URL。
+快取遠端選件接受絕對或相對URL。
 
-### [!UICONTROL 站上動態] URL
+### [!UICONTROL 站上動態] URL {#onsite-dynamic}
 
-動態遠端選件是由內容管理或其他系統提供，而非由[!DNL Target]提供。
+動態遠端選件是由內容管理系統或其他系統提供，而非由[!DNL Target]提供。
 
-當訪客載入的網站有一項體驗包含遠端選件時，您可能不想讓[!DNL Target]定期快取內容再傳送。 反之，您會想要呼叫裝載內容的系統，可能傳入特定資訊，使得傳回的選件可針對每位使用者動態（或不同）。 例如，如果使用者為了信用卡而登入的網站有一項體驗包含動作遠端產品建議，您可以將參數傳入 URL 中，以取得使用者的帳戶資訊。 然後，網站會提供使用者特有的資訊，例如帳戶餘額。
+動態遠端選件會呼叫裝載內容的系統，而不是在訪客載入網站時由[!DNL Target]定期快取及傳送的內容。 特定資訊可在該呼叫中傳遞，因此每個使用者傳回的選件可以是動態或不同的。 例如，當使用者登入信用卡網站，體驗中包含動態遠端選件時，包含使用者帳戶資訊的引數可傳遞至URL。 然後，網站會提供使用者特有的資訊，例如帳戶餘額。
 
-您可以按一下&#x200B;**[!UICONTROL 新增引數]**&#x200B;以新增一或多個[!DNL Target]要求或要求引數。
+若要新增一或多個[!DNL Target]要求或要求引數，請按一下[新增引數]。**&#x200B;**
 
-## 在活動中使用遠端選件
+### 動態遠端選件如何運作 {#concept_CC2A969420B34364A9FA78C1CE251818}
 
-使用[!UICONTROL 表單式體驗撰寫器]套用遠端選件。 您目前無法使用[!UICONTROL 視覺化體驗撰寫器] (VEC)套用遠端選件。
+動態遠端選件會使用網站的動態頁面技術將值傳遞至選件。
 
-[!DNL Adobe Target] [!UICONTROL 表單式體驗撰寫器]是一種非視覺化體驗和選件建立介面，適合在[!UICONTROL 視覺化體驗撰寫器]無法使用或不實用的情況下，用於建立可供[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標] (XT)、[!UICONTROL Automated Personalization] (AP)及[!UICONTROL Recommendations]活動使用的體驗。 例如，您可以使用[!UICONTROL 表單式體驗撰寫器]，建立使用遠端選件的體驗。
+選件會在頁面轉譯之後執行。 不可見的iFrame會收集資料、從框架中複製資料，並將資料以傳遞的值插入頁面上。
 
-1. 在[!UICONTROL 表單式體驗撰寫器]中建立或編輯活動。
+![訪客瀏覽器、網站和Target之間動態遠端選件的五個步驟圖表](assets/remote_offer_howitworks_2.png)
 
-   如需詳細逐步指示，請參閱[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)。
+1. 訪客的瀏覽器會向伺服器要求頁面。
+1. 瀏覽器會轉譯頁面，包括mbox。
+1. `mboxCreate`呼叫包含轉譯動態內容所需的引數。
+1. [!DNL Target]傳回包含動態內容位置及其引數的URL，並在mbox區域中設定iFrame。
+1. 瀏覽器會要求URL並轉譯頁面中的內容。
 
-1. 指定所需位置，並視需要新增任何對象細分。
+### 遠端選件選擇矩陣 {#reference_B23BEDD29DDD47709A7651AFD27E776B}
 
-1. 按一下&#x200B;**[!UICONTROL 內容]**&#x200B;下拉式清單，按一下&#x200B;**[!UICONTROL 清單]**&#x200B;圖示（![清單](/help/main/assets/icons/MoreSmallList.svg)），然後按一下&#x200B;**[!UICONTROL 變更遠端選件]**。
-
-1. 從[!UICONTROL 變更遠端選件]對話方塊中Select所需的遠端選件，然後按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
-
-1. 完成活動的設定。
-
-## 動態遠端選件如何運作 {#concept_CC2A969420B34364A9FA78C1CE251818}
-
-動態遠端產品建議會使用動態頁面技術，將數值傳遞給產品建議。
-
-轉譯頁面之後，即會排除產品建議。 不可見的iFrame會收集資料、從框架複製資料，然後插入頁面上，載入您傳遞的值。
-
-![remote_offer_howitworks_2圖片](assets/remote_offer_howitworks_2.jpeg)
-
-1. 訪客的瀏覽器會向您的伺服器要求頁面。
-
-2. 瀏覽器轉譯頁面，包括mbox。
-
-3. `mboxCreate`呼叫包含轉譯動態內容所需的引數。
-
-4. [!DNL Target]傳回包含動態內容位置及其引數的URL。 在mbox區域中設定iFrame。
-
-5. 瀏覽器會要求URL並在頁面中呈現。
-
-## 遠端選件選擇矩陣 {#reference_B23BEDD29DDD47709A7651AFD27E776B}
-
-遠端選件選擇矩陣可協助您決定要選擇哪種型別的遠端選件： [!UICONTROL 現場快取]或[!UICONTROL 現場動態]。
+遠端選件選擇矩陣可協助您決定要選擇的遠端選件型別： **[!UICONTROL 現場快取]**&#x200B;或&#x200B;**[!UICONTROL 現場動態]**。
 
 | 功能 | 站上快取 | 站上動態 |
 |--- |--- |--- |
@@ -179,6 +122,75 @@ ht-degree: 24%
 | 可在頁面上看到 JavaScript | 是 | 否，但可以透過 URL 傳遞 |
 | 產品建議可以包含 JavaScript | 是 | 是 |
 | 產品建議 URL | 絕對或相對 | 相對 |
-| 請求的電腦 | Adobe 伺服器 | 訪客的電腦，具有訪客的 Cookie |
+| 請求的電腦 | Adobe 伺服器 | 訪客的電腦，其中包含訪客的Cookie |
+
+## 從[!UICONTROL 代碼選件]頁面建立遠端選件 {#create-from-code-offers}
+
+在[!UICONTROL 代碼選件]頁面上建立的遠端選件會參考在CMS或其他系統中託管的內容，因此[!DNL Target]可以在活動中傳遞此內容。
+
+1. 按一下&#x200B;**[!UICONTROL 「選件」]**，然後選取&#x200B;**[!UICONTROL 「代碼選件」]**&#x200B;索引標籤。
+1. 按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
+
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/remote_offer_2.png)
+
+1. 在&#x200B;**[!UICONTROL 建立遠端選件]**&#x200B;對話方塊中，輸入選件的描述性名稱。
+
+   描述性名稱可協助使用者在[!UICONTROL 選件]資料庫中快速找到選件。
+
+1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+
+1. Select URL型別，**[!UICONTROL 現場快取]**&#x200B;或&#x200B;**[!UICONTROL 現場動態]**。 請參閱[站上快取與站上動態URL](#url-type)。
+
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/remote_offer_1.png)
+
+1. 輸入選件的遠端URL。
+
+1. 按一下&#x200B;**[!UICONTROL 建立]**。
+
+## 在[!UICONTROL 表單式體驗撰寫器]中建立遠端選件 {#create-from-form-composer}
+
+在[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建置活動時，也可以建立遠端選件，以直接在該活動的位置使用裝載的內容。
+
+1. 建立活動時，請選取位置以顯示&#x200B;**[!UICONTROL 內容]**&#x200B;區段。
+
+1. 按一下&#x200B;**[!UICONTROL 內容]**&#x200B;下拉式清單，按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg) ），然後按一下&#x200B;**[!UICONTROL 變更遠端選件]**。
+
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/remote_offer_3.png)
+
+1. 按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
+
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/remote_offer_4.png)
+
+1. 輸入優惠方案的描述性名稱。
+
+   描述性名稱可協助使用者在[!UICONTROL Assets]資料庫中快速找到選件。
+
+1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+
+1. Select URL型別，**[!UICONTROL 現場快取]**&#x200B;或&#x200B;**[!UICONTROL 現場動態]**。 請參閱[站上快取與站上動態URL](#url-type)。
+
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/remote_offer_1.png)
+
+1. 輸入選件的遠端URL。
+
+1. 按一下&#x200B;**[!UICONTROL 建立]**。
+
+## 在活動中使用遠端選件 {#use-remote-offers}
+
+遠端選件套用至[[!UICONTROL 表單式體驗撰寫器]](/help/main/c-experiences/form-experience-composer.md)，這是用來建立體驗和選件的非視覺化介面。 當[!UICONTROL 視覺化體驗撰寫器]無法使用或不實用的情況下，撰寫器在[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標] (XT)、[!UICONTROL Automated Personalization] (AP)及[!UICONTROL Recommendations]活動中相當實用，例如建立使用遠端選件的體驗。 目前無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中套用遠端選件。
+
+1. 在[!UICONTROL 表單式體驗撰寫器]中建立或編輯活動。
+
+   如需詳細逐步指示，請參閱[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)。
+
+1. 指定位置並新增任何必要的對象細分。
+
+1. 按一下&#x200B;**[!UICONTROL 內容]**&#x200B;下拉式清單，按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg) ），然後按一下&#x200B;**[!UICONTROL 變更遠端選件]**。
+
+   ![變更重新導向選件對話方塊，選取一個重新導向選件並新增按鈕](assets/remote_offer_3.png)
+
+1. 在&#x200B;**[!UICONTROL 變更遠端選件]**&#x200B;對話方塊中Select遠端選件，然後按一下&#x200B;**[!UICONTROL 新增]**。
+
+1. 完成活動的設定。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

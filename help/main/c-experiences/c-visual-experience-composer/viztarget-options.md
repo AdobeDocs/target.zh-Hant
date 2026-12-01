@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -226,7 +226,7 @@ VEC會將其動作分組為功能表選項，以加速工作：
 * 設定文字的屬性（粗體、斜體、底線或刪除線） （ ![選擇文字屬性圖示](/help/main/assets/icons/Text.svg) ）。
 * 設定文字的對齊方式（靠左、置中、靠右或左右對齊） （ ![文字對齊方式圖示](/help/main/assets/icons/TextAlignCenter.svg) ）。
 * 插入連結（ ![插入連結圖示](/help/main/assets/icons/Link.svg) ）。
-* 以HTML選件[體驗片段](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)或[建議](/help/main/c-recommendations/recommendations-as-an-offer.md)取代內容。
+* 以HTML選件[體驗片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)或[建議](/help/main/c-recommendations/recommendations-as-an-offer.md)取代內容。
 * 編輯HTML （![插入HTML圖示](/help/main/assets/icons/Code.svg) ）。
 * 新增個人化（![新增Personalization圖示](/help/main/assets/icons/PersonalizationField.svg) ）。
 * 刪除文字（ ![刪除圖示](/help/main/assets/icons/Delete.svg) ）。
