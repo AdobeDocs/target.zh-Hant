@@ -61,9 +61,9 @@ Select您的活動的報告來源，[!DNL Target]、[!DNL Adobe Analytics]或[!D
 
 選擇報表來源時，請考量下列資訊:
 
-* **[!DNL Adobe Target]**：如果在此將報表來源設為&#x200B;**[!DNL Target]**，便不允許建立或啟用使用[!DNL Analytics]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;]**將報表來源變更為**[!UICONTROL  Select。
-* **[!DNL Adobe Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;]**將報表來源變更為**[!UICONTROL  Select。
-* **[!DNL Adobe Customer Journey Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Customer Journey Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;]**將報表來源變更為**[!UICONTROL  Select。
+* **[!DNL Adobe Target]**：如果在此將報表來源設為&#x200B;**[!DNL Target]**，便不允許建立或啟用使用[!DNL Analytics]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;**將報表來源變更為** Select。
+* **[!DNL Adobe Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Customer Journey Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;**將報表來源變更為** Select。
+* **[!DNL Adobe Customer Journey Analytics]**：如果在此將報表來源設為&#x200B;**[!DNL Customer Journey Analytics]**，便不允許建立或啟用使用[!DNL Target]或[!DNL Analytics]作為報表來源的活動。 您必須針對每個活動&#x200B;**將報表來源變更為** Select。
 * **每個活動的Select**：如果在此將每個活動的報表來源設為&#x200B;**[!UICONTROL Select]**，您可以建立並啟用所選報表來源支援的活動。
 
 在決定您的報表來源時，請考慮下列資訊：

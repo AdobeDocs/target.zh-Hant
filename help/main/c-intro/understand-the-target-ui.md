@@ -153,7 +153,7 @@ ht-degree: 23%
 
    >[!NOTE]
    >
-   >[!UICONTROL 新版本]和內容]的[!UICONTROL 更新是唯一適用於[!DNL Target]的通知類別。 其他類別適用於其他[!DNL Adobe]解決方案。
+   >[!UICONTROL 新版本]和內容的更新是唯一適用於[!DNL Target]的通知類別。 其他類別適用於其他[!DNL Adobe]解決方案。
 
 1. Select您想要看到警示的通知，會顯示在瀏覽器中。
 

@@ -31,7 +31,7 @@ ht-degree: 3%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解更新的[!DNL Adobe Target]視覺化體驗撰寫器&#x200B;]**(VEC)的選項：導軌、**[!UICONTROL &#x200B;設計&#x200B;]**畫布、影像、文字和HTML的編輯選項，以及DOM路徑。**[!UICONTROL 
+**在此頁面上：**&#x200B;瞭解更新的[!DNL Adobe Target]視覺化體驗撰寫器&#x200B;**(VEC)的選項：導軌、**&#x200B;[!UICONTROL &#x200B;設計&#x200B;]&#x200B;**畫布、影像、文字和HTML的編輯選項，以及DOM路徑。**
 
 >[!ENDSHADEBOX]
 
@@ -63,7 +63,7 @@ VEC左側的[!UICONTROL 體驗]邊欄會管理活動的體驗：它會檢視、�
 
 * **檢視體驗**：按一下體驗，即可在[!UICONTROL 設計]畫布中顯示。
 * **新增體驗**：按一下&#x200B;**[!UICONTROL 新增]**&#x200B;圖示（![新增圖示](/help/main/assets/icons/Add.svg)）以建立體驗，然後視需要加以設定。
-* **重新命名體驗**：按一下&#x200B;**[!UICONTROL 重新命名]**&#x200B;圖示（![重新命名圖示](/help/main/assets/icons/Rename.svg)）以顯示[!UICONTROL 重新命名體驗]對話方塊。 指定新名稱，然後按一下[儲存]。****
+* **重新命名體驗**：按一下&#x200B;**[!UICONTROL 重新命名]**&#x200B;圖示（![重新命名圖示](/help/main/assets/icons/Rename.svg)）以顯示[!UICONTROL 重新命名體驗]對話方塊。 指定新名稱，然後按一下[儲存]。**&#x200B;**
 * **複製、刪除或重新導向體驗**：按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmall.svg) ），然後選擇&#x200B;**[!UICONTROL 複製]**、**[!UICONTROL 刪除]**&#x200B;或&#x200B;**[!UICONTROL 重新導向至URL]**。
 
 ### 活動設定/設定 {#settings}

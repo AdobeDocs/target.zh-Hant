@@ -30,7 +30,7 @@ ht-degree: 51%
 您可以合併多個流量來源建立一個複雜的目標規則。
 
 1. 在[!DNL Target]介面中，按一下&#x200B;**[!UICONTROL 對象]** > **[!UICONTROL 建立對象]**。
-1. 
+1. &#x200B;
    1. 為對象命名並新增選擇性說明。
 1. 將&#x200B;**[!UICONTROL 流量來源]**&#x200B;拖放至對象產生器窗格。
 
@@ -38,10 +38,10 @@ ht-degree: 51%
 
 1. 按一下&#x200B;**[!UICONTROL 「選取」]**，然後選取下列其中一個選項:
 
-   * 來自Baidu ]**的**[!UICONTROL 
-   * 來自Bing ]**的**[!UICONTROL 
-   * 來自Google ]**的**[!UICONTROL 
-   * 來自Yahoo ]**的**[!UICONTROL 
+   * 來自Baidu **的**
+   * 來自Bing **的**
+   * 來自Google **的**
+   * 來自Yahoo **的**
    * **[!UICONTROL 反向連結登陸頁面： URL]**
    * **[!UICONTROL 反向連結登陸頁面：網域]**
    * **[!UICONTROL 反向連結登陸頁面：查詢]**

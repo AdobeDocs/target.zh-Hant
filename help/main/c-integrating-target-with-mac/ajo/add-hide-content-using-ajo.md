@@ -98,7 +98,7 @@ ht-degree: 2%
 
    ![後退箭號](/help/main/c-integrating-target-with-mac/ajo/assets/back-arrow.png)
 
-1. 按一下[檢閱]以啟動&#x200B;]**，確定一切如預期顯示，然後按一下[啟動]。****。**[!UICONTROL 
+1. 按一下[檢閱]以啟動&#x200B;**，確定一切如預期顯示，然後按一下[啟動]。**&#x200B;**。**
 
 ## 檢視報告
 
