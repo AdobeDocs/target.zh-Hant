@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target] 發行說明 (最新)
 
 探索[!DNL Adobe Target]的最新功能、增強功能和修正。 這些發行說明也涵蓋了[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js和其他平台元件（如適用）的更新。
 
 問題編號（例如TGT-12345）供[!DNL Adobe]內部使用。
+
+## [!DNL Target Standard/Premium] 26.12.1 （2026年12月10日）
+
+<table>
+<thead>
+<tr>
+<th><strong>「對象」和「選件」資料庫中新增了同事功能表</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>如果您的組織可以存取[!DNL Coworker]，<strong>對象</strong>資料庫中的每個對象，以及<strong>選件</strong>資料庫中的每個代碼選件，現在都會有<strong>詢問同事</strong>功能表。 選擇問題以開啟包含所選對象或選件相關提示的[!DNL Coworker]，或選擇最後一個專案以開始與對象或選件聊天作為內容。</p>
+<ul>
+<li>針對在[!DNL Target]中建立的對象，功能表可協助您說明對象規則、建立改良的復本、尋找重複或重疊對象，以及檢查對象的使用位置。 如需詳細資訊，請參閱<a href="../c-target/c-audiences/audiences.md#coworker">使用對象清單中的同事</a>。</li>
+<li>針對代碼選件，功能表可協助您檢查選件是否有錯誤、撰寫A/B測試變體、個人化對象的選件、將選件複製到另一個工作區，以及檢查選件的使用位置。 如需詳細資訊，請參閱<a href="../c-experiences/c-manage-content/assets-working.md#coworker">使用代碼選件程式庫中的同事</a>。</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>問題參考：TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 （2026年11月12日）
 
