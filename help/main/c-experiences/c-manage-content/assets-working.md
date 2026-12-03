@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # 使用程式庫中的內容 {#work-with-offers}
@@ -58,6 +58,23 @@ ht-degree: 3%
 * **[!UICONTROL 複製]**：按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示> **[!UICONTROL 複製]**&#x200B;以複製選件。 接著編輯的副本會變成類似的新選件。
 * **[!UICONTROL 刪除]**：按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示> **[!UICONTROL 刪除]**&#x200B;以刪除選件或資料夾。 請參閱[刪除專案](#delete)時的考量事項。
 * **[!UICONTROL 移動]**：按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示> **[!UICONTROL 移動]**，瀏覽至選件或資料夾的目的地，然後按一下&#x200B;**[!UICONTROL 移動]**。 例如，將一個或多個資料夾移至另一個資料夾會建立子資料夾。
+
+## 使用代碼選件資料庫中的同事 {#coworker}
+
+如果您擁有與貴組織[!DNL Coworker]的存取權，**[!UICONTROL 代碼選件]**&#x200B;頁面會在每個選件旁提供&#x200B;**[!UICONTROL 詢問同事]**&#x200B;功能表。 活動的選件選擇器中、**[!UICONTROL 影像選件]**&#x200B;頁面上，或是[!DNL Visual]和[!DNL Offer Decisions]選件沒有功能表。
+
+![優惠方案清單的同事功能表](assets/offers_coworker.png){zoomable="yes"}
+
+選擇下列其中一個專案，以開啟有該優惠方案相關問題的[!DNL Coworker]：
+
+* **[!UICONTROL 檢查此選件是否有錯誤]**：請[!DNL Coworker]說明選件向訪客顯示的內容，並檢查它是否有HTML損壞或JSON無效、缺少連結以及無法解析的個人化權杖。 此專案適用於HTML和JSON選件，包括AEM選件。
+* **[!UICONTROL 撰寫A/B測試變體]**：讓[!DNL Coworker]撰寫A/B測試之優惠方案的三個變體，每個變體都有假設。 此專案適用於HTML和JSON選件，AEM選件除外。
+* **[!UICONTROL 為我的對象個人化]**：請[!DNL Coworker]為您最符合選件的三個對象提供建議，並為每個對象撰寫選件版本。 此專案適用於HTML和JSON選件，AEM選件除外。
+* **[!UICONTROL 複製到另一個工作區]**：請[!DNL Coworker]將選件複製到另一個可以編輯的工作區。 此專案僅在您可以編輯選件和其他工作區時可用，不適用於AEM選件。
+* **[!UICONTROL 檢查此選件的使用位置]**：請[!DNL Coworker]列出使用選件的活動和體驗，並標示對選件進行變更將影響的已上線活動。
+* **[!UICONTROL 向同事詢問此優惠方案]**：以優惠方案作為內容開啟[!DNL Coworker]，然後詢問您自己的問題。
+
+如需可用技能的詳細資訊，請參閱[Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)。
 
 ## [!UICONTROL 影像選件]選項 {#image-offers-options}
 

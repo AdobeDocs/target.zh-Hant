@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # 開始建立對象
 
@@ -37,7 +37,7 @@ ht-degree: 27%
 * [建立活動特定對象](/help/main/c-target/creating-activity-only-audience.md)並鎖定該對象
 * [結合多個對象](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)以建立隨選對象
 
-您也可以在[!DNL Target]和其他[!DNL Adobe Experience Cloud]應用程式中，使用[!DNL Adobe Analytics]所收集的對象資料進行即時目標定位和個人化。 請參閱&#x200B;*Experience Cloud中央介面元件*&#x200B;指南中的[Experience Cloud對象](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hant&?lang=zh-Hant)。
+您也可以在[!DNL Target]和其他[!DNL Adobe Experience Cloud]應用程式中，使用[!DNL Adobe Analytics]所收集的對象資料進行即時目標定位和個人化。 請參閱&#x200B;*Experience Cloud中央介面元件*&#x200B;指南中的[Experience Cloud對象](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hant)。
 
 [!DNL Target]中有兩種型別的對象：
 
@@ -63,7 +63,7 @@ ht-degree: 27%
 
   >[!NOTE]
   >
-  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}的所有[!DNL Target]客戶都可使用[!DNL Adobe Experience Platform]來源。 來自[!DNL Adobe Experience Platform]的可用對象可依原樣使用，或將[與現有對象](/help/main/c-target/combining-multiple-audiences.md)結合。
+  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}的所有[!DNL Target]客戶都可使用[!DNL Adobe Experience Platform]來源。 來自[!DNL Adobe Experience Platform]的可用對象可依原樣使用，或將[與現有對象](/help/main/c-target/combining-multiple-audiences.md)結合。
   >
   >使用者在[!DNL Target]中必須具有[!UICONTROL 核准者]或以上狀態才能在AEP/RTCDP ([!DNL Real-time Customer Data Platform])中設定[!DNL Target] [!UICONTROL 目的地]卡片。
   >
@@ -80,11 +80,28 @@ ht-degree: 27%
 
 使用[!UICONTROL 篩選器]按鈕依來源篩選[!UICONTROL 對象]清單： [!DNL Adobe Target]、[!DNL Adobe Target Classic]、[!DNL Experience Cloud]和[!DNL Adobe Experience Platform]。
 
-[!UICONTROL 對象]清單![&#128279;](assets/filters.png)中的篩選器選項
+[!UICONTROL 對象]清單](assets/filters.png)中的![篩選器選項
 
 使用[!UICONTROL 搜尋對象]方塊來搜尋您的[!UICONTROL 對象]清單。 您可以搜尋對象名稱的任何部分，或您可以將特定字串放在引號內。
 
-您可以依對象名稱或上次修改日期來排序[!UICONTROL 「對象」]清單。 若要依名稱排序，請按一下欄標題，然後選擇依遞增或遞減順序來顯示客群。
+您可以依對象名稱或上次修改日期來排序[!UICONTROL 「對象」]清單。 若要依名稱排序，請按一下欄標題，然後選擇依遞增或遞減順序來顯示對象。
+
+## 使用受眾清單中的同事 {#coworker}
+
+如果您的組織可以存取[!DNL Coworker]，[!UICONTROL 對象]清單會在[!DNL Target]中建立的每個對象旁提供&#x200B;**[!UICONTROL 詢問同事]**&#x200B;功能表。 功能表不適用於匯入的對象、僅限於此活動的對象或活動的對象選擇器。
+
+![對象清單的同事功能表](assets/audience_coworker.png){zoomable="yes"}
+
+選擇下列其中一個專案，以開啟[!DNL Coworker]並詢問關於該對象的問題：
+
+* **[!UICONTROL 說明此對象的規則]**：請[!DNL Coworker]以簡單的語言說明對象的規則。
+* **[!UICONTROL 建立改善的復本]**：讓[!DNL Coworker]根據選取的對象建立新對象，並提出改善建議。 此專案僅在您可以編輯和複製對象時可用。
+* **[!UICONTROL 尋找重複或重疊的對象]**：讓[!DNL Coworker]將對象的規則與資料庫中的其他對象進行比較，並建議要合併、保留或刪除這些對象。
+* **[!UICONTROL 檢查此對象的使用位置]**：請[!DNL Coworker]列出使用對象的活動，並標示對象變更將影響的已上線活動。
+* **[!UICONTROL 向同事詢問此對象]**：開啟[!DNL Coworker]，將對象作為內容，然後詢問您自己的問題。
+
+
+如需可用技能的詳細資訊，請參閱[Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)。
 
 ## 檢視對象定義 {#section_11B9C4A777E14D36BA1E925021945780}
 
@@ -98,7 +115,7 @@ ht-degree: 27%
 
 ![活動 > 客群定義](assets/view-details-activity-overview.png)
 
-對象定義卡片會顯示對象的型別、來源和屬性。 按一下[檢視完整詳細資料] **檢視參考該對象的其他活動（如果適用）。**&#x200B;如果您從活動的[!UICONTROL 總覽]頁面檢視對象定義卡，請按一下&#x200B;**[!UICONTROL 對象使用情形]**。
+對象定義卡片會顯示對象的型別、來源和屬性。 按一下[檢視完整詳細資料] ]**檢視參考該對象的其他活動（如果適用）。**[!UICONTROL &#x200B;如果您從活動的[!UICONTROL 總覽]頁面檢視對象定義卡，請按一下&#x200B;**[!UICONTROL 對象使用情形]**。
 
 對象使用資訊可協助您在編輯對象時避免對其他活動造成意外影響。 資訊包括[!UICONTROL 已上線的活動]、[!UICONTROL 非使用中的活動]、[!UICONTROL 已封存的活動]和[!UICONTROL 正在同步的活動]。 此功能適用於所有對象（資料庫對象和[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)）。
 
