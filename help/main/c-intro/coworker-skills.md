@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -47,7 +47,7 @@ ht-degree: 2%
 
 **Target**&#x200B;外掛程式提供下列技能：
 
-* **目標瀏覽**
+* **瀏覽目標實體**
 
   提供Target實體（包括活動、對象、選件和相關設定）的唯讀探索、檢查和計數。
 
@@ -75,7 +75,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標設計**
+* **管理目標實體**
 
   建立及設定活動和選件、產生QA URL，以及作者或最佳化選件內容。
 
@@ -89,7 +89,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標VEC**
+* **目標視覺化體驗撰寫器**
 
   建立和編輯視覺化體驗撰寫器活動及其頁面傳送對象。
 
@@ -103,7 +103,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標設定**
+* **設定Target活動**
 
   指南會完成A/B、體驗鎖定目標或視覺化體驗撰寫器活動的建立，包括先決條件、排程、QA和啟動。
 
@@ -131,7 +131,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標策略專家**
+* **目標策略**
 
   分析過去Target資料中的成功模式，並建議未來的測試。
 
@@ -145,7 +145,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標測試電腦**
+* **計算目標測試大小**
 
   針對轉換和收入量度，計畫A/B/n範例大小、持續時間和可偵測提升度，並針對多項比較採取Bonferroni校正。
 
@@ -173,7 +173,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標對象撰寫器**
+* **撰寫目標對象**
 
   從自然語言說明或明確規則建立或編輯目標原生對象。
 
@@ -187,7 +187,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標建議**
+* **管理目標建議**
 
   管理與使用Target Recommendations活動和設定。
 
@@ -201,7 +201,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **目標建議診斷**
+* **診斷目標建議**
 
   診斷Recommendations傳送、設定、目錄和摘要問題。
 
