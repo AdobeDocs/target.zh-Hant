@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->此功能僅在[!UICONTROL 表格]檢視中檢視報表時可用。 此功能無法供以[&#x200B; Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的活動使用。
+>此功能僅在&#x200B;**[!UICONTROL 表格]**&#x200B;檢視中檢視報表時可用。 此功能無法供以[&#x200B; Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 的活動使用。
 
 ## 解讀資料 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-下圖顯示[!UICONTROL 提升度界限和信賴等級]資訊：
+下圖顯示&#x200B;**[!UICONTROL 提升度界限和信賴等級]**&#x200B;資訊：
 
 ![平均提升度和可信度等級報表](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ ht-degree: 59%
 在某些情況下，[!DNL Target]不會顯示提升度界限：
 
 * 在任何活動中，當造訪或訪客總數少於 30 時。
-* 針對[!UICONTROL 自動分配]活動，在單一體驗達到60%信賴度之前，不會顯示提升度界限。
+* 針對&#x200B;**[!UICONTROL 自動分配]**&#x200B;活動，在單一體驗達到60%信賴度之前，不會顯示提升度界限。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

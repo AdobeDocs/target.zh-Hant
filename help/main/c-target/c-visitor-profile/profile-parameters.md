@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2523'
-ht-degree: 86%
+source-wordcount: '2513'
+ht-degree: 87%
 ---
 # 個人資料屬性
 
@@ -51,7 +51,7 @@ ht-degree: 86%
 
    | 參數類型 | 說明 |
    |--- |--- |
-   | mbox | 建立 mbox 時透過頁面程式碼直接傳遞。 請參閱&#x200B;*Target開發人員指南*&#x200B;中的[傳遞引數至全域Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hant){target=_blank}。<P>**注意**：[!DNL Target] 具有每個 mbox 呼叫 50 個獨特個人資料屬性的限制。 如果您必須傳遞超過50個設定檔屬性至[!DNL Target]，請使用[!UICONTROL 設定檔更新API]方法來傳遞它們。 如需詳細資訊，請參閱&#x200B;*目標開發人員指南*&#x200B;中的[更新設定檔](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=zh-Hant){target=_blank}。 |
+   | mbox | 建立 mbox 時透過頁面程式碼直接傳遞。 請參閱[傳遞引數至全域Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hant){target=_blank}。<P>**注意**：[!DNL Target] 具有每個 mbox 呼叫 50 個獨特個人資料屬性的限制。 如果您必須傳遞超過50個設定檔屬性至[!DNL Target]，請使用&#x200B;**[!UICONTROL 設定檔更新API]**&#x200B;方法來傳遞它們。 如需詳細資訊，請參閱[更新設定檔](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=zh-Hant){target=_blank}。 |
    | 個人資料 | 直接使用 JavaScript 程式碼片段定義。 這些片段可儲存累積總計 (例如消費者總花費金額)，並在每個 mbox 要求上執行。 請參閱底下的&#x200B;*個人資料指令碼屬性*。 |
 
 ## 個人資料指令碼屬性 {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,13 +64,13 @@ ht-degree: 86%
 
 ## 建立個人資料指令碼 {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-在[!DNL Target]介面的[!UICONTROL 對象]標籤下有設定檔指令碼可供使用。
+在[!DNL Target]介面的&#x200B;**[!UICONTROL 對象]**&#x200B;標籤下有設定檔指令碼可供使用。
 
 若要新增設定檔指令碼，請按一下&#x200B;**[!UICONTROL 設定檔指令碼]**&#x200B;索引標籤、**[!UICONTROL 建立指令碼]**，然後撰寫您的指令碼。
 
 或
 
-若要複製現有的設定檔指令碼，請從[!UICONTROL 設定檔指令碼]清單中，按一下所需指令碼的省略符號圖示，然後按一下&#x200B;**[!UICONTROL 複製]**。
+若要複製現有的設定檔指令碼，請從&#x200B;**[!UICONTROL 設定檔指令碼]**&#x200B;清單中，按一下所需指令碼的省略符號圖示，然後按一下&#x200B;**[!UICONTROL 複製]**。
 
 然後您可以編輯客群以建立類似的客群。
 
@@ -103,9 +103,9 @@ if (mbox.name == 'Track_Interest') {
 
 您可以檢視個人資料指令碼資訊快顯卡，這類似產品建議資訊卡片。 您可以透過設定檔指令碼資訊卡，檢視參考特定設定檔指令碼的活動，及其他實用中繼資料。
 
-例如，若要存取下列個人資料指令碼資訊卡，請從清單中按一下所需個人資料指令碼的[!UICONTROL 資訊]圖示（[!UICONTROL 對象] > [!UICONTROL 個人資料指令碼]）。
+例如，若要存取下列個人資料指令碼資訊卡，請從清單中按一下所需個人資料指令碼的&#x200B;**[!UICONTROL 資訊]**&#x200B;圖示（**[!UICONTROL 對象]** > **[!UICONTROL 個人資料指令碼]**）。
 
-[!UICONTROL 指令碼資訊]索引標籤包含下列資訊：名稱、說明和指令碼。
+**[!UICONTROL 指令碼資訊]**&#x200B;索引標籤包含下列資訊：名稱、說明和指令碼。
 
 ![個人資料指令碼資訊卡](assets/profile_script_info_card.png)
 
@@ -115,9 +115,9 @@ if (mbox.name == 'Track_Interest') {
 
 >[!NOTE]
 >
->[!UICONTROL 指令碼使用方式]索引標籤在以下情況下不會顯示參照所選設定檔指令碼的活動：
+>**[!UICONTROL 指令碼使用方式]**&#x200B;索引標籤在以下情況下不會顯示參照所選設定檔指令碼的活動：
 >
-> * 活動處於[!UICONTROL 草稿]狀態。
+> * 活動處於&#x200B;**[!UICONTROL 草稿]**&#x200B;狀態。
 > * 活動中使用的內容或產品建議會使用指令碼變數 (活動中的內嵌產品建議或產品建議資料庫中的產品建議)。
 
 ## Target 在某些情況下會停用個人資料指令碼 {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -182,7 +182,7 @@ if (mbox.name == 'Track_Interest') {
 
 * **使用 mboxTrace 偵錯工具可偵錯個人資料指令碼。**
 
-  此方法需要授權權杖，您可以在[!UICONTROL 偵錯工具]區段中按一下&#x200B;**[!UICONTROL 目標]** > **[!UICONTROL 管理]** > **[!UICONTROL 實作]** > **[!UICONTROL 產生授權權杖]**&#x200B;即可產生授權權杖。
+  此方法需要授權權杖，您可以在&#x200B;**[!UICONTROL 偵錯工具]**&#x200B;區段中按一下&#x200B;**[!UICONTROL 目標]** > **[!UICONTROL 管理]** > **[!UICONTROL 實作]** > **[!UICONTROL 產生授權權杖]**&#x200B;即可產生授權權杖。
 
   然後，將這兩個參數加入頁面 URL 的「?」後面：`mboxTrace=window&authorization=YOURTOKEN`。
 

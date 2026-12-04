@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # 建立A/B測試活動 {#create-ab-activity}
@@ -46,7 +46,7 @@ ht-degree: 10%
 >
 >除了&#x200B;**[!UICONTROL 手動]** （預設） **[!UICONTROL A/B測試]**&#x200B;活動（本文中討論）之外，[!DNL Target]還提供另外兩種型別的&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動： **[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]**。
 >
->檢視&#x200B;*A/B測試總覽*&#x200B;中的[A/B測試活動型別](/help/main/c-activities/t-test-ab/test-ab.md#types)。
+>檢視[A/B測試活動的型別](/help/main/c-activities/t-test-ab/test-ab.md#types)。
 
 活動會遵循VEC中的三步驟引導式工作流程：
 

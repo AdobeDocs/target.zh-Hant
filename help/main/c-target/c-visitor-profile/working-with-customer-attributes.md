@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1617'
-ht-degree: 29%
+source-wordcount: '1572'
+ht-degree: 30%
 ---
 # 客戶屬性
 
@@ -49,8 +49,8 @@ ht-degree: 29%
 
 使用客戶屬性和[!DNL Target]時請考量下列資訊：
 
-* 您必須符合一些先決條件要求，才能在[!DNL People]服務中使用[!UICONTROL 客戶屬性]功能。 如需詳細資訊，請參閱&#x200B;*Experience Cloud介面與管理*&#x200B;指南中[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hant#section_BD38693AFBF34926BA28E964963B4EA0)的「上傳客戶屬性的先決條件」。
-* 請注意檔案上傳的限制，如&#x200B;*Experience Cloud介面與管理*&#x200B;指南中的[客戶屬性資料檔與來源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)所述。 最佳做法：
+* 您必須符合一些先決條件要求，才能在[!DNL People]服務中使用&#x200B;**[!UICONTROL 客戶屬性]**&#x200B;功能。 如需詳細資訊，請參閱[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hant#section_BD38693AFBF34926BA28E964963B4EA0)。
+* 請注意檔案上傳的限制，如[客戶屬性資料檔案和來源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)中所述。 最佳做法：
 
   * 上傳單一大型檔案（在指定的[限制內](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)）。 單一大型檔案比多個較小檔案更適合。
   * 如果您必須將上傳分割成數個檔案，請在提交新檔案之前確保檔案已完全處理。 在提交批次中的下一個檔案之前，請確定批次中的每個檔案都已完全處理。
@@ -79,7 +79,7 @@ ht-degree: 29%
 
 ![crm工作流程](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-您可以在&#x200B;*Experience Cloud介面與管理*&#x200B;指南的[建立客戶屬性來源及上傳資料檔案](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=zh-Hant)中找到完成下列每項工作的詳細指示。
+您可以在[建立客戶屬性來源及上傳資料檔案](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=zh-Hant)中找到完成下列各工作的詳細指示。
 
 1. 建立資料檔案。
 
@@ -138,7 +138,7 @@ ht-degree: 29%
 
 ### 建立目標定位對象
 
-在[!DNL Target]中，您可在建立對象時，從[!UICONTROL 訪客設定檔]區段選取客戶屬性。 清單中的所有客戶屬性都會具備字首 &lt; data_source_name >。 視需要將這些屬性與其他資料屬性結合，以建立客群。
+在[!DNL Target]中，您可在建立對象時，從&#x200B;**[!UICONTROL 訪客設定檔]**&#x200B;區段選取客戶屬性。 清單中的所有客戶屬性都會具備字首 &lt; data_source_name >。 視需要將這些屬性與其他資料屬性結合，以建立客群。
 
 ![目標客群](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 
@@ -162,11 +162,11 @@ ht-degree: 29%
 
 ### 使用Experience Cloud ID服務
 
-如果您使用Experience Cloud ID服務，您必須設定客戶ID和驗證狀態，才能使用目標定位中的客戶屬性。 如需詳細資訊，請參閱&#x200B;*Experience Cloud ID服務*&#x200B;指南中的[客戶ID和驗證狀態](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=zh-Hant)。
+如果您使用Experience Cloud ID服務，您必須設定客戶ID和驗證狀態，才能使用目標定位中的客戶屬性。 如需詳細資訊，請參閱[客戶ID與驗證狀態](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=zh-Hant)。
 
 如需在[!DNL Target]中使用客戶屬性的詳細資訊，請參閱下列資源：
 
-* 在&#x200B;*Experience Cloud介面與管理*&#x200B;指南中[建立及上傳客戶屬性資料](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hant)
+* [建立及上傳客戶屬性資料](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hant)
 
 ## 客戶經常遇到的問題 {#section_BE0F70E563F64294B17087DE2BC1E74C}
 

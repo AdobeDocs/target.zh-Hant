@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -59,6 +59,6 @@ ht-degree: 13%
 
    按一下&#x200B;**[!UICONTROL 新增頁面]** （![新增圖示](/help/main/assets/icons/Add.svg)）以新增其他頁面，指定頁面名稱和URL，然後按一下&#x200B;**[!UICONTROL 儲存]**。
 
-1. 使用[!UICONTROL 視覺化體驗撰寫器]來設計選件在每個頁面上的外觀。
+1. 使用&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;來設計選件在每個頁面上的外觀。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

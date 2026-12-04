@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何開啟[!UICONTROL 視覺化體驗撰寫器] (VEC)、編輯體驗及管理頁面載入。
+**在此頁面上：**&#x200B;瞭解如何開啟&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)、編輯體驗及管理頁面載入。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]中的[!UICONTROL 視覺化體驗撰寫器] (VEC)是WYSIWYG編輯器，可直接在網站和行動網頁上建立和測試個人化體驗，無需編輯程式碼。
+[!DNL Adobe Target]中的&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)是WYSIWYG編輯器，可直接在網站和行動網頁上建立和測試個人化體驗，無需編輯程式碼。
 
 [!DNL Target]活動的體驗和選件是透過拖放元素、交換內容及變更頁面版面配置所建立。 撰寫器也提供用於編輯HTML和JavaScript的選項。
 
 ## 瀏覽器需求 {#browser-requirements}
 
-[!DNL Adobe Target]介面支援[!DNL Safari]。 可在[!DNL Safari]中建立表單式活動，其所有功能均可使用，但VEC和[!UICONTROL 增強體驗撰寫器] (EEC)除外。 如果在[!DNL Safari]中開啟VEC，覆蓋會提示使用者切換至[!DNL Google Chrome]以編輯體驗。
+[!DNL Adobe Target]介面支援[!DNL Safari]。 可在[!DNL Safari]中建立表單式活動，其所有功能均可使用，但VEC和&#x200B;**[!UICONTROL 增強體驗撰寫器]** (EEC)除外。 如果在[!DNL Safari]中開啟VEC，覆蓋會提示使用者切換至[!DNL Google Chrome]以編輯體驗。
 
 [!DNL Firefox]之類的瀏覽器可能會封鎖包含混合內容的頁面，例如安全網站內的不安全頁面，使其無法在VEC中顯示。 如果頁面未顯示，請按一下瀏覽器位址列中URL旁的圖示，然後按一下&#x200B;**[!UICONTROL 停用此頁面的保護]**。 此問題不會影響頁面向網站訪客顯示的方式。
 
 ## 開啟VEC {#open-the-vec}
 
-若要設定預設在VEC中開啟的頁面，請在[!DNL Target] **[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**&#x200B;索引標籤上輸入預設的[!UICONTROL 視覺化體驗撰寫器] URL。 若未設定預設URL，VEC會開啟一個空白頁面，您可在此指定URL。
+若要設定預設在VEC中開啟的頁面，請在[!DNL Target] **[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**&#x200B;索引標籤上輸入預設的&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** URL。 若未設定預設URL，VEC會開啟一個空白頁面，您可在此指定URL。
 
 ![反白顯示視覺化體驗撰寫器標籤的管理頁面，顯示預設URL、增強體驗撰寫器和載入混合內容設定](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ ht-degree: 0%
 * 更正錯誤輸入的頁面URL
 * 在VEC中載入頁面之前，啟用或停用JavaScript
 * 將範本測試規則新增至&#x200B;**[!UICONTROL 頁面傳送]**&#x200B;條件
-* 透過EEC或僅限iframe模式載入頁面時，覆寫全域[!UICONTROL 增強體驗撰寫器] (EEC)切換按鈕
+* 透過EEC或僅限iframe模式載入頁面時，覆寫全域&#x200B;**[!UICONTROL 增強體驗撰寫器]** (EEC)切換按鈕
 
 取消頁面載入後，就可以在活動中的體驗之間切換，而不需要等候頁面載入。 按一下「重新載入&#x200B;**&#x200B;**」以再次在VEC中顯示頁面。
 

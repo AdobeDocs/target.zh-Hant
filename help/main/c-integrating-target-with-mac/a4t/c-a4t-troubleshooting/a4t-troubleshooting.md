@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # 針對 Analytics 和 [!DNL Target] 整合 (A4T) 進行疑難排解 {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ ht-degree: 24%
 
 **此為未特定於[!DNL Target]的量度所預期。**
 
-報表中可能會顯示「[!UICONTROL 未指定]」事件列，視用來顯示資料的量度而定。
+根據用來顯示資料的量度，報表中可以顯示&#x200B;**[!UICONTROL 未指定]**&#x200B;事件列。
 
-一般而言，在報表中選取不是[!DNL Target]專屬的通用量度時（例如，**[!UICONTROL 頁面檢視次數]**、**[!UICONTROL 造訪次數]**&#x200B;或&#x200B;**[!UICONTROL 不重複訪客]**），就會顯示此列。 在此案例中，「[!UICONTROL 未指定]」列包含所有未與[!DNL Target]活動相關聯的頁面檢視、造訪和不重複訪客。
+一般而言，在報表中選取不是[!DNL Target]專屬的通用量度時（例如，**[!UICONTROL 頁面檢視次數]**、**[!UICONTROL 造訪次數]**&#x200B;或&#x200B;**[!UICONTROL 不重複訪客]**），就會顯示此列。 在此情況下，**[!UICONTROL 未指定]**&#x200B;列會包含所有未與[!DNL Target]活動相關聯的頁面檢視、造訪和不重複訪客。
 
-該列沒有[!DNL Target]相關的資訊（例如，沒有訪客、造訪次數或曝光數）。 如需詳細資訊，請參閱 *Analytics 技術備忘稿*&#x200B;中[報表中的「未指定」、「無」、「其他」和「未知」](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=zh-Hant)。
+該列沒有[!DNL Target]相關的資訊（例如，沒有訪客、造訪次數或曝光數）。 如需詳細資訊，請參閱報告[&#128279;](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=zh-Hant)中的「未指定」、「無」、「其他」和「未知」。
 
-在報表中選取[!DNL Target]特定量度時，未顯示[!UICONTROL 未指定]列。 避免報表中出現該列的唯一方法是在從該頁面傳送的每個要求上設定[!DNL Target]呼叫，這既不常見，也非必要。
+在報表中選取[!DNL Target]特定量度時，**[!UICONTROL 未指定]**&#x200B;列不會顯示。 避免報表中出現該列的唯一方法是在從該頁面傳送的每個要求上設定[!DNL Target]呼叫，這既不常見，也非必要。
 
 +++
 

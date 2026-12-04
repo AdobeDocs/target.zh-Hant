@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '668'
+source-wordcount: '658'
 ht-degree: 19%
 ---
 # 開始使用A/B測試 {#test-ab}
@@ -65,7 +65,7 @@ ht-degree: 19%
 | 活動類型 | 說明 |
 | --- | --- |
 | **[!UICONTROL 手動A/B測試]** | 比較兩個或多個體驗，以瞭解哪個體驗最能改善整個預先指定的測試期間的轉換。<P>本節說明如何設定手動&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動，但其他型別的&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動的步驟類似。 |
-| **[!UICONTROL 自動分配]** | 從兩個或多個體驗中識別獲勝者，然後將流量重新導向獲勝者，以隨著測試執行和學習增加轉換。<P>若要瞭解使用&#x200B;**[!UICONTROL 自動分配]**&#x200B;活動的好處，請參閱&#x200B;*中的[自動分配](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate)您應該執行A/B測試*&#x200B;多久以及[自動分配總覽](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)。 |
+| **[!UICONTROL 自動分配]** | 從兩個或多個體驗中識別獲勝者，然後將流量重新導向獲勝者，以隨著測試執行和學習增加轉換。<P>若要瞭解使用&#x200B;**[!UICONTROL 自動分配]**&#x200B;活動的好處，請參閱[自動分配](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate)和[自動分配總覽](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)。 |
 | ![進階徽章](/help/main/assets/premium.png) **[!UICONTROL 自動鎖定目標]** | 使用進階機器學習來個人化內容，並透過識別多個高效能、行銷人員定義的體驗來促進轉換。 接著，系統會根據訪客的個別客戶設定檔與類似訪客先前的行為，提供量身打造的最佳體驗。<P>如需詳細資訊，請參閱[自動鎖定目標](/help/main/c-activities/auto-target/auto-target-to-optimize.md)。 |
 
 如需關於哪些&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動適合您的詳細資訊，請參閱互動式[Adobe Target活動指南PDF](/help/main/c-activities/target-activities-guide.md)。

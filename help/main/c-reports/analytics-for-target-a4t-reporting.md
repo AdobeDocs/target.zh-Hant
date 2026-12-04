@@ -16,13 +16,21 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '86'
-ht-degree: 65%
+source-wordcount: '102'
+ht-degree: 14%
 ---
-# Analytics for Adobe Target (A4T) 報告
+# Analytics for Adobe Target (A4T) 報告 {#analytics-for-target-reporting}
 
-使用 Analytics 做為您的 Target (A4T) 報表來源，可讓您存取 Target 活動的 Analytics 報表。
+>[!BEGINSHADEBOX]
 
-如需 A4T 報表的詳細資訊，請參閱 [Adobe Analytics 作為 Adobe Target (A4T) 的報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)一節中的 [&#x200B; A4T 報表](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)。
+**在此頁面上：**&#x200B;瞭解Analytics報表如何讓您在Analytics為報表來源時，存取[!DNL Target]活動的資料。
+
+>[!ENDSHADEBOX]
+
+當[!DNL Adobe Analytics]是[!DNL Target] (A4T)的報告來源時，您可以存取您[!DNL Target]活動的[!DNL Analytics]報告。
+
+➡️進一步瞭解[A4T報告](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)
+
+➡️進一步瞭解如何使用[Adobe Analytics做為Adobe Target (A4T)的報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)

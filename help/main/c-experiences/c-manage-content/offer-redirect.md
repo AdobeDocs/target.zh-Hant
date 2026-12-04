@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >在啟動使用重新導向選件的測試之前，請先洽詢實作顧問。
 
-重新導向選件會將訪客傳送至不同頁面，而非變更頁面中的內容片段。 它適合兩個完全不同頁面的比較，其中A/B測試會比較頁面A與頁面B。[!UICONTROL A/B測試]活動有兩個體驗：一個指向預設頁面A，另一個使用重新導向選件將訪客傳送至頁面B。
+重新導向選件會將訪客傳送至不同頁面，而非變更頁面中的內容片段。 它適合兩個完全不同頁面的比較，其中A/B測試會比較頁面A與頁面B。**[!UICONTROL A/B測試]**&#x200B;活動有兩個體驗：一個指向預設頁面A，另一個使用重新導向選件將訪客傳送至頁面B。
 
 重新導向選件會執行可重新導向瀏覽器的JavaScript程式碼。 程式碼使用`window.location.replace();`方法，所以訪客被重新導向的來源頁面不會儲存在瀏覽器記錄中。 因此，訪客仍可使用瀏覽器的後退按鈕。 若要傳遞登入頁面的反向連結值，請使用HTML選件，而非重新導向選件。
 
 >[!NOTE]
 >
->* 可在&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**&#x200B;頁面或[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建立重新導向選件。 無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中建立或套用這些內容，因為內容會插入到[!DNL Target]要求位置，而此位置很可能不適合全域[!DNL Target]要求。
+>* 可在&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**&#x200B;頁面或[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建立重新導向選件。 無法在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中建立或套用這些內容，因為內容會插入到[!DNL Target]要求位置，而此位置很可能不適合全域[!DNL Target]要求。
 >
 >* 重新導向選件無法用於AJAX mbox (`mboxUpdate`)。
 >
@@ -81,7 +81,7 @@ ht-degree: 1%
 
 ## 從[!UICONTROL 代碼選件]頁面建立重新導向選件 {#create-from-code-offers}
 
-在[!UICONTROL 代碼選件]頁面上建立的重新導向選件會將訪客傳送到不同頁面，例如比較A/B測試中兩個完全不同的頁面。
+在&#x200B;**[!UICONTROL 代碼選件]**&#x200B;頁面上建立的重新導向選件會將訪客傳送到不同頁面，例如比較A/B測試中兩個完全不同的頁面。
 
 1. 按一下&#x200B;**[!UICONTROL 「選件」]**，然後選取&#x200B;**[!UICONTROL 「代碼選件」]**&#x200B;索引標籤。
 
@@ -91,9 +91,9 @@ ht-degree: 1%
 
 1. 輸入優惠方案的描述性名稱。
 
-   描述性名稱可協助使用者在[!UICONTROL Assets]資料庫中快速找到選件。
+   描述性名稱可協助使用者在&#x200B;**[!UICONTROL Assets]**&#x200B;資料庫中快速找到選件。
 
-1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)。
 
 1. 輸入要重新導向之內容或目的地的絕對URL。
 
@@ -119,7 +119,7 @@ ht-degree: 1%
 
 1. 輸入優惠方案的描述性名稱。
 
-   描述性名稱可協助使用者在[!UICONTROL Assets]資料庫中快速找到選件。
+   描述性名稱可協助使用者在&#x200B;**[!UICONTROL Assets]**&#x200B;資料庫中快速找到選件。
 
 1. 輸入要重新導向之內容或目的地的絕對URL。
 
@@ -131,9 +131,9 @@ ht-degree: 1%
 
 ## 在活動中使用重新導向選件 {#use-redirect-offers}
 
-重新導向選件已套用至[[!UICONTROL 表單式體驗撰寫器]](/help/main/c-experiences/form-experience-composer.md)，這是用來建立體驗和選件的非視覺化介面。 當[!UICONTROL 視覺化體驗撰寫器]無法使用或不實用的情況下，撰寫器在[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標] (XT)、[!UICONTROL Automated Personalization] (AP)及[!UICONTROL Recommendations]活動中相當實用，例如建立使用重新導向選件的體驗。 目前無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中套用重新導向選件。
+重新導向選件已套用至[[!UICONTROL 表單式體驗撰寫器]](/help/main/c-experiences/form-experience-composer.md)，這是用來建立體驗和選件的非視覺化介面。 當&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;無法使用或不實用的情況下，撰寫器在&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL 體驗鎖定目標]** (XT)、**[!UICONTROL Automated Personalization]** (AP)及&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動中相當實用，例如建立使用重新導向選件的體驗。 目前無法在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中套用重新導向選件。
 
-1. 在[!UICONTROL 表單式體驗撰寫器]中建立或編輯活動。
+1. 在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中建立或編輯活動。
 
    如需詳細逐步指示，請參閱[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)。
 

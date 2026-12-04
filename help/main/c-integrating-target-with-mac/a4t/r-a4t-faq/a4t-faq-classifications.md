@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-使用[!UICONTROL Classifications Importer]下載分類之後，`post_tnt_action`值就可以與活動名稱相符。 此頁面說明如何以及說明TNT字串的格式。
+使用&#x200B;**[!UICONTROL Classifications Importer]**&#x200B;下載分類之後，`post_tnt_action`值就可以與活動名稱相符。 此頁面說明如何以及說明TNT字串的格式。
 
 ## 下載分類
 
@@ -50,7 +50,7 @@ TNT字串的格式取決於活動型別。
 | 標準&#x200B;**[!UICONTROL A/B測試]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-`targettype`和`algorithmId`值是[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動所使用的內部識別碼。
+`targettype`和`algorithmId`值是&#x200B;**[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]**&#x200B;活動所使用的內部識別碼。
 
 `event`值是下列其中一項：
 

@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -39,7 +39,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-活動並非總是如預期般進行。 使用以下清單來識別[!UICONTROL Automated Personalization] (AP)活動中常見問題的原因，並套用建議的解決方案。
+活動並非總是如預期般進行。 使用以下清單來識別&#x200B;**[!UICONTROL Automated Personalization]** (AP)活動中常見問題的原因，並套用建議的解決方案。
 
 ## 模型與提升度 {#models-and-lift}
 

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ Target會根據您在建立活動時使用對象URL鎖定目標，或您在建�
 
 除了URL上的對象鎖定目標以外，您也可以指定查詢中的特定值。
 
-透過[!UICONTROL 範本規則]新增的受眾URL目標定位和URL目標定位評估為URL目標定位（請參閱下列URL目標定位）。
+透過&#x200B;**[!UICONTROL 範本規則]**&#x200B;新增的受眾URL目標定位和URL目標定位評估為URL目標定位（請參閱下列URL目標定位）。
 
 ### URL目標定位 {#url-targeting}
 
-若要套用URL目標定位，在建立對象時，請按一下&#x200B;**[!UICONTROL 網站頁面]**&#x200B;並將其拖放至[!UICONTROL 建立對象]窗格，按一下&#x200B;**[!UICONTROL 網站頁面]**，從第一個下拉式清單中選取選項（[!UICONTROL 目前頁面]、[!UICONTROL 上一頁]或[!UICONTROL 登陸頁面]），從第二個下拉式清單中選取[!UICONTROL URL]，指定評估器，然後指定所要的URL。
+若要套用URL目標定位，在建立對象時，請按一下&#x200B;**[!UICONTROL 網站頁面]**&#x200B;並將其拖放至&#x200B;**[!UICONTROL 建立對象]**&#x200B;窗格，按一下&#x200B;**[!UICONTROL 網站頁面]**，從第一個下拉式清單中選取選項（**[!UICONTROL 目前頁面]**、**[!UICONTROL 上一頁]**&#x200B;或&#x200B;**[!UICONTROL 登陸頁面]**），從第二個下拉式清單中選取&#x200B;**[!UICONTROL URL]**，指定評估器，然後指定所要的URL。
 
 ![網站頁面>目前頁面> URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ Target 資料庫類別中預先建置的對象為舊版對象，並且存在於�
 
 ## 如果使用者符合活動的資格，而該活動包含多個體驗和多個合格對象，將會顯示哪一個體驗? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-使用者的資格會符合活動的 [!UICONTROL Target] 頁面上所顯示的第一個體驗/對象。
+使用者的資格會符合活動的 **[!UICONTROL Target]** 頁面上所顯示的第一個體驗/對象。
 
 例如，假設體驗/對象將Windows列為體驗A，將iOS列為體驗B，並將加州列為體驗C。 來自加州且使用Windows裝置的使用者同時符合體驗A （Windows對象）和體驗C （加州對象）的資格。 此使用者會看到體驗 A，因為在目標頁面上，此體驗在清單中出現在體驗 C 上方。
 
@@ -108,7 +108,7 @@ Target 資料庫類別中預先建置的對象為舊版對象，並且存在於�
 
 ## 為何所有設定檔引數都未顯示在[!DNL Target]使用者介面中？ {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] 具有每個 mbox 呼叫 50 個獨特輪廓屬性的限制。 如果您需要傳遞超過50個設定檔屬性至[!DNL Target]，可以使用[!UICONTROL 設定檔更新] API方法來傳遞它們。 如需詳細資訊，請參閱 Adobe Target API 文件中的[設定檔更新](https://developers.adobetarget.com/api/#authentication-tokens)。
+[!DNL Target] 具有每個 mbox 呼叫 50 個獨特輪廓屬性的限制。 如果您需要傳遞超過50個設定檔屬性至[!DNL Target]，可以使用&#x200B;**[!UICONTROL 設定檔更新]** API方法來傳遞它們。 如需詳細資訊，請參閱 Adobe Target API 文件中的[設定檔更新](https://developers.adobetarget.com/api/#authentication-tokens)。
 
 ## 訪客在AP活動中為何看到不應該看到的體驗？ {#section_41CECEAE0881446A8D9F3B016857914B}
 

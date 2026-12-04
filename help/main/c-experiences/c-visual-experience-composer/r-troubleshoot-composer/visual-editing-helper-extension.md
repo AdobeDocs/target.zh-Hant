@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -58,12 +58,12 @@ ht-degree: 4%
 * 網站架設在 iFrame 中。
 * 客戶的QA或測試網站為內部網站，網路外部不可用。
 
-此擴充功能解決這些網站載入問題，若未解決，客戶將依賴[增強體驗撰寫器](/help/main/administrating-target/visual-experience-composer-set-up.md#eec)或第三方擴充功能，例如Requestly。
+此擴充功能解決這些網站載入問題，若未解決，客戶將依賴[增強體驗撰寫器](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings)或第三方擴充功能，例如Requestly。
 
 ## 擴充功能的優點
 
 * **已移除Iframe-busting標頭：**&#x200B;擴充功能會隱含地從網站移除`X-Frame-Options`和`Content-Security-Policy`等標頭，因此不需要複雜的Requestly規則。
-* **at.js插入：**&#x200B;當網頁尚未包含[!DNL Target] at.js資料庫時，擴充功能可以插入該資料庫。 接著，您就可以為網站製作體驗，並透過預覽連結來建立及檢查活動。 使用[增強體驗撰寫器](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC)時，此擴充功能不會插入at.js，但SameSite Cookie功能會保留。 若要在網頁上插入at.js，請關閉EEC。
+* **at.js插入：**&#x200B;當網頁尚未包含[!DNL Target] at.js資料庫時，擴充功能可以插入該資料庫。 接著，您就可以為網站製作體驗，並透過預覽連結來建立及檢查活動。 使用[增強體驗撰寫器](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC)時，此擴充功能不會插入at.js，但SameSite Cookie功能會保留。 若要在網頁上插入at.js，請關閉EEC。
 * **行動檢視區：** [行動檢視區](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md)即使沒有&#x200B;**[!UICONTROL 增強體驗撰寫器]** (EEC)也受到支援。
 * **新[!DNL Target]客戶：**&#x200B;此擴充功能可讓您嘗試使用[!DNL Target]，即使IT開發人員尚未在網站上實作[!DNL Target]亦然。
 * **合作夥伴：**&#x200B;為多位客戶的網站和[!DNL Target]帳戶提供服務的合作夥伴，可獲得一個支援VEC載入的機制，取代協力廠商工具中的多個規則。

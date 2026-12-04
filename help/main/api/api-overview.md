@@ -28,30 +28,26 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '186'
-ht-degree: 3%
+source-wordcount: '137'
+ht-degree: 5%
 ---
-# 開始使用[!DNL Adobe Target] SDK和API
 
-開始使用[!DNL Adobe Target]之前，您必須在網站上實作它。
+# 開始使用[!DNL Adobe Target] SDK和API {#get-started-api}
 
-[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}包含實施[!DNL Target]之前需要知道的資訊。
+>[!BEGINSHADEBOX]
 
-開發人員入口網站包含下列實施型別的相關資訊：
+**在此頁面上：**&#x200B;瞭解在何處可以找到[!DNL Adobe Target] SDK和API檔案，以及可以使用哪些API型別。
 
-* 使用者端，包括使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)實作的相關資訊。
-* 伺服器端，包括使用Node.JS、JAVA、.NET和Python SDK實作的相關資訊。
-* 混合資訊，可協助您實施作業（若您結合使用使用者端和伺服器端實施）。
-* 建議，可協助您實作[!DNL Recommendations]的資訊，一種[Target Premium](/help/main/c-intro/intro.md#premium)產品。
-* 行動應用程式。
-* 電子郵件。
+>[!ENDSHADEBOX]
+
+[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}包含實施[!DNL Target]及使用SDK和API所需的資訊。 對於實作型別（使用者端、伺服器端、混合、建議、行動應用程式和電子郵件），請參閱[開始實作Target](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)。
 
 [!DNL Adobe Target]個API可以根據型別分組：
 
-* 管理員和設定檔API。
-* 報告API。
-* 建議API。
+* 管理員和設定檔API
+* 報告API
+* 建議API
 
-如需詳細資訊，請參閱[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}中的[Target API概觀](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=zh-Hant){target=_blank}。
+如需詳細資訊，請參閱[Target API總覽](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=zh-Hant){target=_blank}。

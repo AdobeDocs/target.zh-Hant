@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '373'
 ht-degree: 0%
@@ -28,15 +28,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何在[!DNL Adobe Target]的[!UICONTROL 選件]資料庫中依關鍵字搜尋代碼選件和影像選件，以及如何使用篩選器縮小結果。
+**在此頁面上：**&#x200B;瞭解如何在[!DNL Adobe Target]的&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫中依關鍵字搜尋代碼選件和影像選件，以及如何使用篩選器縮小結果。
 
 >[!ENDSHADEBOX]
 
-可依關鍵字搜尋[!DNL Adobe Target]的[!UICONTROL 選件]資料庫，以找出代碼選件和影像選件。 篩選條件接著會調整結果。
+可依關鍵字搜尋[!DNL Adobe Target]的&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫，以找出代碼選件和影像選件。 篩選條件接著會調整結果。
 
 ## 依關鍵字搜尋代碼選件
 
-在[!UICONTROL 代碼選件]頁面上執行關鍵字搜尋，可依名稱或其AEM路徑與標籤來尋找代碼選件。
+在&#x200B;**[!UICONTROL 代碼選件]**&#x200B;頁面上執行關鍵字搜尋，可依名稱或其AEM路徑與標籤來尋找代碼選件。
 
 1. 按一下&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**。
 1. 在&#x200B;**[!UICONTROL 搜尋範圍]**&#x200B;方塊中輸入關鍵字。
@@ -49,10 +49,10 @@ ht-degree: 0%
 
 ## 依關鍵字搜尋影像選件 {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-在[!UICONTROL 影像選件]頁面上的關鍵字搜尋會找出影像選件，而且搜尋窗格的篩選條件會依檔案屬性、狀態和分數來縮小結果。
+在&#x200B;**[!UICONTROL 影像選件]**&#x200B;頁面上的關鍵字搜尋會找出影像選件，而且搜尋窗格的篩選條件會依檔案屬性、狀態和分數來縮小結果。
 
 1. 按一下&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 影像選件]**。
-1. （選擇性）若要在[!UICONTROL 卡片檢視]與[!UICONTROL 清單檢視]之間切換，請按一下[!UICONTROL 選件]資料庫右上角的[!UICONTROL 卡片檢視]圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 清單檢視]圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
+1. （選擇性）若要在&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;與&#x200B;**[!UICONTROL 清單檢視]**&#x200B;之間切換，請按一下&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫右上角的&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或&#x200B;**[!UICONTROL 清單檢視]**&#x200B;圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
 1. 按一下左上角的&#x200B;**[!UICONTROL 僅內容]**&#x200B;圖示（![僅內容圖示](/help/main/assets/icons/RailLeft.svg)）以顯示搜尋方塊。
 1. 在搜尋方塊中輸入要尋找之資產的關鍵字，然後按&#x200B;**[!UICONTROL Enter]**。
 1. （視條件而定）若要縮小搜尋範圍，請使用左側的&#x200B;**[!UICONTROL 篩選器和選項]**&#x200B;窗格。

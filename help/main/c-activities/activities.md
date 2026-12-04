@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -63,12 +63,12 @@ ht-degree: 21%
 
 | 元素 | 說明 |
 |--- |--- |
-| [!UICONTROL 顯示篩選器]圖示<P>![顯示篩選器圖示](/help/main/assets/icons/Filter.svg) | 若要存取篩選器，請按一下靠近清單頂端的&#x200B;**[!UICONTROL 顯示篩選器]**&#x200B;圖示，依[!UICONTROL 型別]、[!UICONTROL 狀態]、[!UICONTROL 報告Source]、[!UICONTROL 體驗撰寫器]、[!UICONTROL 量度型別]、[!UICONTROL 決策Source]、[!UICONTROL 活動Source]和[!UICONTROL 屬性]來篩選活動。<P>您設定的篩選器會在目前的工作階段中持續存在。<P>如需詳細資訊，請參閱下面的[套用篩選器至[!UICONTROL 活動]清單](#filters)。 |
-| 搜尋欄位 | 快速尋找活動，或減少[!UICONTROL 活動]清單中顯示的活動數目。 您可以使用下拉式清單依[!UICONTROL 活動名稱]、[!UICONTROL URL]或[!UICONTROL ID]搜尋。<P>您設定的搜尋選項會持續存在於目前的作業階段中。 |
-| [!UICONTROL 建立活動] | 建立活動。<P>如需建立各種活動型別的詳細資訊，請參閱： <ul><li>[建立[!UICONTROL A/B測試]活動](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)</li><li>[建立[!UICONTROL 自動分配]活動](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)</li><li>[建立[!UICONTROL 自動鎖定目標]活動](/help/main/c-activities/auto-target/create-auto-target.md)</li><li>[建立[!UICONTROL Automated Personalization]活動](/help/main/c-activities/t-automated-personalization/create-ap-activity.md)</li><li>[建立[!UICONTROL 體驗鎖定目標]活動](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)</li><li>[建立活動](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/create-multivariate-test.md)</li><li>[建立[!UICONTROL Recommendations]活動](/help/main/c-recommendations/recommendations.md)</li></ul>如需每個型別的詳細資訊，請參閱下面的[活動型別](#types)。 |
-| [!UICONTROL 檢閱我的即時測試] | （視條件而定）使用[!DNL Coworker]檢閱您所有已上線的活動。 只有貴組織已授與您使用[!DNL Coworker]的許可權，此按鈕才會顯示在&#x200B;**[!UICONTROL 建立活動]**&#x200B;的左側。<P>如需詳細資訊，請參閱[使用活動清單中的同事](#coworker)。 |
-| [!UICONTROL 建立行動裝置預覽連結]<P>![其他動作功能表](/help/main/assets/icons/MoreVertical.svg) | 使用[行動裝置預覽連結](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/mobile-apps/target-mobile-preview)為行動應用程式活動執行簡單的端對端QA。<P>按一下&#x200B;**更多選項**&#x200B;圖示，選取&#x200B;**建立行動裝置預覽連結**，然後選擇要在行動裝置上測試的活動。 |
-| 自訂表格<P>![自訂表格圖示](/help/main/assets/icons/ColumnSetting.svg) | 按一下頁面右上角的&#x200B;**[!UICONTROL 自訂表格]**&#x200B;圖示，然後選取或取消選取想要的欄，以變更哪些欄會顯示在[!UICONTROL 活動]清單中。<P>變更會套用至您的帳戶，並在您登出[!DNL Target]後仍會保持作用中。 |
+| **[!UICONTROL 顯示篩選器]**&#x200B;圖示<P>![顯示篩選器圖示](/help/main/assets/icons/Filter.svg) | 若要存取篩選器，請按一下靠近清單頂端的&#x200B;**[!UICONTROL 顯示篩選器]**&#x200B;圖示，依&#x200B;**[!UICONTROL 型別]**、**[!UICONTROL 狀態]**、**[!UICONTROL 報告Source]**、**[!UICONTROL 體驗撰寫器]**、**[!UICONTROL 量度型別]**、**[!UICONTROL 決策Source]**、**[!UICONTROL 活動Source]**&#x200B;和&#x200B;**[!UICONTROL 屬性]**&#x200B;來篩選活動。<P>您設定的篩選器會在目前的工作階段中持續存在。<P>如需詳細資訊，請參閱下面的[套用篩選器至[!UICONTROL 活動]清單](#filters)。 |
+| 搜尋欄位 | 快速尋找活動，或減少&#x200B;**[!UICONTROL 活動]**&#x200B;清單中顯示的活動數目。 您可以使用下拉式清單依&#x200B;**[!UICONTROL 活動名稱]**、**[!UICONTROL URL]**&#x200B;或&#x200B;**[!UICONTROL ID]**&#x200B;搜尋。<P>您設定的搜尋選項會持續存在於目前的作業階段中。 |
+| **[!UICONTROL 建立活動]** | 建立活動。<P>如需建立各種活動型別的詳細資訊，請參閱： <ul><li>[建立[!UICONTROL A/B測試]活動](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)</li><li>[建立[!UICONTROL 自動分配]活動](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)</li><li>[建立[!UICONTROL 自動鎖定目標]活動](/help/main/c-activities/auto-target/create-auto-target.md)</li><li>[建立[!UICONTROL Automated Personalization]活動](/help/main/c-activities/t-automated-personalization/create-ap-activity.md)</li><li>[建立[!UICONTROL 體驗鎖定目標]活動](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)</li><li>[建立活動](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/create-multivariate-test.md)</li><li>[建立[!UICONTROL Recommendations]活動](/help/main/c-recommendations/recommendations.md)</li></ul>如需每個型別的詳細資訊，請參閱下面的[活動型別](#types)。 |
+| **[!UICONTROL 檢閱我的即時測試]** | （視條件而定）使用[!DNL Coworker]檢閱您所有已上線的活動。 只有貴組織已授與您使用[!DNL Coworker]的許可權，此按鈕才會顯示在&#x200B;**[!UICONTROL 建立活動]**&#x200B;的左側。<P>如需詳細資訊，請參閱[使用活動清單中的同事](#coworker)。 |
+| **[!UICONTROL 建立行動裝置預覽連結]**<P>![其他動作功能表](/help/main/assets/icons/MoreVertical.svg) | 使用[行動裝置預覽連結](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/mobile-apps/target-mobile-preview)為行動應用程式活動執行簡單的端對端QA。<P>按一下&#x200B;**更多選項**&#x200B;圖示，選取&#x200B;**建立行動裝置預覽連結**，然後選擇要在行動裝置上測試的活動。 |
+| 自訂表格<P>![自訂表格圖示](/help/main/assets/icons/ColumnSetting.svg) | 按一下頁面右上角的&#x200B;**[!UICONTROL 自訂表格]**&#x200B;圖示，然後選取或取消選取想要的欄，以變更哪些欄會顯示在&#x200B;**[!UICONTROL 活動]**&#x200B;清單中。<P>變更會套用至您的帳戶，並在您登出[!DNL Target]後仍會保持作用中。 |
 | 大量作業核取方塊<P>![大量作業圖示](/help/main/assets/icons/Rectangle.svg) | 針對所有活動或選取的活動執行大量作業。<P>如需可用動作的清單（視您的許可權和活動狀態而定），請參閱下列[執行快速動作](#quick-actions)。 |
 | **[!UICONTROL 類型]** | 活動型別。 **[!UICONTROL 型別]**&#x200B;欄可讓您依型別快速識別每個活動。 <ul><li>**AB-M**：手動&#x200B;**[!UICONTROL A/B測試]**</li><li>**AB-AA**： **[!UICONTROL 自動分配]**</li><li>**AB-AT**： **[!UICONTROL 自動鎖定目標]**</li><li>**AP**： **[!UICONTROL Automated Personalization]**</li><li>**XT**： **[!UICONTROL 體驗鎖定目標]**</li><li>**MVT**： **[!UICONTROL 多變數測試]**</li><li>**REC**： **[!UICONTROL 建議]**</li></ul>如需每個型別的詳細資訊，請參閱下面的[活動型別](#types)。 |
 | **[!UICONTROL 名稱]** | 活動名稱。 按一下每個活動名稱旁的&#x200B;**[!UICONTROL 快速資訊]**&#x200B;圖示（![快速資訊圖示](/help/main/assets/icons/InfoOutline.svg)）可在快顯示卡片中檢視有關該活動的詳細資訊，包括&#x200B;**[!UICONTROL 活動識別碼]**、**[!UICONTROL 活動目標]**、**[!UICONTROL 活動位置]**、**[!UICONTROL 目標]**&#x200B;和&#x200B;**[!UICONTROL 狀態]**。<P>按一下每個活動名稱旁的&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg)）以開啟功能表，讓您對活動執行快速動作。 下列動作可供使用（視您的許可權和活動狀態而定）： **[!UICONTROL 編輯]**、**[!UICONTROL 啟用]**、**[!UICONTROL 停用]**、**[!UICONTROL 複製]**、**[!UICONTROL 刪除]**&#x200B;以及&#x200B;**[!UICONTROL 封存]**。<P>如需每個動作的詳細資訊，請參閱下面的[執行快速動作](#quick-actions)。<P>按一下表格標題，依名稱的字母遞增或遞減順序排序清單。 |
@@ -85,7 +85,7 @@ ht-degree: 21%
 
 ## 使用活動清單中的同事 {#coworker}
 
-如果您的組織可以存取[!DNL Coworker]，則[!UICONTROL 活動]清單會提供兩個進入點：
+如果您的組織可以存取[!DNL Coworker]，則&#x200B;**[!UICONTROL 活動]**&#x200B;清單會提供兩個進入點：
 
 * **[!UICONTROL 檢閱我的即時測試]**：請[!DNL Coworker]檢閱您的即時活動，並建議要出貨、修正或停止的活動。 如果您沒有已上線的活動，按鈕會變更為&#x200B;**[!UICONTROL 規劃我的下一個測試]**。
 

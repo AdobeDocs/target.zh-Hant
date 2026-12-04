@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -27,12 +27,12 @@ ht-degree: 35%
 
 下列瀏覽器可鎖定作為目標:
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Opera]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Opera]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ ht-degree: 35%
 
 選取&#x200B;**[!UICONTROL 「類型」]**，然後選擇等於或不等於。
 
-* [!UICONTROL 等於]：鎖定選取的瀏覽器。
-* [!UICONTROL 不等於]：排除選取的瀏覽器。
+* **[!UICONTROL 等於]**：鎖定選取的瀏覽器。
+* **[!UICONTROL 不等於]**：排除選取的瀏覽器。
 
 選取一或多個瀏覽器。 多個選項是使用「或」連接。
 
@@ -100,8 +100,8 @@ ht-degree: 35%
 
 選取&#x200B;**[!UICONTROL 「語言」]**，然後選擇等於或不等於。
 
-* [!UICONTROL 等於]：鎖定選取的瀏覽器語言。
-* [!UICONTROL 不等於]：排除選取的瀏覽器語言。
+* **[!UICONTROL 等於]**：鎖定選取的瀏覽器語言。
+* **[!UICONTROL 不等於]**：排除選取的瀏覽器語言。
 
 選取一或多種語言。 多個選項是使用「或」連接。
 
@@ -125,12 +125,12 @@ ht-degree: 35%
 
 選取&#x200B;**[!UICONTROL 「版本」]**，然後選擇運算子:
 
-* [!UICONTROL 等於]
-* [!UICONTROL 不等於]
-* [!UICONTROL 大於]
+* **[!UICONTROL 等於]**
+* **[!UICONTROL 不等於]**
+* **[!UICONTROL 大於]**
 * 大於或等於
-* [!UICONTROL 小於]
-* [!UICONTROL 小於或等於]
+* **[!UICONTROL 小於]**
+* **[!UICONTROL 小於或等於]**
 
 輸入版本號碼。 在文字欄位中僅能輸入主要版本。 指定的版本包含此次發行的任何次要版本。 例如，如果您指定版本10，則也會包含版本10.1的訪客。
 
@@ -161,29 +161,29 @@ JavaScript對象是使用[!DNL Target]運算式的舊版對象，這些運算式
 
 您之後可能會使用下列設定：
 
-* **瀏覽器符合[!DNL Apple]**： [!UICONTROL 行動裝置] > [!UICONTROL 裝置廠商] [!UICONTROL 符合] [!DNL Apple]
+* **瀏覽器符合[!DNL Apple]**： **[!UICONTROL 行動裝置]** > **[!UICONTROL 裝置廠商]** **[!UICONTROL 符合]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **對於符合平板電腦的瀏覽器**： [!UICONTROL 行動裝置] > [!UICONTROL 是平板電腦] > [!UICONTROL true]
+* **對於符合平板電腦的瀏覽器**： **[!UICONTROL 行動裝置]** > **[!UICONTROL 是平板電腦]** > **[!UICONTROL true]**
 
   ![行動裝置是平板電腦](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **瀏覽器符合iPad**： [!UICONTROL 行動裝置] > [!UICONTROL 裝置行銷名稱] [!UICONTROL 符合] [!DNL iPad]，其中的And容器為[!UICONTROL 行動裝置] > [!UICONTROL 是平板電腦]是[!DNL true]
+* **瀏覽器符合iPad**： **[!UICONTROL 行動裝置]** > **[!UICONTROL 裝置行銷名稱]** **[!UICONTROL 符合]** [!DNL iPad]，其中的And容器為&#x200B;**[!UICONTROL 行動裝置]** > **[!UICONTROL 是平板電腦]**&#x200B;是[!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **瀏覽器符合iPhone**： [!UICONTROL 行動裝置] > [!UICONTROL 裝置行銷名稱] [!UICONTROL 符合] [!DNL iPhone]，其中的And容器為[!UICONTROL 行動裝置] > [!UICONTROL 是行動電話]是[!DNL true]
+* **瀏覽器符合iPhone**： **[!UICONTROL 行動裝置]** > **[!UICONTROL 裝置行銷名稱]** **[!UICONTROL 符合]** [!DNL iPhone]，其中的And容器為&#x200B;**[!UICONTROL 行動裝置]** > **[!UICONTROL 是行動電話]**&#x200B;是[!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 有許多其他可能的設定可供使用，例如當條件被否定時。 否定條件的範例可能如下所示：
 
-* **對於瀏覽器不符合iPhone**： [!UICONTROL 行動裝置] > [!UICONTROL 裝置廠商] [!UICONTROL 不符合] [!UICONTROL Apple]，其中的Or容器為[!UICONTROL 行動裝置] > [!UICONTROL 是行動電話]為[!UICONTROL false]
+* **對於瀏覽器不符合iPhone**： **[!UICONTROL 行動裝置]** > **[!UICONTROL 裝置廠商]** **[!UICONTROL 不符合]** **[!UICONTROL Apple]**，其中的Or容器為&#x200B;**[!UICONTROL 行動裝置]** > **[!UICONTROL 是行動電話]**&#x200B;為&#x200B;**[!UICONTROL false]**
 
   ![不是行動電話](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **對於瀏覽器不符合iPad**： [!UICONTROL 行動裝置] > [!UICONTROL 裝置廠商] [!UICONTROL 不符合] [!UICONTROL Apple]，其中的Or容器為[!UICONTROL 行動裝置] > [!UICONTROL 是平板電腦]是[!UICONTROL false]。
+* **對於瀏覽器不符合iPad**： **[!UICONTROL 行動裝置]** > **[!UICONTROL 裝置廠商]** **[!UICONTROL 不符合]** **[!UICONTROL Apple]**，其中的Or容器為&#x200B;**[!UICONTROL 行動裝置]** > **[!UICONTROL 是平板電腦]**&#x200B;是&#x200B;**[!UICONTROL false]**。
 
   ![不是平板電腦](/help/main/r-release-notes/assets/tablet-false.png)
 

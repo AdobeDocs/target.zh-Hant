@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -91,7 +91,7 @@ ht-degree: 17%
 | [使用自動分配的 A/B 活動](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | 是 | 請參閱[自動分配和自動鎖定目標活動的 A4T 支援](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)。 |
 | [使用自動鎖定目標的 A/B 活動](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | 是 | 自動鎖定目標活動的A4T支援同時適用於[!DNL Platform Web SDK]和at.js。 |
 | [體驗鎖定 (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | 是 |  |
-| [多變數測試 (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 是 | [!UICONTROL 元素貢獻]報表需要mbox型目標量度。 [!UICONTROL 元素貢獻]報表目前不支援[!DNL Analytics]量度。 |
+| [多變數測試 (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 是 | **[!UICONTROL 元素貢獻]**&#x200B;報表需要mbox型目標量度。 **[!UICONTROL 元素貢獻]**&#x200B;報表目前不支援[!DNL Analytics]量度。 |
 | [Automated Personalization (AP) 活動](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | 否 |  |
 | [推薦活動](/help/main/c-recommendations/recommendations.md) | 是 |  |
 | [任何使用重新導向產品建議的活動](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | 是 |  |
@@ -110,11 +110,11 @@ A4T報告可在[!DNL Target]中使用，也可以在[!DNL Analytics]中開啟。
 
 若要在報表的&#x200B;**[!UICONTROL 表格檢視]**&#x200B;和&#x200B;**[!UICONTROL 圖表檢視]**&#x200B;之間切換，請按一下報表右上角的對應圖示。
 
-下圖顯示A4T報表的[!UICONTROL 圖表檢視]，其中[!UICONTROL 報表量度]下拉式清單顯示可用的[!DNL Analytics]目標量度：
+下圖顯示A4T報表的&#x200B;**[!UICONTROL 圖表檢視]**，其中&#x200B;**[!UICONTROL 報表量度]**&#x200B;下拉式清單顯示可用的[!DNL Analytics]目標量度：
 
 ![A4T報表的圖形檢視，其報表量度下拉式清單會在Analytics目標量度清單中開啟](assets/a4t_report_graph2.png)
 
-下圖顯示 A4T 報表的[!UICONTROL 「表格檢視」]:
+下圖顯示 A4T 報表的&#x200B;**[!UICONTROL 「表格檢視」]**:
 
 ![A4T報表的表格檢視，其中包含每個體驗的不重複訪客、轉換率、提升度和信賴度欄](assets/a4t_report_graph1.png)
 

@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # 搭配[!DNL Recommendations]使用[!DNL Adobe Analytics] {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ ht-degree: 1%
 >
 >如果是內容網站，個別內容片段必須視為「產品」，而該內容的關聯屬性必須作為屬性傳遞。 此類屬性可包括作者名稱、發佈日期、內容標題、發行月份等。 企業應根據使用案例的需求，決定類別層級的詳細程度或類別型別。
 
-如需如何設定產品變數的詳細資訊，請參閱&#x200B;*實作Adobe Analytics*&#x200B;指南中的[產品](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=zh-Hant)。 該檔案中的一些附註（例如有關類別）需要部署該檔案的團隊做出判斷。 建議先諮詢[!DNL Adobe]再進行此活動。
+如需如何設定產品變數的詳細資訊，請參閱[產品](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=zh-Hant)。 該檔案中的一些附註（例如有關類別）需要部署該檔案的團隊做出判斷。 建議先諮詢[!DNL Adobe]再進行此活動。
 
 ### 考量事項 {#considerations}
 

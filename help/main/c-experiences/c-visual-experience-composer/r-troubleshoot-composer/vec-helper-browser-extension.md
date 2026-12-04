@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ ht-degree: 5%
 * 網站使用[Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API){target=_blank} (SW)，VEC目前僅支援此功能，但有限制。 請參閱下節。
 * 網站會在[!DNL Chrome] 80或更新版本中開啟，這會強制執行SameSite Cookie原則。 如需詳細資訊，請參閱[Google Chrome SameSite Cookie原則](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite)。
 
-[!DNL Chrome]的VEC Helper瀏覽器擴充功能解決了客戶依賴於[!DNL Target] [增強體驗撰寫器](/help/main/administrating-target/visual-experience-composer-set-up.md#eec)或第三方擴充功能（例如Requestly）的網站載入問題。
+[!DNL Chrome]的VEC Helper瀏覽器擴充功能解決了客戶依賴於[!DNL Target] [增強體驗撰寫器](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings)或第三方擴充功能（例如Requestly）的網站載入問題。
 
 ### 服務人員
 

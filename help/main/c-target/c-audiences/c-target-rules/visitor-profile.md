@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ ht-degree: 36%
 
    訪客設定檔參數會透過 mbox (設定檔) 來傳遞。 您可以將目標鎖定在新訪客或再度訪問的訪客，或包含所有使用者。
 
-   * [!UICONTROL 新訪客]
-   * [!UICONTROL 回訪訪客]
-   * [!UICONTROL 在其他測試中]
-   * [!UICONTROL 不在其他測試中]
-   * [!UICONTROL 工作階段的第一頁]
-   * [!UICONTROL 不是工作階段首頁]
-   * [!UICONTROL 類別相關性]
+   * **[!UICONTROL 新訪客]**
+   * **[!UICONTROL 回訪訪客]**
+   * **[!UICONTROL 在其他測試中]**
+   * **[!UICONTROL 不在其他測試中]**
+   * **[!UICONTROL 工作階段的第一頁]**
+   * **[!UICONTROL 不是工作階段首頁]**
+   * **[!UICONTROL 類別相關性]**
 
    訪客輪廓會針對每個具有新 `mboxPC` 的 mbox 呼叫，建立於本機 Edge 記憶體。 30分鐘未使用後，設定檔會儲存至[!DNL Target]資料庫，並可從其他Edge存取。
 

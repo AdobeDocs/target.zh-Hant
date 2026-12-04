@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 4%
+source-wordcount: '1025'
+ht-degree: 5%
 ---
 # Analytics for [!DNL Target]實作 {#a4t-implementation}
 
@@ -71,11 +71,11 @@ ht-degree: 4%
 
 1. 實作Experience Cloud訪客ID服務，該服務可識別[!DNL Adobe Experience Cloud]解決方案中的使用者。 實作或移轉至必要的Experience Cloud訪客ID版本。
 
-   如需設定指示，請參閱&#x200B;*Experience Cloud訪客ID服務*&#x200B;檔案中的[實作Experience Cloud ID服務（適用於Target）](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=zh-Hant)。
+   如需設定指示，請參閱[實作Target的Experience Cloud ID服務](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=zh-Hant)。
 
 1. 更新 AppMeasurement for JavaScript 或 s_code。 實作或移轉至必要的appMeasurement.js版本。
 
-   如需新的實作，請參閱&#x200B;*JavaScript實作指南*&#x200B;中的[Analytics實作概觀](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=zh-Hant)。 如需移轉，請參閱同一指南中的[移轉至JavaScript的AppMeasurement](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=zh-Hant)。
+   如需新的實作，請參閱[JavaScript實作概觀](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=zh-Hant)。 若為移轉，請參閱[移轉至 AppMeasurement for JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=zh-Hant)。
 
 1. 下載並更新at.js。 使用生產帳戶實作或移轉至必要的at.js版本。 不需要在程式碼中進行修改。
 
@@ -115,7 +115,7 @@ ht-degree: 4%
    }
    ```
 
-   然後可透過[資料插入API](https://helpx.adobe.com/tw/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)將裝載轉送至[!DNL Analytics]。 對於自動分配和自動鎖定目標活動，亦必須轉送sessionId。 如需詳細資訊，請參閱&#x200B;*Adobe Target SDK*&#x200B;指南中的[Analytics for Target (A4T)報告](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hant){target=_blank}。
+   然後可透過[資料插入API](https://helpx.adobe.com/tw/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)將裝載轉送至[!DNL Analytics]。 對於自動分配和自動鎖定目標活動，亦必須轉送sessionId。 如需詳細資訊，請參閱[Analytics for Target (A4T)報告](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=zh-Hant){target=_blank}。
 
    +++
 

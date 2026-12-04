@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ ht-degree: 18%
 
 可用的設定視您使用Target或[Analytics做為報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md)而定。
 
-相同的設定適用於[!UICONTROL 體驗鎖定目標] (XT)和[!UICONTROL 多變數測試] (MVT)活動，但[統計方法](#section_statistical-methodology)除外，其僅適用於A/B活動。
+相同的設定適用於&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)和&#x200B;**[!UICONTROL 多變數測試]** (MVT)活動，但[統計方法](#section_statistical-methodology)除外，其僅適用於A/B活動。
 
 * [活動設定](#section_DCBDC354261F420EBD4B43EA34947BAC)：目標、優先順序和持續時間
 * [報表設定](#section_13119392051044FBA6387D9B3B1C43CF)：報表來源、目標量度、其他量度和對象

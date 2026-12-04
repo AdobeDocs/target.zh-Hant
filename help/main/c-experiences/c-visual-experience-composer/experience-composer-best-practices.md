@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
+source-wordcount: '2411'
 ht-degree: 8%
 ---
 # [!UICONTROL 視覺化體驗撰寫器]最佳作法和限制 {#vec-best-practices}
@@ -65,7 +65,7 @@ ht-degree: 8%
 
 +++ 如果[!UICONTROL 增強體驗撰寫器]未在網站的安全頁面上載入，允許列出IP位址。
 
-將用於&#x200B;**[!UICONTROL 增強體驗撰寫器]** Proxy的[!DNL Adobe]伺服器IP位址加入允許清單，可解決載入問題。 這些IP位址只有在活動編輯時才需要。 網站的訪客不需要將它們加入允許清單。 IP位址列在[EEC不會載入無法於公用IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)存取的內部QA URL *疑難排解增強體驗撰寫器的相關問題*。
+將用於&#x200B;**[!UICONTROL 增強體驗撰寫器]** Proxy的[!DNL Adobe]伺服器IP位址加入允許清單，可解決載入問題。 這些IP位址只有在活動編輯時才需要。 網站的訪客不需要將它們加入允許清單。 IP位址列在[EEC不會載入無法於公用IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)存取的內部QA URL。
 
 +++
 

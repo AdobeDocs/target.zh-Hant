@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 40%
+source-wordcount: '999'
+ht-degree: 39%
 ---
 # 點擊追蹤 {#click-tracking}
 
@@ -98,7 +98,7 @@ ht-degree: 40%
 
   ![DOM路徑選擇器](../assets/click-tracking-5.png)
 
-  如需詳細資訊，請參閱&#x200B;*可視化體驗撰寫器選項*&#x200B;中的[使用 DOM 路徑導覽元素](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path)。
+  如需詳細資訊，請參閱[使用DOM路徑](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path)導覽元素。
 
 * 您可以瀏覽至不同頁面，以追蹤您可能不會變更內容之頁面上的點擊。 此不同頁面必須包含在使用[多頁功能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md)的活動中，而且必須在其上實作[!DNL at.js]。
 * 確定選取您要追蹤的元素層級。 例如，在指定按鈕時，請確定您選取連結而非按鈕文字。

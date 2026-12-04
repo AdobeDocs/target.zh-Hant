@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -167,7 +167,7 @@ ht-degree: 7%
 將您新增為[!DNL Target]中的使用者後，您需要&#x200B;**[!UICONTROL 核准者]**&#x200B;角色才能建立活動。
 
 * 請要求您的帳戶管理員將您設為核准者。
-* 如果您是管理員，請在[!DNL Target]中授與您自己&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 使用者]**&#x200B;的&#x200B;**[!UICONTROL 核准者]**&#x200B;角色。 請參閱[將核准者角色指派給您自己](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7)。
+* 如果您是管理員，請在[!DNL Target]中授與您自己&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 使用者]**&#x200B;的&#x200B;**[!UICONTROL 核准者]**&#x200B;角色。 請參閱[將核准者角色指派給您自己](/help/main/administrating-target/start-target.md#assign-approver)。
 
 +++
 

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何上傳影像至[!DNL Adobe Target]的[!UICONTROL 影像選件]資料庫，以便作為活動中的影像選件使用，以及如何刪除不再需要的影像選件或資料夾。
+**在此頁面上：**&#x200B;瞭解如何上傳影像至[!DNL Adobe Target]的&#x200B;**[!UICONTROL 影像選件]**&#x200B;資料庫，以便作為活動中的影像選件使用，以及如何刪除不再需要的影像選件或資料夾。
 
 >[!ENDSHADEBOX]
 
-上傳至[!UICONTROL 影像選件]資料庫的影像會變成活動可使用的影像選件。 可以刪除活動不再需要的影像選件。
+上傳至&#x200B;**[!UICONTROL 影像選件]**&#x200B;資料庫的影像會變成活動可使用的影像選件。 可以刪除活動不再需要的影像選件。
 
 ## 將影像選件新增至清單
 
@@ -47,11 +47,11 @@ ht-degree: 0%
 
 刪除會從資料庫中移除影像選件或資料夾。 若要刪除影像選件或資料夾：
 
-1. （視條件而定）若要在[!UICONTROL 卡片檢視]與[!UICONTROL 清單檢視]之間切換，請按一下內容程式庫右上角的[!UICONTROL 卡片檢視]圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 清單檢視]圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
+1. （視條件而定）若要在&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;與&#x200B;**[!UICONTROL 清單檢視]**&#x200B;之間切換，請按一下內容程式庫右上角的&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或&#x200B;**[!UICONTROL 清單檢視]**&#x200B;圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
 1. Select影像選件或資料夾：
 
-   * 在[!UICONTROL 卡片檢視]中，暫留在影像選件或資料夾上，然後按一下&#x200B;**[!UICONTROL Select]**&#x200B;圖示（ ![Select圖示](/help/main/assets/icons/CheckmarkCircleOutline.svg) ）。
-   * 在[!UICONTROL 清單檢視]中，按一下清單左側的縮圖。
+   * 在&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;中，暫留在影像選件或資料夾上，然後按一下&#x200B;**[!UICONTROL Select]**&#x200B;圖示（ ![Select圖示](/help/main/assets/icons/CheckmarkCircleOutline.svg) ）。
+   * 在&#x200B;**[!UICONTROL 清單檢視]**&#x200B;中，按一下清單左側的縮圖。
 
 1. 按一下&#x200B;**[!UICONTROL 刪除]**&#x200B;圖示（ ![刪除圖示](/help/main/assets/icons/DeleteOutline.svg) ）。
 

@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ ht-degree: 14%
 
 +++ 使用A4T活動中重新導向選件來將流量分佈的差異減到最少
 
-在設定[!UICONTROL Analytics for Target] (A4T)的活動中使用重新導向選件時，有限數量的客戶回報流量分佈的差異程度較高。
+在設定&#x200B;**[!UICONTROL Analytics for Target]** (A4T)的活動中使用重新導向選件時，有限數量的客戶回報流量分佈的差異程度較高。
 
 考慮以下事項:
 

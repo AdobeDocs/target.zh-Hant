@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -36,13 +36,13 @@ ht-degree: 39%
    若要選取需要的參數:
 
    * 建立對象時，請從清單中選取引數名稱，開始輸入所需引數名稱的第一個字元，或輸入所需引數名稱的完整名稱。
-   * 如果您記得mbox名稱，但不記得引數名稱，請使用[!UICONTROL 篩選依據]下拉式清單，在傳遞所需引數的已知mbox上篩選。
+   * 如果您記得mbox名稱，但不記得引數名稱，請使用&#x200B;**[!UICONTROL 篩選依據]**&#x200B;下拉式清單，在傳遞所需引數的已知mbox上篩選。
 
    不論使用哪一種方法，mbox 和參數之間並沒有任何連結。 對象會根據引數在所有傳遞該引數的mbox間運作。
 
    >[!NOTE]
    >
-   >您從[!UICONTROL 篩選依據]下拉式清單中選取的mbox未在建立活動時儲存。 此選項可讓您根據選取的 mbox 篩選參數。
+   >您從&#x200B;**[!UICONTROL 篩選依據]**&#x200B;下拉式清單中選取的mbox未在建立活動時儲存。 此選項可讓您根據選取的 mbox 篩選參數。
 
    如果您編輯現有對象，篩選條件會並陳在建立期間提供的 mbox 名稱。
 

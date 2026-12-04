@@ -39,156 +39,96 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '556'
-ht-degree: 77%
+source-wordcount: '557'
+ht-degree: 35%
 ---
-# 疑難排解 Target
 
-可協助您解決 [!DNL Adobe Target] 中問題的主題清單，包括疑難排解主題、常見問答 (FAQ) 和其他實用的主題。
+# 疑難排解[!DNL Target] {#troubleshoot-target}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;尋找疑難排解主題、常見問答(FAQ)，以及其他可協助您解決[!DNL Adobe Target]中問題的資源（依您正在處理的區域分組）。
+
+>[!ENDSHADEBOX]
+
+每個區段會將套用至[!DNL Adobe Target]中一個區域的資源分組，以便您可以直接前往與您正在解決的問題相關的主題。
+
+## 一般資源
+
+[[!DNL Target] 最佳化和個人化常見問題集](/help/main/c-intro/cmp-target-standard-cheatsheet.md)回答有關活動、對象、內容、體驗、報告和[!DNL Visual Experience Composer] (VEC)的一般性問題。
+
+「諮詢時間」影片是Adobe客戶服務團隊的計畫，可在[Adobe Analytics中取得，作為Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)和[視覺化體驗撰寫器(VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)的Reporting Source。
 
 ## 活動
 
-以下小節含有活動的相關疑難排解資訊，並按類型加以區隔：
+下表列出有關活動的疑難排解資訊（依活動型別）。
 
-### 一般活動疑難排解
+| 活動類型 | 資源 |
+|---|---|
+| 一般 | [疑難排解活動](/help/main/c-activities/c-troubleshooting-activities/troubleshooting-activities.md) |
+| A/B 測試 | [九個常見的A/B測試陷阱以及避免方式](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md) |
+| 自動分配 | [自動分配常見問題集](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#faq) |
+| 自動鎖定目標 | [針對個人化體驗自動鎖定目標](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>[自動鎖定目標疑難排解和常見問題](/help/main/c-activities/auto-target/auto-target-troubleshooting-faqs.md) |
+| Automated Personalization (AP) | [Automated Personalization常見問題集](/help/main/c-activities/t-automated-personalization/automated-personalization-faq.md)<br>[Automated Personalization疑難排解](/help/main/c-activities/t-automated-personalization/ap-trouble.md)<br>[Automated Personalization摘要報告](/help/main/c-reports/personalization-reports/reports-ap.md) |
+| 自動鎖定目標和AP | [Personalization Insights報表](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) |
+| 多變數測試 (MVT) | [多變數測試最佳實務](/help/main/c-activities/c-multivariate-testing/best-practices.md)<br>[疑難排解多變數測試](/help/main/c-activities/c-multivariate-testing/best-practices.md#follow-up)<br>[預估成功測試所需的流量](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md) |
+| 推薦 | [Recommendations常見問題集](/help/main/c-recommendations/c-recommendations-faq/recommendations-faq.md)<br>[設計常見問題集](/help/main/c-recommendations/c-design-overview/template-faq.md) |
 
-* [Target 最佳化和個人化常見問答](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [疑難排解活動](/help/main/c-activities/c-troubleshooting-activities/troubleshooting-activities.md)
+## 體驗、內容和對象
 
-### A/B 測試
+下列主題可協助您解決體驗、內容傳送、目標和對象的問題。
 
-* [九個常見的 A/B 測試陷阱以及避免方式](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
-* [自動分配](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-* [針對個人化體驗自動鎖定目標](/help/main/c-activities/auto-target/auto-target-to-optimize.md)
-
-### 自動分配
-
-* [自動分配概觀](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#faq)
-
-### 自動鎖定目標
-
-* [自動鎖定目標疑難排解和常見問答 ( FAQ)](/help/main/c-activities/auto-target/auto-target-troubleshooting-faqs.md)
-* [個人化洞察報告](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
-
-### Automated Personalization (AP)
-
-* [Automated Personalization 常見問題](/help/main/c-activities/t-automated-personalization/automated-personalization-faq.md)
-* [疑難排解 Automated Personalization](/help/main/c-activities/t-automated-personalization/ap-trouble.md)
-* [Automated Personalization 摘要報表](/help/main/c-reports/personalization-reports/reports-ap.md)
-* [個人化洞察報告](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
-
-### 多變數測試 (MVT)
-
-* [多變數測試最佳實務](/help/main/c-activities/c-multivariate-testing/best-practices.md)
-* [疑難排解多變數測試](/help/main/c-activities/c-multivariate-testing/best-practices.md#follow-up)
-* [預估成功測試所需的流量](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md)
-
-### 推薦
-
-* [推薦常見問題集](/help/main/c-recommendations/c-recommendations-faq/recommendations-faq.md)
-* [設計常見問題集](/help/main/c-recommendations/c-design-overview/template-faq.md)
-
-## Analytics 與 [!DNL Target] 整合 (A4T)
-
-* [疑難排解 Analytics 和 Target 整合](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
-* 「諮詢時間」影片，Adobe 客戶服務團隊的計劃。 請參閱 [Adobe Analytics 做為 Adobe Target (A4T) 的報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md)。
-* A4T 常見問答
-  * [初始佈建 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
-  * [活動設定 - A4T 常見問答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
-  * [檢視報表 - A4T 常見問答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-viewing-reports.md)
-  * [重新導向產品建議 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
-  * [提升度和可信度 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-lift-and-confidence.md)
-  * [量度定義 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)
-  * [共用量度、區段和報表 - A4T 常見問答](/help/main/c-target/c-troubleshooting-targets-and-audiences/a4t-faq-sharing-metrics-audiences-reports.md)
-  * [分類 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-classifications.md)
-  * [舊版 SiteCatalyst 到 Test&amp;Target 整合 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-old-integration.md)
-
-## 客群和目標
-
-* [Target 最佳化和個人化常見問答](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [鎖定目標和客群常見問題集](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
-* [輪廓指令碼屬性](/help/main/c-target/c-visitor-profile/profile-parameters.md)
-* [網頁](/help/main/c-target/c-audiences/c-target-rules/site-pages.md)
-
-## 內容
-
-* [Target 最佳化和個人化常見問答](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [疑難排解內容傳送](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md)
-
-## 企業權限
-
-* [企業使用者權限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)
-
-## 體驗
-
-* [Target 最佳化和個人化常見問答](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
 * [疑難排解可視化體驗撰寫器 (VEC)](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)
-* [活動衝突](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md)
-
-## 全域 mbox
-
-* [全域 mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=zh-Hant)
-
-## 主機/環境
-
-* [疑難排解主機](/help/main/administrating-target/hosts.md)
-
-## 實施
-
-以下小節包含有關實施 Target 的疑難排解資訊:
-
-### 一般實施
-
-* [受支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hant)
-* [使用雲端型例項搭配Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targeting-using-cloud-based-instances.html)
-
-### 全域 mbox
-
-* [全域mbox常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=zh-Hant)
-
-### at.js
-
-* [at.js常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-faq.html)
-* [使用Adobe Experience Cloud Debugger除錯at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html)
-* [at.js 版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html)
-* 「諮詢時間」影片，Adobe 客戶服務團隊的計劃。
-
-## 行動應用程式
-
-* [適用於行動應用程式的 Target 常見問答](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html?lang=zh-Hant)
-
-## 報表
-
-* [Target 最佳化和個人化常見問答](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [報表常見問題集](/help/main/c-reports/reporting-frequently-asked-questions.md)
-
-## 搜尋引擎最佳化 (SEO)
-
-* [搜尋引擎最佳化 (SEO) 友善測試](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
-
-## 安全性
-
-* [內容安全性政策 (CSP)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html?lang=zh-Hant)
-
-## 系統狀態
-
-* [系統狀態更新](/help/main/r-release-notes/system-status-updates.md)
-
-## 目標定位
-
-* [地理](/help/main/c-target/c-audiences/c-target-rules/geo.md)
-
-## 使用者
-
-* [疑難排解使用者管理](/help/main/administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
-
-## 可視化體驗撰寫器 (VEC)
-
-* [Target 最佳化和個人化常見問答](/help/main/c-intro/cmp-target-standard-cheatsheet.md)
-* [疑難排解可視化體驗撰寫器](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)
 * [可視化體驗撰寫器最佳做法與限制](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md)
 * [修改](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md)
 * [Visual Editing Helper擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
-* 「諮詢時間」影片，Adobe 客戶服務團隊的計劃。 請參閱[可視化體驗撰寫器 (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)。
+* [活動衝突](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md)
+* [疑難排解內容傳送](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md)
+* [鎖定目標和客群常見問題集](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+* [輪廓指令碼屬性](/help/main/c-target/c-visitor-profile/profile-parameters.md)
+* [網頁](/help/main/c-target/c-audiences/c-target-rules/site-pages.md)
+* [地理](/help/main/c-target/c-audiences/c-target-rules/geo.md)
+
+## Reporting and Analytics整合(A4T)
+
+下列主題可協助您解決報表問題，以及整合[!DNL Analytics]和[!DNL Target] (A4T)。
+
+* [報表常見問題集](/help/main/c-reports/reporting-frequently-asked-questions.md)
+* [疑難排解 Analytics 和 Target 整合](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+
+### A4T常見問題
+
+* [初始佈建 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
+* [活動設定 - A4T 常見問答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
+* [檢視報表 - A4T 常見問答](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-viewing-reports.md)
+* [重新導向產品建議 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
+* [提升度和可信度 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-lift-and-confidence.md)
+* [量度定義 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)
+* [共用量度、區段和報表 - A4T 常見問答](/help/main/c-target/c-troubleshooting-targets-and-audiences/a4t-faq-sharing-metrics-audiences-reports.md)
+* [分類 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-classifications.md)
+* [舊版 SiteCatalyst 到 Test&amp;Target 整合 - A4T 常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-old-integration.md)
+
+## 實施
+
+下列主題包含有關實作[!DNL Target]的疑難排解資訊。 它們發佈在[!DNL Adobe Target Developer Guide]中。
+
+* [受支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hant)
+* [使用雲端型例項搭配Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targeting-using-cloud-based-instances.html)
+* [全域mbox常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=zh-Hant)
+* [at.js常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-faq.html)
+* [使用Adobe Experience Cloud Debugger除錯at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html)
+* [at.js 版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html)
+* [適用於行動應用程式的 Target 常見問答](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html?lang=zh-Hant)
+* [搜尋引擎最佳化 (SEO) 友善測試](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
+* [內容安全性政策 (CSP)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html?lang=zh-Hant)
+
+## 管理
+
+下列主題可協助您解決[!DNL Target]服務的主機、使用者、許可權及狀態問題。
+
+* [疑難排解主機](/help/main/administrating-target/hosts.md)
+* [疑難排解使用者管理](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#troubleshoot-user-management)
+* [企業使用者權限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)
+* [系統狀態更新](/help/main/r-release-notes/system-status-updates.md)

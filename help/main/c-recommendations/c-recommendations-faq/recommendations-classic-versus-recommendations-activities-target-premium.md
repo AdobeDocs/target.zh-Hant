@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ ht-degree: 19%
 
 ## 推薦作為產品建議 {#recs-as-offer}
 
-建議可包含在[!UICONTROL A/B測試] （包括[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]）和[!UICONTROL 體驗鎖定目標] (XT)活動中。 除了其他功能以外，這還允許測試和鎖定相同活動中的建議與非建議內容。 如需詳細資訊，請參閱 [推薦作為產品建議](/help/main/c-recommendations/recommendations-as-an-offer.md)。
+建議可包含在&#x200B;**[!UICONTROL A/B測試]** （包括&#x200B;**[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]**）和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動中。 除了其他功能以外，這還允許測試和鎖定相同活動中的建議與非建議內容。 如需詳細資訊，請參閱 [推薦作為產品建議](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 
 ## 條件 {#criteria-comparison}
 

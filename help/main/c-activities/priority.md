@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -64,7 +64,7 @@ ht-degree: 19%
 
 ## [!UICONTROL 表單式體驗撰寫器]和VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-如果您的公司使用[!UICONTROL 表單式體驗撰寫器] *和* VEC，則可以傳遞多個[!UICONTROL 表單式體驗撰寫器]和VEC活動的內容。 以前，表單式工作流程中只能傳送一個活動。 可提供的表單式活動數量不再有任何限制。
+如果您的公司使用&#x200B;**[!UICONTROL 表單式體驗撰寫器]** *和* VEC，則可以傳遞多個&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;和VEC活動的內容。 以前，表單式工作流程中只能傳送一個活動。 可提供的表單式活動數量不再有任何限制。
 
 活動傳遞是使用下列決策流程決定:
 
@@ -74,7 +74,7 @@ ht-degree: 19%
 
    {{visitor-matching}}
 
-1. [!DNL Target]會檢查哪些相符的活動具有最高優先順序，以及該活動是在[!UICONTROL 表單式體驗撰寫器]中或在VEC中建立。
+1. [!DNL Target]會檢查哪些相符的活動具有最高優先順序，以及該活動是在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中或在VEC中建立。
 1. 如果表單式活動具有最高優先順序，則會傳回其內容以及所有相符VEC活動的內容。
 1. 如果VEC活動具有最高優先順序，則會傳回所有相符VEC活動的內容，但不會傳回任何表單式活動內容。
 1. 在頁面上執行且來自所有活動的結果會計入並反映在報表中。

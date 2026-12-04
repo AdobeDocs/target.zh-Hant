@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -39,7 +39,7 @@ Select要在您的[!DNL Adobe Target Recommendations]活動中使用的[條件](
 
 1. 在[建立新建議](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)時，請在&#x200B;**[!UICONTROL Select條件]**&#x200B;對話方塊中，找出並選取一或多個條件。
 
-   您可以使用[!UICONTROL 產業型別]篩選器、[!UICONTROL 頁面型別]篩選器和[!UICONTROL 相容]核取方塊來篩選條件清單。 這些選項可協助您找到所需的條件。
+   您可以使用&#x200B;**[!UICONTROL 產業型別]**&#x200B;篩選器、**[!UICONTROL 頁面型別]**&#x200B;篩選器和&#x200B;**[!UICONTROL 相容]**&#x200B;核取方塊來篩選條件清單。 這些選項可協助您找到所需的條件。
 
    * **產業類型:** 產業類型可用來幫助對 [!DNL Recommendations] 條件進行分類。 若要變更您的預設垂直產業，請按一下&#x200B;**[!UICONTROL 建議]** > **[!UICONTROL 設定]**，然後選取您想要的預設&#x200B;**[!UICONTROL 垂直產業]**&#x200B;設定。
    * **頁面類型:** 頁面類型可幫助您對您的建議進行分類。 也有可為每個頁面類型選擇的內建條件。

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -31,15 +31,15 @@ ht-degree: 49%
 
 建立規則之後，按一下&#x200B;**[!UICONTROL 完成]**。 此規則的摘要會顯示在要定位的那一層級的定位連結旁。
 
-您可以藉由新增更多條件，或在其他類別中建立額外條件，以進一步重新定義規則。 例如，您只能鎖定從Google存取您網站的舊金山Firefox使用者。 設定[!UICONTROL 地理]類別以鎖定來自舊金山、[!UICONTROL 瀏覽器]類別以鎖定使用Firefox的使用者，以及設定[!UICONTROL 流量來源]類別以鎖定來自[!UICONTROL Google]的使用者。 跨類別建立的規則會與AND運運算元結合。
+您可以藉由新增更多條件，或在其他類別中建立額外條件，以進一步重新定義規則。 例如，您只能鎖定從Google存取您網站的舊金山Firefox使用者。 設定&#x200B;**[!UICONTROL 地理]**&#x200B;類別以鎖定來自舊金山、**[!UICONTROL 瀏覽器]**&#x200B;類別以鎖定使用Firefox的使用者，以及設定&#x200B;**[!UICONTROL 流量來源]**&#x200B;類別以鎖定來自&#x200B;**[!UICONTROL Google]**&#x200B;的使用者。 跨類別建立的規則會與AND運運算元結合。
 
 若要建立包含跨類別之OR運算的複雜目標規則，請建立運算式目標。
 
 您也可以鎖定自訂輪廓參數和 `user.` 參數。 新增對象時，請拖放&#x200B;**[!UICONTROL 訪客設定檔]**，然後選擇您要用來鎖定目標活動的引數。 如果未顯示所需的引數，表示引數並未由mbox引發。
 
-使用搜尋方塊來搜尋您的[!UICONTROL 對象]清單。 您可以搜尋對象名稱的任何部分，或您可以將特定字串放在引號內。
+使用搜尋方塊來搜尋您的&#x200B;**[!UICONTROL 對象]**&#x200B;清單。 您可以搜尋對象名稱的任何部分，或您可以將特定字串放在引號內。
 
-您可以依對象名稱或上次修改日期來排序[!UICONTROL 對象]清單。 若要依名稱排序，請按一下欄標題，然後選擇依遞增或遞減順序來顯示客群。
+您可以依對象名稱或上次修改日期來排序&#x200B;**[!UICONTROL 對象]**&#x200B;清單。 若要依名稱排序，請按一下欄標題，然後選擇依遞增或遞減順序來顯示客群。
 
 ## 訓練影片：建立對象![教學課程徽章](/help/main/assets/tutorial.png)
 

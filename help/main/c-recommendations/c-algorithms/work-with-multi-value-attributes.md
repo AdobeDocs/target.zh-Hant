@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # 使用多值屬性 {#multi-value-attributes}
@@ -44,7 +44,7 @@ ht-degree: 2%
 
 若要允許[!DNL Recommendations]識別多值資料，應以JSON陣列傳送。
 
-若為JavaScript (`targetPageParams`)中的多值引數，請參閱&#x200B;*自訂實體屬性*&#x200B;中的[實作多值屬性](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)。
+如需JavaScript (`targetPageParams`)中的多值引數，請參閱[實作多值屬性](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)。
 
 在CSV檔案中，多值實體屬性會在屬性的儲存格中以JSON陣列形式傳送，如以下範例所示。
 

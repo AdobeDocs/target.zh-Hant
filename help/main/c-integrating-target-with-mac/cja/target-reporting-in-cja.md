@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 10%
@@ -69,7 +69,7 @@ ht-degree: 10%
 | 需求 | 詳細資料 |
 |---|---|
 | 存取 | 使用者和公司都必須有[!DNL Customer Journey Analytics]和[!DNL Target]的存取權。 若要取得任一解決方案的存取權，請聯絡組織的管理員或客戶代表。 |
-| [!DNL Target]角色 | 需要[!DNL Target]中的&#x200B;**[!UICONTROL 核准者]**&#x200B;或&#x200B;**[!UICONTROL 編輯者]**&#x200B;角色，才能建立具有[!DNL Customer Journey Analytics]報告的[!DNL Target]活動。 若為[Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)帳戶，請參閱[指定角色和許可權](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 若為[Target Premium](/help/main/c-intro/intro.md#premium)帳戶，請參閱[角色和許可權](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions)。 |
+| [!DNL Target]角色 | 需要[!DNL Target]中的&#x200B;**[!UICONTROL 核准者]**&#x200B;或&#x200B;**[!UICONTROL 編輯者]**&#x200B;角色，才能建立具有[!DNL Customer Journey Analytics]報告的[!DNL Target]活動。 若為[Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905)帳戶，請參閱[指定角色和許可權](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 若為[Target Premium](/help/main/c-intro/intro.md#premium)帳戶，請參閱[角色和許可權](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。 |
 | [!DNL Adobe Experience Platform]角色 | 使用者必須屬於[!DNL Adobe Experience Platform]中的角色，才能設定以[!DNL Customer Journey Analytics]作為報告來源的[!DNL Target]活動。 如需詳細資訊，請參閱[在 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}中新增角色 |
 | 實施 | 慣用的實作方法是透過[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}實作[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/zh-hant/docs/experience-platform){target=_blank}和[!DNL Target]。 |
 

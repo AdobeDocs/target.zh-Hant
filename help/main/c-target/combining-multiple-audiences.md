@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 55%
@@ -33,7 +33,7 @@ ht-degree: 55%
 >
 >如需詳細資訊，請參閱[使用來自Adobe Experience Platform的對象](/help/main/c-target/c-audiences/audiences.md#aep)。
 
-假設您有「新訪客」對象和「Chrome 使用者」對象。 針對特定的活動，您可能想要合併這些現有對象，以鎖定使用 Chrome 瀏覽器的新訪客作為目標。 您不需要建立第三個對象並儲存在[!UICONTROL 對象]資料庫中，僅需在建立活動或編輯現有活動時合併這兩個對象。
+假設您有「新訪客」對象和「Chrome 使用者」對象。 針對特定的活動，您可能想要合併這些現有對象，以鎖定使用 Chrome 瀏覽器的新訪客作為目標。 您不需要建立第三個對象並儲存在&#x200B;**[!UICONTROL 對象]**&#x200B;資料庫中，僅需在建立活動或編輯現有活動時合併這兩個對象。
 
 再舉一例，您可以鎖定所有忠誠客戶。 例如，您可以包含特定的[!DNL Audience Manager]對象來加入忠誠度狀態，並將其與目前工作階段中加入忠誠度計畫的人員所組成的[!DNL Target]對象結合。 結合這兩個對象比建立第三個永久對象容易。
 
@@ -43,7 +43,7 @@ ht-degree: 55%
 
 ## 建立活動時建立合併的受眾 {#section_2F1CE9434CC04174B4BA2BFC89B85D77}
 
-在三步驟引導式工作流程期間，您可以在活動的 [!UICONTROL Target] 頁面上建立隨選合併的對象。
+在三步驟引導式工作流程期間，您可以在活動的 **[!UICONTROL Target]** 頁面上建立隨選合併的對象。
 
 1. 建立[活動](/help/main/c-activities/activities.md)時，請在&#x200B;**[!UICONTROL 鎖定目標]**&#x200B;頁面上按一下三個垂直的點，然後按一下&#x200B;**[!UICONTROL 取代對象]**。
 
@@ -51,7 +51,7 @@ ht-degree: 55%
 
 1. 在&#x200B;**[!UICONTROL 「選擇對象」]**&#x200B;頁面上，選取所需對象旁的核取方塊，以使用這些對象作為合併對象的建置區塊。
 
-   使用[!UICONTROL 搜尋對象]方塊來縮小所需對象的搜尋範圍。
+   使用&#x200B;**[!UICONTROL 搜尋對象]**&#x200B;方塊來縮小所需對象的搜尋範圍。
 
    ![步驟結果](assets/combine_multiple_audiences1.png)
 
@@ -61,7 +61,7 @@ ht-degree: 55%
 
 1. (條件式) 視需要編輯新的合併對象。
 
-   [!UICONTROL 編輯對象]對話方塊可讓您從左側將其他對象建置區塊拖放至新的合併對象中。 您也可以新增排除規則和排除對象。
+   **[!UICONTROL 編輯對象]**&#x200B;對話方塊可讓您從左側將其他對象建置區塊拖放至新的合併對象中。 您也可以新增排除規則和排除對象。
 
    1. 使用拖放功能，將現有區段中的對象新增為第2層建置區塊。
 
@@ -69,7 +69,7 @@ ht-degree: 55%
 
       ![combine_multiple_audiences3圖片](assets/combine_multiple_audiences3.png)
 
-      請注意，兩個瀏覽器類型客群之間的運算子是 &quot;AND&quot;。 Select [!UICONTROL 和]下拉式清單，並將其變更為「或」，即可針對使用Firefox或Safari的新訪客建立新的合併對象。 請小心，避免建立規則來排除所有可能的客群成員。 例如，某人無法同時使用 Firefox 與 Safari 來造訪頁面。
+      請注意，兩個瀏覽器類型客群之間的運算子是 &quot;AND&quot;。 Select **[!UICONTROL 和]**&#x200B;下拉式清單，並將其變更為「或」，即可針對使用Firefox或Safari的新訪客建立新的合併對象。 請小心，避免建立規則來排除所有可能的客群成員。 例如，某人無法同時使用 Firefox 與 Safari 來造訪頁面。
 
       >[!NOTE]
       >
@@ -93,7 +93,7 @@ ht-degree: 55%
 
 ## 建立合併的對象以用於量度鎖定目標 {#section_A42E795AFCBD4575809C5942039910F0}
 
-您可以在活動的[!UICONTROL 「目標與設定」]頁面上建立隨選合併對象，以用於量度鎖定目標。 例如，若要使用合併的對象以根據轉換來建立鎖定目標，請執行下列動作:
+您可以在活動的&#x200B;**[!UICONTROL 「目標與設定」]**&#x200B;頁面上建立隨選合併對象，以用於量度鎖定目標。 例如，若要使用合併的對象以根據轉換來建立鎖定目標，請執行下列動作:
 
 1. 編輯或建立[活動](/help/main/c-activities/activities.md)時，請在&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面上選取&#x200B;**[!UICONTROL 轉換]**&#x200B;作為成功量度，然後選取&#x200B;**[!UICONTROL 已檢視Mbox]**&#x200B;作為動作。
 1. 在&#x200B;**[!UICONTROL 「搜尋 Mbox」]**&#x200B;欄位中選取所需的 Mbox。
@@ -101,7 +101,7 @@ ht-degree: 55%
    ![combine_multiple_audiences4影像](assets/combine_multiple_audiences4.png)
 
 1. 按一下齒輪圖示，然後按一下&#x200B;**[!UICONTROL 「新增對象鎖定目標」]**。
-1. 按一下&#x200B;**[!UICONTROL 「新增對象/目標狀況」]**&#x200B;連結，以顯示[!UICONTROL 「選擇對象」]對話方塊。
+1. 按一下&#x200B;**[!UICONTROL 「新增對象/目標狀況」]**&#x200B;連結，以顯示&#x200B;**[!UICONTROL 「選擇對象」]**&#x200B;對話方塊。
 
    ![combine_multiple_audiences5圖片](assets/combine_multiple_audiences5.png)
 
@@ -109,9 +109,9 @@ ht-degree: 55%
 
 ## 建立合併的對象以用於報表 {#section_4682D342EFBB43C38E54B99B3A1E14CD}
 
-您可以在活動的[!UICONTROL 「目標與設定」]頁面上建立隨選合併對象，以用於報表。
+您可以在活動的&#x200B;**[!UICONTROL 「目標與設定」]**&#x200B;頁面上建立隨選合併對象，以用於報表。
 
-1. 編輯或建立[活動](/help/main/c-activities/activities.md)時，請在&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面上按一下[!UICONTROL 報表對象]下的&#x200B;**[!UICONTROL 新增對象]**&#x200B;圖示，以顯示[!UICONTROL 選擇對象]頁面。
+1. 編輯或建立[活動](/help/main/c-activities/activities.md)時，請在&#x200B;**[!UICONTROL 目標與設定]**&#x200B;頁面上按一下&#x200B;**[!UICONTROL 報表對象]**&#x200B;下的&#x200B;**[!UICONTROL 新增對象]**&#x200B;圖示，以顯示&#x200B;**[!UICONTROL 選擇對象]**&#x200B;頁面。
 
    ![combine_multiple_audiences6圖片](assets/combine_multiple_audiences6.png)
 
@@ -121,7 +121,7 @@ ht-degree: 55%
 
 您可以在編輯現有活動時建立隨選合併客群。
 
-1. 在[!UICONTROL 「活動」]頁面中，暫留在所需的活動上，然後按一下&#x200B;**[!UICONTROL 「編輯」]** 圖示。
+1. 在&#x200B;**[!UICONTROL 「活動」]**&#x200B;頁面中，暫留在所需的活動上，然後按一下&#x200B;**[!UICONTROL 「編輯」]** 圖示。
 
    或
 

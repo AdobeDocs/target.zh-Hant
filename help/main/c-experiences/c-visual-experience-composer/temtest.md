@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL 視覺化體驗撰寫器] (VEC)中使用頁面傳送規則，以便在具有類似結構的頁面上包含相同體驗。
+**在此頁面上：**&#x200B;瞭解如何在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中使用頁面傳送規則，以便在具有類似結構的頁面上包含相同體驗。
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ ht-degree: 17%
 
 1. 建立或編輯活動，如[活動](/help/main/c-activities/activities.md)中所述。
 
-1. 在[!UICONTROL 視覺化體驗撰寫器] (VEC)中，按一下&#x200B;**[!UICONTROL 設定]**&#x200B;圖示（ ![設定圖示](/help/main/assets/icons/Setting.svg)），然後選取&#x200B;**[!UICONTROL 頁面傳送]**。
+1. 在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中，按一下&#x200B;**[!UICONTROL 設定]**&#x200B;圖示（ ![設定圖示](/help/main/assets/icons/Setting.svg)），然後選取&#x200B;**[!UICONTROL 頁面傳送]**。
 
    ![活動](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ ht-degree: 17%
 
 1. 建立或編輯活動，如[活動](/help/main/c-activities/activities.md)中所述。
 
-1. 若要指定顯示體驗的網域，請在[!UICONTROL 視覺化體驗撰寫器]中按一下&#x200B;**[!UICONTROL 設定]**&#x200B;圖示（ ![設定圖示](/help/main/assets/icons/Setting.svg)），然後選取&#x200B;**[!UICONTROL 頁面傳送]**。
+1. 若要指定顯示體驗的網域，請在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;中按一下&#x200B;**[!UICONTROL 設定]**&#x200B;圖示（ ![設定圖示](/help/main/assets/icons/Setting.svg)），然後選取&#x200B;**[!UICONTROL 頁面傳送]**。
 
 1. 按一下&#x200B;**[!UICONTROL 新增規則]** > **[!UICONTROL 網域]**。
 

@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '929'
+source-wordcount: '924'
 ht-degree: 8%
 ---
 # 使用at.js實作Analytics for Target (A4T)之前 {#before-implement-a4t}
@@ -56,7 +56,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->本頁僅適用於at.js實作。 如需有關使用[!DNL Adobe Experience Platform Web SDK]實作[!UICONTROL Analytics for Target] (A4T)的資訊，請參閱Experience Platform Web SDK[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=zh-Hant){target=_blank}中的Adobe Analytics for Target (A4T)登入。
+>本頁僅適用於at.js實作。 如需有關使用[!DNL Adobe Experience Platform Web SDK]實作&#x200B;**[!UICONTROL Analytics for Target]** (A4T)的資訊，請參閱Experience Platform Web SDK[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=zh-Hant){target=_blank}中的Adobe Analytics for Target (A4T)登入。
 
 ## 實作需求 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -88,15 +88,15 @@ at.js 1.8.0+ 和 at.js 2.x+ 不再搭配使用 2.5.0 之前的訪客 API 版本�
 
 ### 共用對象 {#shared-audiences}
 
-布建表單包含&#x200B;**[!UICONTROL 共用對象]**&#x200B;選項，位於「[!UICONTROL 您請求布建哪些功能]？」下。 填寫表單前請先注意下列資訊。
+布建表單包含&#x200B;**[!UICONTROL 共用對象]**&#x200B;選項，位於「**[!UICONTROL 您請求布建哪些功能]**？」下。 填寫表單前請先注意下列資訊。
 
 ![要求表單](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-請求&#x200B;**[!UICONTROL 共用對象]**&#x200B;可讓[!UICONTROL Target]和[!UICONTROL Adobe Audience Manager] (AAM)共用資訊，在此案例中是對象。
+請求&#x200B;**[!UICONTROL 共用對象]**&#x200B;可讓&#x200B;**[!UICONTROL Target]**&#x200B;和&#x200B;**[!UICONTROL Adobe Audience Manager]** (AAM)共用資訊，在此案例中是對象。
 
 >[!IMPORTANT]
 >
->[!UICONTROL Target]與AAM之間的整合需要額外付費。 AAM中的每個[!UICONTROL Target]呼叫都要計費。
+>**[!UICONTROL Target]**&#x200B;與AAM之間的整合需要額外付費。 AAM中的每個&#x200B;**[!UICONTROL Target]**&#x200B;呼叫都要計費。
 
 ## 資料收集變更 {#data-collection-changes}
 
@@ -133,6 +133,6 @@ at.js 1.8.0+ 和 at.js 2.x+ 不再搭配使用 2.5.0 之前的訪客 API 版本�
 
 當at.js、[!DNL Experience Cloud Visitor ID Service]和appMeasurement.js位於頁面上時，只要頁面中包含正確的補充ID，[!DNL Analytics]和[!DNL Target]就會在後端正確地拼接事件，以用於報告和分析目的。 A4T不需要進行其他作業即可正常運作。
 
-在某些情況下，可能需要更好地控制將與[!DNL Target]相關的分析資料傳送到[!DNL Analytics]的時間和方式。 例如，內部分析工具可用於內部用途，而資料也必須透過該工具傳送至[!DNL Analytics]，以便組織的其他成員可以繼續使用[!DNL Analytics]作為視覺報表來源。 如需詳細資訊，請參閱在&#x200B;*Analytics for Target實作*&#x200B;中為at.js[&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)實作步驟的中，參照所有網站頁面上at.js的步驟。
+在某些情況下，可能需要更好地控制將與[!DNL Target]相關的分析資料傳送到[!DNL Analytics]的時間和方式。 例如，內部分析工具可用於內部用途，而資料也必須透過該工具傳送至[!DNL Analytics]，以便組織的其他成員可以繼續使用[!DNL Analytics]作為視覺報表來源。 如需詳細資訊，請參閱在at.js的[實作步驟](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)中參照所有網頁上at.js的步驟。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

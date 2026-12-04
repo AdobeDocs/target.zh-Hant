@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # 疑難排解內容傳送 {#content-trouble}
 
@@ -58,7 +58,7 @@ mboxTrace和mboxDebug會公開促銷活動資料和設定檔資料給外部對�
 
 * 至少&#x200B;**[!UICONTROL 編輯者]**&#x200B;許可權（或&#x200B;**[!UICONTROL 核准者]**）
 
-  如需有關 [!DNL Target Standard] 客戶的詳細資訊，請參閱&#x200B;*使用者*&#x200B;中的[指定角色與權限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 如需有關 [!DNL Target Premium] 客戶的詳細資訊，請參閱[設定企業權限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)。
+  如需[!DNL Target Standard]客戶的詳細資訊，請參閱[指定角色和許可權](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 如需有關 [!DNL Target Premium] 客戶的詳細資訊，請參閱[設定企業權限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)。
 
 * 工作區/產品設定檔層級的管理員角色
 
@@ -197,7 +197,7 @@ Adobe Experience Cloud Debugger可協助您瞭解[!DNL Target]實作。 您可�
 
 **[!UICONTROL 活動URL]**&#x200B;決定符合活動訪客資格的頁面，並向使用者呈現活動體驗。 在活動建立期間出現提示時，輸入完整 URL 並不一定能確保在該網站頁面上傳遞內容，尤其是包含查詢字串參數的 URL。
 
-根據預設，[!UICONTROL 視覺化體驗撰寫器] (VEC)會開啟[視覺化體驗撰寫器設定](/help/main/administrating-target/visual-experience-composer-set-up.md)中指定的頁面。 您也可以在活動建立期間指定不同的頁面。
+根據預設，**[!UICONTROL 視覺化體驗撰寫器]** (VEC)會開啟[視覺化體驗撰寫器設定](/help/main/administrating-target/visual-experience-composer-set-up.md)中指定的頁面。 您也可以在活動建立期間指定不同的頁面。
 
 若要在VEC開啟之後顯示不同的頁面，請按一下&#x200B;**[!UICONTROL 設定齒輪圖示]** >選取&#x200B;**[!UICONTROL 頁面傳送]** >然後在&#x200B;**[!UICONTROL 活動URL]**&#x200B;欄位中指定所需URL。
 

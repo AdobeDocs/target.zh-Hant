@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ ht-degree: 12%
 | `at_preview_evaluate_as_true_audience_ids` | 字串 | 空白 | 以底線分隔的(「_」)區段ID清單，在[!DNL Target]請求的範圍內，應該一律（在目標定位和報告層級）評估為「true」。 |
 | `_AT_Debug` | 字串 | 視窗或主控台 | 主控台記錄或新視窗。 |
 | `adobe_mc_ref` |  |  | 將預設頁面的轉介 URL 傳給新頁面。 與 `AppMeasurement.js` 2.1 版 (或更新版) 一起使用時，[!DNL Adobe Analytics] 會在新頁面上將此參數值當作轉介 URL。 |
-| `adobe_mc_sdid` |  |  | 將[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]從預設頁面傳給新頁面。 傳遞這些ID可讓[!UICONTROL Analytics for Target] (A4T)將預設頁面上的[!DNL Target]要求與新頁面上的[!DNL Analytics]要求「拼接」起來。 |
+| `adobe_mc_sdid` |  |  | 將[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]從預設頁面傳給新頁面。 傳遞這些ID可讓&#x200B;**[!UICONTROL Analytics for Target]** (A4T)將預設頁面上的[!DNL Target]要求與新頁面上的[!DNL Analytics]要求「拼接」起來。 |
 
 +++
 
@@ -214,12 +214,12 @@ ht-degree: 12%
 
 | 活動類型 | at.js 1.x | at.js 2.x | 平台網頁SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B 測試] | 是 | 是 | 是 |
-| [!UICONTROL 自動分配] | 是 | 是 | 是 |
-| [!UICONTROL 自動鎖定目標] | 是 | 是 | 是 |
-| [!UICONTROL Automated Personalization] (AP) | 是 | 是 | 是 |
-| [!UICONTROL 體驗鎖定] (XT) | 是 | 是 | 是 |
-| [!UICONTROL 多變數測試] (MVT) | 是 | 是 | 是 |
-| [!UICONTROL 推薦] | 是 | 是 | 是 |
+| **[!UICONTROL A/B 測試]** | 是 | 是 | 是 |
+| **[!UICONTROL 自動分配]** | 是 | 是 | 是 |
+| **[!UICONTROL 自動鎖定目標]** | 是 | 是 | 是 |
+| **[!UICONTROL Automated Personalization]** (AP) | 是 | 是 | 是 |
+| **[!UICONTROL 體驗鎖定]** (XT) | 是 | 是 | 是 |
+| **[!UICONTROL 多變數測試]** (MVT) | 是 | 是 | 是 |
+| **[!UICONTROL 推薦]** | 是 | 是 | 是 |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

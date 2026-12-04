@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -68,13 +68,13 @@ ht-degree: 40%
 
 | 實施 | 解決方案 | 使用案例已啟用 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) 和 [!DNL Target] | 下一個工作階段的個人化 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium 或 Ultimate) 和 [!DNL Target] | 下一個工作階段的個人化 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | 下一個工作階段的個人化 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) 和 [!DNL Target] | 下一個工作階段的個人化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium 或 Ultimate) 和 [!DNL Target] | 下一個工作階段的個人化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | 下一個工作階段的個人化 |
 | [!DNL Adobe Experience Platform Web SDK]或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (任何 SKU) 和 [!DNL Target] | <ul><li>下一個工作階段的個人化</li><li>透過 Edge 進行同一頁面的個人化</li><li>共用區段時強制執行控管</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK]或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>[!DNL AAM] 區段</li><li>透過 [!DNL AAM] 進行第三方區段</li></ul></li><li>透過 Edge 進行同一頁面的個人化<ul><li>[!DNL RTCDP] 區段</li><li>共用區段時強制執行控管</li></ul></li></ul> |
-| 混合使用[!UICONTROL at.js]和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU) 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有[!UICONTROL at.js]的頁面</li></ul></li><li>同一頁面的個人化<ul><li>針對所有頁面和 [!DNL Platform Web SDK]</li></ul></li></ul> |
-| 混合使用[!UICONTROL at.js]和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有[!UICONTROL at.js]的頁面</li><li>[!DNL AAM] 區段</li><li>透過 [!DNL AAM] 進行第三方區段</li></ul></li></ul> |
+| 混合使用&#x200B;**[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU) 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有&#x200B;**[!UICONTROL at.js]**&#x200B;的頁面</li></ul></li><li>同一頁面的個人化<ul><li>針對所有頁面和 [!DNL Platform Web SDK]</li></ul></li></ul> |
+| 混合使用&#x200B;**[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有&#x200B;**[!UICONTROL at.js]**&#x200B;的頁面</li><li>[!DNL AAM] 區段</li><li>透過 [!DNL AAM] 進行第三方區段</li></ul></li></ul> |
 
 ## 區段評估時間 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ ht-degree: 40%
 | 藍本 | Edge 區段 (毫秒評估) | 串流區段 (分鐘評估) | 批次區段評估 |
 | --- | --- | --- | --- |
 | 來自 [!DNL Adobe Experience Platform] SDK 的事件/資料 | 是 | 是 | 不適用 |
-| 來自[!UICONTROL at.js]的事件 | 無 | 是 | 不適用 |
+| 來自&#x200B;**[!UICONTROL at.js]**&#x200B;的事件 | 無 | 是 | 不適用 |
 | 來自 [!DNL Target Mobile] SDK 的事件 | 無 | 是 | 不適用 |
 | 來自批次的事件 | 無 | 無 | 是 |
 | 來自離線資料的事件 (串流) | 無 | 是 | 是 |

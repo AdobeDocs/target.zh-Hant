@@ -28,34 +28,37 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 10%
+source-wordcount: '291'
+ht-degree: 9%
 ---
-# 開始實作[!DNL Target]
 
-開始使用[!DNL Adobe Target]之前，您必須在網站上實作它。
+# 開始實作[!DNL Target] {#get-started-implementing}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何依照實作型別，尋找在您的網站上實作[!DNL Target]所需的資訊。
+
+>[!ENDSHADEBOX]
+
+開始使用[!DNL Adobe Target]之前，您必須在網站上實作它。 [Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}包含您實作[!DNL Target]之前需要知道的資訊。
 
 {{permissions-update}}
 
-[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}包含實施[!DNL Target]之前需要知道的資訊。
+開發人員指南包含下列實施型別的相關資訊：
 
-開發人員入口網站包含下列實施型別的相關資訊：
+| 實施類型 | 提供的資訊 |
+|---|---|
+| [使用者端](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/client-side/overview) | 使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)的實作。 |
+| [伺服器端](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/server-side/server-side-overview) | 使用Node.js、Java、.NET和Python SDK實作。 |
+| [混合式](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/hybrid-overview) | 使用者端和伺服器端實作的組合實作。 |
+| [推薦](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations) | [!DNL Recommendations] （一種[Target Premium](/help/main/c-intro/intro.md#premium)產品）的實作。 |
+| [行動應用程式](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/mobile-apps/overview) | 使用[!DNL Adobe Experience Platform Mobile] SDK的實作。 |
+| [電子郵件](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/implement-email/overview) | 在電子郵件中實作[!DNL Target]。 |
 
-* **使用者端**：使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)實作的相關資訊。
-* **伺服器端**：關於使用Node.JS、JAVA、.NET和Python SDK實作的資訊。
-* **Hybrid**：如果您使用使用者端和伺服器端實作的組合，有關實作的資訊。
-* **建議**：協助您實作[!DNL Recommendations] （一種[Target Premium](/help/main/c-intro/intro.md#premium)產品）的相關資訊。
-* **行動應用程式**：協助您使用[!DNL Adobe Experience Platform Mobile] SDK實作的資訊。
-* **電子郵件**：協助您在電子郵件中實作[!DNL Target]的資訊。
-
-如需詳細資訊，請參閱[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}。
+如需詳細資訊，請參閱[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}。 如需可用的API，請參閱[開始使用Adobe Target SDK和API](/help/main/api/api-overview.md#get-started-api)。
 
 >[!NOTE]
 >
->先前包含在此指南的&#x200B;*實作Target*&#x200B;章節中的所有資訊（*Adobe Target從業人員指南*）現在包含在[開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}中。
-
-
-
-
+>先前包含在此指南的&#x200B;*實作Target*&#x200B;區段（*Adobe Target從業者指南*）中的所有資訊，現在包含在[開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}中。

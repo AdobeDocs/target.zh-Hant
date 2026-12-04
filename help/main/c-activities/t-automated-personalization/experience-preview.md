@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-可以為[!DNL Target]個[!UICONTROL Automated Personalization]活動產生體驗預覽URL，以便在活動上線進行預覽和QA之前，直接在您的網站上檢視體驗內容。 體驗預覽URL略過鎖定目標以強制檢視特定體驗。
+可以為[!DNL Target]個&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;活動產生體驗預覽URL，以便在活動上線進行預覽和QA之前，直接在您的網站上檢視體驗內容。 體驗預覽URL略過鎖定目標以強制檢視特定體驗。
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ ht-degree: 39%
 
 1. 檢閱和/或指定您的 URL。
 
-   * 如果您使用[!UICONTROL 視覺化體驗撰寫器] (VEC)，則會自動輸入您為活動指定的預設URL，並為活動中的每個體驗產生連結。 您可以變更此 URL 和新增其他 URL (如需要)。
-   * 如果您使用[!UICONTROL 表單式體驗撰寫器]，則不會自動輸入預設URL。 如果您先前未建立體驗預覽URL，請按一下[新增URL] **&#x200B;**。 您必須指定您要預覽的所有 URL 以及每個 URL 的名稱。
+   * 如果您使用&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)，則會自動輸入您為活動指定的預設URL，並為活動中的每個體驗產生連結。 您可以變更此 URL 和新增其他 URL (如需要)。
+   * 如果您使用&#x200B;**[!UICONTROL 表單式體驗撰寫器]**，則不會自動輸入預設URL。 如果您先前未建立體驗預覽URL，請按一下[新增URL] **&#x200B;**。 您必須指定您要預覽的所有 URL 以及每個 URL 的名稱。
 
    您可以新增多個 URL，當您執行多頁測試或範本測試，且要在一個以上的頁面上預覽活動時相當實用。
 
@@ -86,7 +86,7 @@ ht-degree: 39%
 
 * 只要頁面沒有變更，任何已儲存活動的預覽都會運作。
 * 無論活動是作用中或非作用中，都可以使用體驗預覽URL。
-* 您無法預覽處於[!UICONTROL 草稿]狀態的體驗。
+* 您無法預覽處於&#x200B;**[!UICONTROL 草稿]**&#x200B;狀態的體驗。
 * 檢視體驗預覽URL不會影響報表。
 
 **疑難排解體驗預覽URL**

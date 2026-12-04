@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ 透過API建立的[!DNL Recommendations]物件是否顯示在[!DNL Target] UI中？
 
-是. 透過API建立的[!UICONTROL Recommendations]物件（**[!UICONTROL 條件]**、**[!UICONTROL 設計]**、**[!UICONTROL 集合]**&#x200B;和&#x200B;**[!UICONTROL 排除專案]**）可在UI中使用，並可透過API或[!DNL Target] UI進行編輯。
+是. 透過API建立的&#x200B;**[!UICONTROL Recommendations]**&#x200B;物件（**[!UICONTROL 條件]**、**[!UICONTROL 設計]**、**[!UICONTROL 集合]**&#x200B;和&#x200B;**[!UICONTROL 排除專案]**）可在UI中使用，並可透過API或[!DNL Target] UI進行編輯。
 
 +++
 
@@ -163,7 +163,7 @@ ht-degree: 10%
 ![含有篩選不相容條件選項的Recommendations設定頁面反白顯示](assets/recs_settings_filter.png)
 
 * 如果未啟用&#x200B;**[!UICONTROL 篩選不相容的條件]**&#x200B;設定，[!DNL Target]就不會篩選演演算法選擇器中的演演算法，且所有演演算法都會顯示。
-* 如果已啟用此設定，在[!UICONTROL 視覺化體驗撰寫器] (VEC)活動中，[!DNL Target]會從選取的位置讀取entityId和類別ID。 接著會根據`currentItem|currentCategory`顯示演演算法（如果該位置有個別的值）。 因此，依照預設，只有與所選位置相容的演演算法會顯示在演演算法選擇器中。 選取條件時，清除&#x200B;**[!UICONTROL 相容]**&#x200B;核取方塊，仍可檢視不相容的演演算法。
+* 如果已啟用此設定，在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)活動中，[!DNL Target]會從選取的位置讀取entityId和類別ID。 接著會根據`currentItem|currentCategory`顯示演演算法（如果該位置有個別的值）。 因此，依照預設，只有與所選位置相容的演演算法會顯示在演演算法選擇器中。 選取條件時，清除&#x200B;**[!UICONTROL 相容]**&#x200B;核取方塊，仍可檢視不相容的演演算法。
 
   ![Select條件畫面中，反白顯示「相容」核取方塊](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->**[!UICONTROL 篩選不相容的條件]**&#x200B;設定僅適用於[!UICONTROL 視覺化體驗撰寫器] (VEC)中建立的活動。 此設定不適用於在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中建立的活動，因為[!DNL Target]沒有位置內容。
+>**[!UICONTROL 篩選不相容的條件]**&#x200B;設定僅適用於&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中建立的活動。 此設定不適用於在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中建立的活動，因為[!DNL Target]沒有位置內容。
 
 +++
 
@@ -351,7 +351,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 ## 已知問題 {#known-issues}
 
-下列是[!UICONTROL Recommendations]活動的已知問題：
+下列是&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動的已知問題：
 
 * 當[!DNL Target]傳回含`getOffer()`的JSON選件時，它會傳回JSON型別。 但是，JSON [!DNL Recommendations]設計傳回HTML型別。
 * 若60天內未經由動態消息或API收到更新，過期的實體即會確實過期。 不過，到期的實體不會在到期後從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 透過摘要或API刪除的實體目前也不會從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 (IRI-857)

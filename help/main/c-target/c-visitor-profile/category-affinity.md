@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '881'
 ht-degree: 57%
@@ -152,6 +152,6 @@ ht-degree: 57%
 
 ### 在活動中使用類別相關性對象 {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
-您可以在任何活動中使用類別相關性對象。 在三步驟引導式工作流程期間，在[!UICONTROL 目標]步驟上，選擇所需的對象。
+您可以在任何活動中使用類別相關性對象。 在三步驟引導式工作流程期間，在&#x200B;**[!UICONTROL 目標]**&#x200B;步驟上，選擇所需的對象。
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}
