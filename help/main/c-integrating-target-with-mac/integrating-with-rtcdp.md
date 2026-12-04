@@ -155,7 +155,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何在[!DNL Real-Time Customer Data Platform]中設定[!DNL Adobe Target]目的地，以開始從[!DNL Real-Time CDP]傳送區段和設定檔屬性到[!DNL Target]。
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449804/?captions=chi_hant&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何啟用從[!DNL Adobe Real-Time Customer Data Platform]到[!DNL Adobe Target]的區段和設定檔屬性，以在網站、行動應用程式和其他數位內容中顯示即時個人化內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447366/?captions=chi_hant&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何在[!DNL Adobe Target]中使用[!DNL Real-Time Customer Data Platform]區段，在網站和行動應用程式上提供個人化體驗。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446838/?captions=chi_hant&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何在[!DNL Adobe Target]中使用[!DNL Adobe Real-Time Customer Data Platform]設定檔屬性，在網站和行動應用程式上提供個人化體驗。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451904/?captions=chi_hant&learn=on)
 
 +++
 

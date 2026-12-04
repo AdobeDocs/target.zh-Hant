@@ -97,6 +97,6 @@ ht-degree: 13%
 * 新增報表對象以建立報表篩選器。
 * 輸入活動的附註。
 
->[!VIDEO](https://video.tv.adobe.com/v/17381)
+>[!VIDEO](https://video.tv.adobe.com/v/3507952?captions=chi_hant)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

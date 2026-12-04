@@ -113,7 +113,7 @@ ht-degree: 9%
 
 此影片說明[!DNL Target Standard]中可用的帳戶設定。
 
->[!VIDEO](https://video.tv.adobe.com/v/17379)
+>[!VIDEO](https://video.tv.adobe.com/v/3507634?captions=chi_hant)
 
 +++
 
