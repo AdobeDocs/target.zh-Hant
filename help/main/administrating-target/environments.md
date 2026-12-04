@@ -99,7 +99,7 @@ ht-degree: 9%
 >
 >[!DNL Recommendations]如果主機會切換主機群組， 的使用者必須重建其行為資料庫和產品資料庫。
 >
->在 [!DNL Adobe Experience Platform] 資料流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定[預設環境時，此設定會覆寫[!DNL Target]中的設定。
+>在 [!DNL Adobe Experience Platform] 資料流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定預設環境時，此設定會覆寫[!DNL Target]中的設定。
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="檢視Target Premium包含的內容。"}建議：根據環境（主機群組）篩選集合和排除專案 {#recs-environment}
 

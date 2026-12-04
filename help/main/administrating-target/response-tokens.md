@@ -102,7 +102,7 @@ ht-degree: 9%
    <tr><td><code>profile.categoryAffinities</code></td><td>以字串形式傳回訪客前5名類別的陣列。</td></tr>
    <tr><td>活動</td><td><code>activity.name</code><br><code>activity.id</code><br><code>experience.name</code><br><code>experience.id</code><br><code>offer.name</code><br><code>offer.id</code></td><td>目前活動的詳細資料。<br>請注意，優惠引數的值是在體驗層級上評估的。</td></tr>
    <tr><td>地理</td><td><code>geo.country</code><br><code>geo.countryCode</code><br><code>geo.state</code><br><code>geo.city</code><br><code>geo.zip</code><br><code>geo.dma</code><br><code>geo.domainName</code><br><code>geo.ispName</code><br><code>geo.connectionSpeed</code><br><code>geo.mobileCarrier</code></td><td>請參閱<a href="/help/main/c-target/c-audiences/c-target-rules/geo.md">地理</a>，以取得在活動中使用地理鎖定目標的詳細資訊。</td></tr>
-   <tr><td rowspan="2">流量分配方法<br> （僅適用於<b>[！UICONTROL自動鎖定目標]</b>和<b>[！UICONTROL Automated Personalization]</b>活動。）</td><td><code>experience.trafficAllocationId</code></td><td>如果訪客從「控制」流量中收到體驗，則傳回0；如果訪客從「已鎖定目標」流量分佈中收到體驗，則傳回1。</td></tr>
+   <tr><td rowspan="2">流量分配方法<br> （僅適用於<b>[!UICONTROL 自動鎖定目標]</b>和<b>[!UICONTROL Automated Personalization]</b>活動。）</td><td><code>experience.trafficAllocationId</code></td><td>如果訪客從「控制」流量中收到體驗，則傳回0；如果訪客從「已鎖定目標」流量分佈中收到體驗，則傳回1。</td></tr>
    <tr><td><code>experience.trafficAllocationType</code></td><td>傳回「控制」或「已鎖定目標」。</td></tr>
    </tbody>
    </table>
@@ -113,7 +113,7 @@ ht-degree: 9%
    >
    >含特殊字元的參數不會顯示在清單中。 僅支援英數字元和底線。
 
-1. 如有需要，請新增尚未透過[!DNL Target]要求傳遞且尚未載入[!DNL Target] UI的設定檔引數，以將其用作回應Token。 按一下&#x200B;**[!UICONTROL [新增回應Token]]**，提供Token名稱，然後按一下[啟動]****。
+1. 如有需要，請新增尚未透過[!DNL Target]要求傳遞且尚未載入[!DNL Target] UI的設定檔引數，以將其用作回應Token。 按一下&#x200B;**[!UICONTROL [新增回應Token]]**，提供Token名稱，然後按一下[啟動]&#x200B;**&#x200B;**。
 1. 建立活動。
 
 ## 接聽回應並讀取回應Token {#listen}

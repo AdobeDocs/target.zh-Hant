@@ -92,7 +92,7 @@ ht-degree: 0%
 
 ### 提升度
 
-下圖顯示[!DNL Target]報表中的&#x200B;**[!UICONTROL 提升度]**&#x200B;和提升度&#x200B;]**的**[!UICONTROL &#x200B;信賴區間。 數字代表提升度界限的平均值，而箭頭則反映提升度為正數或負數。 箭頭會以灰色顯示，直到信賴度超過95%為止。 信賴度超過此臨界值後，箭頭會根據提升度為正值或負值，變成綠色或紅色。
+下圖顯示[!DNL Target]報表中的&#x200B;**[!UICONTROL 提升度]**&#x200B;和提升度&#x200B;**的**&#x200B;信賴區間。 數字代表提升度界限的平均值，而箭頭則反映提升度為正數或負數。 箭頭會以灰色顯示，直到信賴度超過95%為止。 信賴度超過此臨界值後，箭頭會根據提升度為正值或負值，變成綠色或紅色。
 
 <p style="text-align:center;"><img width="35%" src="img/lift.png"></p>
 
@@ -120,7 +120,7 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 
 <p style="text-align:center;"><img width="40%" src="img/lift_CI.png"></p>
 
-此計算使用「差異」方法，此檔案](/help/main/assets/confidence_interval_lift.pdf)將更詳細地說明[。
+此計算使用「差異」方法，此檔案[&#128279;](/help/main/assets/confidence_interval_lift.pdf)將更詳細地說明。
 
 ### [!UICONTROL 信賴度]
 

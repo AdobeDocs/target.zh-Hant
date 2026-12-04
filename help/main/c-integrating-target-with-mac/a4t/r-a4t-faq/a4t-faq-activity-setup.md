@@ -53,7 +53,7 @@ ht-degree: 9%
 
 +++ 無法存取目標量度的進階設定
 
-對於使用[!DNL Analytics]作為報告來源(A4T)的活動，目標量度會在每次曝光&#x200B;]**設定上使用**[!UICONTROL &#x200B;遞增計數並保留活動中的使用者&#x200B;]**和**[!UICONTROL 。 這些設定是&#x200B;*不可設定的*。
+對於使用[!DNL Analytics]作為報告來源(A4T)的活動，目標量度會在每次曝光&#x200B;**設定上使用**&#x200B;[!UICONTROL &#x200B;遞增計數並保留活動中的使用者&#x200B;]&#x200B;**和**。 這些設定是&#x200B;*不可設定的*。
 
 如需詳細資訊，請參閱[量度定義 — A4T常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)中的「目標量度無法存取進階設定」。
 

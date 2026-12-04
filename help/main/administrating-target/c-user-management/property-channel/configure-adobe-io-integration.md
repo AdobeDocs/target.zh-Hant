@@ -71,7 +71,7 @@ ht-degree: 16%
 
 1. 按一下「**[!UICONTROL 整合]**」標籤。
 
-1. （視條件而定）若要新增整合，請按一下[新增整合] ****，選取想要的整合，然後按一下[儲存] ****。
+1. （視條件而定）若要新增整合，請按一下[新增整合] **&#x200B;**，選取想要的整合，然後按一下[儲存] **&#x200B;**。
 
 1. 從&#x200B;**[!UICONTROL 產品角色]**&#x200B;下拉式清單中，選取該工作區的所需角色。 如需每個角色的描述，請參閱[辭彙與定義](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。
 

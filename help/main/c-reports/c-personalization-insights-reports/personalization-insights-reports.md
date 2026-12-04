@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 自動鎖定目標]** (AT)活動的使用者可以使用兩個專用報表： [**[!UICONTROL 自動化區段&#x200B;]**報表](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)和[**[!UICONTROL 重要屬性]**&#x200B;報表](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 它們一起提供有關您的AP和AT活動背後的[!DNL Target]個人化模型如何個人化訪客流量的更多資訊。 [隨機森林演演算法](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)是這些模型的基礎。
+**[!UICONTROL Automated Personalization]** (AP)和&#x200B;**[!UICONTROL 自動鎖定目標]** (AT)活動的使用者可以使用兩個專用報表： [**[!UICONTROL 自動化區段&#x200B;]**&#x200B;報表](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)和[**[!UICONTROL 重要屬性]**&#x200B;報表](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 它們一起提供有關您的AP和AT活動背後的[!DNL Target]個人化模型如何個人化訪客流量的更多資訊。 [隨機森林演演算法](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)是這些模型的基礎。
 
 提供兩種&#x200B;**[!UICONTROL Personalization Insights]**&#x200B;報告：
 
@@ -87,7 +87,7 @@ ht-degree: 19%
 
 * **[!UICONTROL Personalization Insights]**&#x200B;報告只有在從&#x200B;**[!UICONTROL 報告量度]**&#x200B;下拉式清單中選取&#x200B;**[!UICONTROL 主要目標]**&#x200B;時才可用。
 
-* **[!UICONTROL 只有[預設環境](/help/main/administrating-target/hosts.md)才支援Personalization Insights]**&#x200B;報告。
+* **只有[預設環境](/help/main/administrating-target/hosts.md)才支援Personalization Insights**&#x200B;報告。
 
 * **[!UICONTROL Personalization Insights]**&#x200B;報告只會針對處於&#x200B;**[!UICONTROL 即時]**&#x200B;狀態且已啟用且接收流量至少15天的活動產生。
 

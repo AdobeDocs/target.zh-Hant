@@ -104,7 +104,7 @@ ht-degree: 8%
 | 選項 | 使用它可以 |
 |---|---|
 | **[!UICONTROL 組織]** | Select是另一個組織（如果公司有多個組織）。 |
-| **[!UICONTROL Beta意見]** | （視條件而定） **[!UICONTROL Beta意見反應]**&#x200B;圖示可以顯示給正式[!DNL Target] Beta計畫中的參與者。 若要提供意見回饋，請輸入說明，包括適用的檔案或熒幕擷取畫面以及任何必要的額外詳細資料，然後按一下[提交]****。 |
+| **[!UICONTROL Beta意見]** | （視條件而定） **[!UICONTROL Beta意見反應]**&#x200B;圖示可以顯示給正式[!DNL Target] Beta計畫中的參與者。 若要提供意見回饋，請輸入說明，包括適用的檔案或熒幕擷取畫面以及任何必要的額外詳細資料，然後按一下[提交]&#x200B;**&#x200B;**。 |
 | **[!UICONTROL 組織]** | （條件式） *組織*&#x200B;是可讓管理員設定群組和使用者，以及控制[!DNL Adobe Experience Cloud]中單一登入的實體。 它橫跨所有[!DNL Experience Cloud]產品和解決方案，通常為公司，但公司可以有許多組織。 如果公司有多個組織，請從&#x200B;**[!UICONTROL 組織]**&#x200B;下拉式清單中選取所需的組織。 |
 | [!DNL Coworker] ![同事圖示](/help/main/c-intro/assets/coworker-icon.png) | （條件式）如果組織已授予許可權，請使用[!DNL Coworker]。 檢視Adobe Target的[同事技能](/help/main/c-intro/coworker-skills.md)。 |
 | **[!UICONTROL 說明]** ![說明圖示](/help/main/assets/icons/HelpOutline.svg) | 存取資訊、影片、部落格等，以協助更有效地使用[!DNL Target]。 從那裡，可以建立支援票證、尋找支援電話號碼、透過Twitter提出問題，或提供意見回饋，以告知[!DNL Target]團隊目前的情況。<br>![說明](/help/main/c-intro/assets/help.png) |

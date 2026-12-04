@@ -57,7 +57,7 @@ ht-degree: 4%
 1. 接受 [!DNL Adobe Experience Cloud] 的邀請。
 1. 出現提示時，請建立Adobe ID （如果尚未存在），或使用現有的Adobe ID登入。
 1. 接受&#x200B;**[!UICONTROL 使用條款]**。
-1. 檢閱目前已完成步驟的摘要，然後按一下[繼續前往Experience Cloud] ****。
+1. 檢閱目前已完成步驟的摘要，然後按一下[繼續前往Experience Cloud] **&#x200B;**。
 1. 登入[!DNL Adobe Experience Cloud]並按一下&#x200B;**[!UICONTROL 連結帳戶]**。
 
    >[!NOTE]

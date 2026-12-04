@@ -60,7 +60,7 @@ ht-degree: 10%
 
 >[!IMPORTANT]
 >
->此整合與Target ]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的[[!UICONTROL Adobe Analytics不同。 實作和支援的活動型別不同，而且整合不包含如A4T之類的預先建立報表。 活動報告必須在[!DNL Customer Journey Analytics]中建置。 在對[!DNL Target]個活動使用此整合前，請先徹底閱讀此頁面。
+>此整合與Target [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的Adobe Analytics不同。 實作和支援的活動型別不同，而且整合不包含如A4T之類的預先建立報表。 活動報告必須在[!DNL Customer Journey Analytics]中建置。 在對[!DNL Target]個活動使用此整合前，請先徹底閱讀此頁面。
 
 ## 開始之前 {#before-you-begin}
 
@@ -205,7 +205,7 @@ ht-degree: 10%
 
      ![實驗面板中的內容標籤](/help/main/c-integrating-target-with-mac/cja/assets/context-labels.png){width="600" zoomable="yes"}
 
-1. 完成設定任何其他欄位，然後按一下[儲存]並繼續&#x200B;]**。**[!UICONTROL 
+1. 完成設定任何其他欄位，然後按一下[儲存]並繼續&#x200B;**。**
 
 ## 在[!DNL Customer Journey Analytics]中建立和檢視活動報告 {#view-reports}
 

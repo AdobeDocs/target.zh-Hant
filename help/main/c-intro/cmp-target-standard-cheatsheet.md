@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ 我可以將活動排程在固定時間開始和結束嗎?
 
-使用三部分活動工作流程的[!UICONTROL 目標與設定]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步驟中的[排程功能，指定開始和結束日期。
+使用三部分活動工作流程的[!UICONTROL 目標與設定]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步驟中的排程功能，指定開始和結束日期。
 
 請記得啟動活動，因為只有已上線的活動才遵守指定的排程。 達到結束日期之後，活動會進入&#x200B;**[!UICONTROL 已結束]**&#x200B;狀態。
 
@@ -283,7 +283,7 @@ ht-degree: 23%
 
 +++ 我有多個網域。 一個網域需要啟用增強體驗撰寫器，而其他網域則需要將它停用。 我應該怎麼做?
 
-使用活動層級](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的[增強體驗撰寫器選項來覆寫預設設定（**[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**）。
+使用活動層級[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的增強體驗撰寫器選項來覆寫預設設定（**[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**）。
 
 +++
 
@@ -375,7 +375,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 
 +++ 我可以變更評估報表的控制體驗，或變更訪客造訪的計算方法嗎?
 
-使用報表頁面](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的[設定齒輪進行這些變更。 設定說明說明計算方式的差異。
+使用報表頁面[&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的設定齒輪進行這些變更。 設定說明說明計算方式的差異。
 
 +++
 

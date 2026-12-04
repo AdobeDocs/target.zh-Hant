@@ -90,7 +90,7 @@ ht-degree: 16%
 | 訂單金額 | 在插入「下訂單」mbox時可供使用。 |
 | 訂單旗標 | 表示重複或極端訂單。 如需決定何時將訂單標籤為極端的規則，請參閱[排除極端值](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values)。 |
 | 產品 ID | 以逗號串連的產品ID總長度不得超過255個字元。 否則，ID不會在報表中正確顯示。 例如，若您的訂單有ID為&quot;aa， bb&quot;的產品，則總長度為&quot;aa，bb&quot; = 5。 |
-| 體驗 | 在&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL 體驗鎖定目標]** (XT)及&#x200B;**[!UICONTROL 多變數測試]** (MVT)活動的&#x200B;**[!UICONTROL 訂單詳細資料]**&#x200B;報表中，**[!UICONTROL 體驗]**&#x200B;欄包含體驗`localId`。 這是從產品建議 Token 中的 `$campaign.recipe.id` 輸出的值。<br>**[!UICONTROL Automated Personalization ]**(AP)活動沒有**[!UICONTROL &#x200B;體驗&#x200B;]**欄。**[!UICONTROL &#x200B;演演算法名稱&#x200B;]**欄已取代為「控制」與「已鎖定目標」術語，如[!DNL Target].<br>**[!UICONTROL Recommendations]**&#x200B;活動的其他位置所示，未受影響。 |
+| 體驗 | 在&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL 體驗鎖定目標]** (XT)及&#x200B;**[!UICONTROL 多變數測試]** (MVT)活動的&#x200B;**[!UICONTROL 訂單詳細資料]**&#x200B;報表中，**[!UICONTROL 體驗]**&#x200B;欄包含體驗`localId`。 這是從產品建議 Token 中的 `$campaign.recipe.id` 輸出的值。<br>**[!UICONTROL Automated Personalization &#x200B;]**(AP)活動沒有&#x200B;**[!UICONTROL &#x200B;體驗&#x200B;]**&#x200B;欄。**[!UICONTROL &#x200B;演演算法名稱&#x200B;]**&#x200B;欄已取代為「控制」與「已鎖定目標」術語，如[!DNL Target].<br>**[!UICONTROL Recommendations]**&#x200B;活動的其他位置所示，未受影響。 |
 
 >[!NOTE]
 >
