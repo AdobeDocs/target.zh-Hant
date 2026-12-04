@@ -2,7 +2,7 @@
 keywords: 推薦;設定;名稱;目標;優先順序;持續時間;報表設定;其他中繼資料
 description: 瞭解如何進行設定，以說明和控制Adobe Target中的Recommendations活動。
 title: 如何設定Recommendations活動設定？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ ht-degree: 13%
 
 活動名稱中不允許下列字元： `/`、`?`、`#`、`:`、`=`、`+`、`-`和`@`。
 
-如果[!UICONTROL Recommendations Classic]中的另一個活動已存在[!DNL Recommendations]活動的名稱，則會以新名稱重新同步新活動。 新名稱是原始名稱，會附加時間戳記，使其成為唯一名稱。 它會顯示在[!DNL Target Standard/Premium]和[!UICONTROL Recommendations Classic]中。
+如果&#x200B;**[!UICONTROL Recommendations Classic]**&#x200B;中的另一個活動已存在[!DNL Recommendations]活動的名稱，則會以新名稱重新同步新活動。 新名稱是原始名稱，會附加時間戳記，使其成為唯一名稱。 它會顯示在[!DNL Target Standard/Premium]和&#x200B;**[!UICONTROL Recommendations Classic]**&#x200B;中。
 
 ## 目標
 
@@ -97,6 +97,6 @@ ht-degree: 13%
 * 新增報表對象以建立報表篩選器。
 * 輸入活動的附註。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507952?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

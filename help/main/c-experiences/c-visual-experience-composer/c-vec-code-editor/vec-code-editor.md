@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL 視覺化體驗撰寫器] (VEC)的&#x200B;**[!UICONTROL 修改]**&#x200B;面板中檢視、編輯、刪除和新增修改，以及如何使用自訂程式碼。
+**在此頁面上：**&#x200B;瞭解如何在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)的&#x200B;**[!UICONTROL 修改]**&#x200B;面板中檢視、編輯、刪除和新增修改，以及如何使用自訂程式碼。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]中的&#x200B;**[!UICONTROL 修改]**&#x200B;面板會顯示對[!UICONTROL 視覺化體驗撰寫器] (VEC)中的頁面所做的所有變更，並允許透過按一下頁面上的每個元素並[選取動作](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)進行其他變更。 每個變更在&#x200B;**[!UICONTROL 修改]**&#x200B;清單中都顯示為個別的動作或元素。 修改內容也可以直接新增為下列型別： CSS選取器、Mbox及自訂程式碼。
+[!DNL Adobe Target]中的&#x200B;**[!UICONTROL 修改]**&#x200B;面板會顯示對&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中的頁面所做的所有變更，並允許透過按一下頁面上的每個元素並[選取動作](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)進行其他變更。 每個變更在&#x200B;**[!UICONTROL 修改]**&#x200B;清單中都顯示為個別的動作或元素。 修改內容也可以直接新增為下列型別： CSS選取器、Mbox及自訂程式碼。
 
 ## 修改概觀 {#modifications-overview}
 
@@ -86,7 +86,7 @@ ht-degree: 22%
    |--- |--- |
    | CSS 選擇器 | 在&#x200B;**[!UICONTROL CSS元素選取器]**&#x200B;方塊中，指定要修改的CSS元素，選取動作型別（**[!UICONTROL 設定內容]**&#x200B;或&#x200B;**[!UICONTROL 設定屬性]**），然後填寫必要的資訊和需要的內容。 |
    | mbox | 指定mbox名稱和所需內容。 |
-   | 自訂程式碼 | 指定選擇性名稱，視需要選取或取消選取`<HEAD>`區段&#x200B;**中的**&#x200B;新增程式碼核取方塊，然後新增自訂程式碼。 如需詳細資訊，請參閱[自訂程式碼](#custom-code)。 |
+   | 自訂程式碼 | 指定選擇性名稱，視需要選取或取消選取`<HEAD>`區段&#x200B;]**中的**[!UICONTROL &#x200B;新增程式碼核取方塊，然後新增自訂程式碼。 如需詳細資訊，請參閱[自訂程式碼](#custom-code)。 |
 
    >[!NOTE]
    >

@@ -2,7 +2,7 @@
 keywords: 推薦;產品建議
 description: 了解如何使用 Adobe 推薦作為 A/B 測試 (包括自動分配和自動鎖定目標) 以及體驗鎖定 (XT) 活動的產品建議。
 title: 如何使用推薦作為其他活動類型的產品建議？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User
 level: Intermediate
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解如何在[!UICONTROL A/B測試]和[!UICONTROL 體驗鎖定目標] (XT)活動中新增、編輯和刪除建議作為選件。
+**在此頁面上：**&#x200B;瞭解如何在&#x200B;**[!UICONTROL A/B測試]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動中新增、編輯和刪除建議作為選件。
 
 >[!ENDSHADEBOX]
 
-除了[!UICONTROL Recommendations]活動之外，建議也可包含在[!UICONTROL A/B測試] （包括[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]）和[!UICONTROL 體驗鎖定目標] (XT)活動中。 這可提供下列功能：
+除了&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動之外，建議也可包含在&#x200B;**[!UICONTROL A/B測試]** （包括&#x200B;**[!UICONTROL 自動分配]**&#x200B;和&#x200B;**[!UICONTROL 自動鎖定目標]**）和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動中。 這可提供下列功能：
 
 * 在同一個活動內測試及鎖定建議與非建議內容。
 * 嘗試在頁面上放置建議，包括多個建議的順序。
@@ -42,7 +42,7 @@ ht-degree: 12%
 
 ## 新增建議作為選件 {#add-recs-offer}
 
-使用[!UICONTROL 視覺化體驗撰寫器] (VEC)在[!UICONTROL A/B測試]或XT活動中建立體驗時，建議會新增為選件。
+使用&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)在&#x200B;**[!UICONTROL A/B測試]**&#x200B;或XT活動中建立體驗時，建議會新增為選件。
 
 1. 開始VEC的三步驟引導式工作流程，以建立[A/B測試](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)或[體驗鎖定目標](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT)活動。
 
@@ -71,7 +71,7 @@ ht-degree: 12%
 
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
-1. 使用三步驟引導式工作流程完成[!UICONTROL A/B測試]或XT活動的設定。
+1. 使用三步驟引導式工作流程完成&#x200B;**[!UICONTROL A/B測試]**&#x200B;或XT活動的設定。
 
 ## 編輯Recommendations選件 {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ ht-degree: 12%
 
 ## 檢視建議選件的狀態 {#status}
 
-建議選件（演演算法）的狀態會顯示在[!UICONTROL A/B測試]和包含建議選件之XT活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面底部。 狀態為下列其中一項：
+建議選件（演演算法）的狀態會顯示在&#x200B;**[!UICONTROL A/B測試]**&#x200B;和包含建議選件之XT活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面底部。 狀態為下列其中一項：
 
 * **[!UICONTROL 個結果已就緒]**
 * **[!UICONTROL 個結果未就緒]**

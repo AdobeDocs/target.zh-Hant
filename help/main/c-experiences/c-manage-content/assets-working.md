@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解[!DNL Adobe Target]的[!UICONTROL 選件]資料庫中的代碼選件、影像選件和資料夾中可用的工作。
+**在此頁面上：**&#x200B;瞭解[!DNL Adobe Target]的&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫中的代碼選件、影像選件和資料夾中可用的工作。
 
 >[!ENDSHADEBOX]
 
-代碼選件、影像選件及其資料夾是在[!DNL Adobe Target]的[!UICONTROL 選件]資料庫中進行管理。 可用的工作包括註釋、複製、刪除、下載、編輯、共用和檢視屬性。
+代碼選件、影像選件及其資料夾是在[!DNL Adobe Target]的&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫中進行管理。 可用的工作包括註釋、複製、刪除、下載、編輯、共用和檢視屬性。
 
 ## 存取優惠資料庫
 
@@ -43,9 +43,9 @@ ht-degree: 2%
 
 1. 按一下&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**&#x200B;或&#x200B;**[!UICONTROL 影像選件]**。
 
-   如需有關搜尋[!UICONTROL 選件]資料庫的資訊，請參閱[搜尋和篩選內容](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)。
+   如需有關搜尋&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫的資訊，請參閱[搜尋和篩選內容](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)。
 
-1. （有條件）若是影像選件，若要在[!UICONTROL 卡片檢視]與[!UICONTROL 清單檢視]之間切換，請按一下資料庫右上角的[!UICONTROL 卡片檢視]圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或[!UICONTROL 清單檢視]圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
+1. （有條件）若是影像選件，若要在&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;與&#x200B;**[!UICONTROL 清單檢視]**&#x200B;之間切換，請按一下資料庫右上角的&#x200B;**[!UICONTROL 卡片檢視]**&#x200B;圖示（![卡片檢檢視示](/help/main/assets/icons/ViewCard.svg)）或&#x200B;**[!UICONTROL 清單檢視]**&#x200B;圖示（![清單檢檢視示](/help/main/assets/icons/ViewList.svg)）。
 
 可用的動作在[代碼選件選項](#code-offers-options)和[影像選件選項](#image-offers-options)中說明。
 
@@ -104,6 +104,6 @@ ht-degree: 2%
 
 * 您可以刪除整個資料夾，並包含任意數量的資產和子資料夾。 此功能適用於[!DNL Target] UI和[!DNL Adobe Experience Cloud Assets] UI。
 * 刪除含有大量影像的資料夾時，背景程式可能需要幾分鐘時間，然後UI才會重新整理並顯示最終狀態。 時間取決於影像數量，而非影像大小：理想的預估情況是2,000個影像需要10分鐘。 在此期間，其他工作可以繼續，並且稍後可以檢查最終狀態以驗證刪除。
-* 可以刪除[!UICONTROL 影像選件]資料庫中的非空白資料夾。 當活動參照資料夾中沒有任何影像時，將會刪除整個資料夾及其內容。 在活動中參照資料夾中的某些影像時，會刪除所有未參照的影像，並保留參照的影像和包含這些影像的資料夾。
+* 可以刪除&#x200B;**[!UICONTROL 影像選件]**&#x200B;資料庫中的非空白資料夾。 當活動參照資料夾中沒有任何影像時，將會刪除整個資料夾及其內容。 在活動中參照資料夾中的某些影像時，會刪除所有未參照的影像，並保留參照的影像和包含這些影像的資料夾。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

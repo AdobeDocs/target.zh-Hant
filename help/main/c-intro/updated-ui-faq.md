@@ -3,6 +3,8 @@ keywords: target使用者介面；使用者介面；ui；常見問題集；faq
 description: 有關更新[!DNL Target]t使用者介面的問答。
 title: 我可以在哪裡找到有關已更新[!DNL Target] UI的常見問題集？
 feature: Overview
+hide: true
+hidefromtoc: true
 role: User, Admin, Developer
 level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
@@ -35,14 +37,14 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '2022'
+source-wordcount: '2010'
 ht-degree: 1%
 ---
 # [!DNL Target] UI更新常見問題集
 
-2025年推出的新功能，[!DNL Adobe Target]重新設計的使用者介面可為所有使用者提供更乾淨、更直覺的體驗。 此常見問題集涵蓋[!DNL Target] UI和[!UICONTROL Visual Experience Composer] (VEC)的重要更新，包括導覽變更、功能放置和移除暫時UI切換。 無論您是行銷人員、開發人員或管理員，此指南都可協助您順利轉換及更聰明的工作流程。
+2025年推出的新功能，[!DNL Adobe Target]重新設計的使用者介面可為所有使用者提供更乾淨、更直覺的體驗。 此常見問題集涵蓋[!DNL Target] UI和&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)的重要更新，包括導覽變更、功能放置和移除暫時UI切換。 無論您是行銷人員、開發人員或管理員，此指南都可協助您順利轉換及更聰明的工作流程。
 
 ## 淘汰Target UI版本切換的時間表是否已更新？
 
@@ -85,11 +87,11 @@ ht-degree: 1%
 
 ### 深入瞭解更新UI的資源
 
-* [[!DNL Target] UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)：此常見問題集解決有關新[!DNL Target] UI和[!UICONTROL Visual Experience Composer] (VEC)的常見問題，包括導覽變更、功能位置以及暫時性UI版本切換的淘汰。 無論您是行銷人員、開發人員或管理員，本FAQ可協助您順利轉換並充分運用更新後的UI。
-* [[!DNL Target Standard/Premium] 25.2.1 （2025年2月17日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：提供[!UICONTROL 活動]、[!UICONTROL Recommendations]和[!UICONTROL Visual Experience Composer] (VEC)在[!DNL Target]中的主要UI變更摘要。
-* [[!DNL Target Standard/Premium] 25.1.1 （2025年1月9日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：提供[!UICONTROL 選件程式庫]在[!DNL Target]中的主要UI變更摘要。
+* [[!DNL Target] UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)：此常見問題集解決有關新[!DNL Target] UI和&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)的常見問題，包括導覽變更、功能位置以及暫時性UI版本切換的淘汰。 無論您是行銷人員、開發人員或管理員，本FAQ可協助您順利轉換並充分運用更新後的UI。
+* [[!DNL Target Standard/Premium] 25.2.1 （2025年2月17日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：提供&#x200B;**[!UICONTROL 活動]**、**[!UICONTROL Recommendations]**&#x200B;和&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)在[!DNL Target]中的主要UI變更摘要。
+* [[!DNL Target Standard/Premium] 25.1.1 （2025年1月9日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：提供&#x200B;**[!UICONTROL 選件程式庫]**&#x200B;在[!DNL Target]中的主要UI變更摘要。
 * [瞭解 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md)：提供簡短的總覽，協助您熟悉[!DNL Target]，並提供連結，以取得更深入的資訊和逐步指示。
-* [[!UICONTROL 視覺化體驗撰寫器]變更](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)： [!DNL Adobe Target Standard/Premium] 25.2.1版本（2015年2月17日）推出更新的[!UICONTROL 視覺化體驗撰寫器] (VEC)。 本文說明VEC舊版和更新版本之間的差異。
+* [[!UICONTROL 視覺化體驗撰寫器]變更](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)： [!DNL Adobe Target Standard/Premium] 25.2.1版本（2015年2月17日）推出更新的&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)。 本文說明VEC舊版和更新版本之間的差異。
 * [[!UICONTROL 視覺化體驗撰寫器]選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：本文說明更新的VEC UI及其選項。
 
 +++
@@ -99,11 +101,11 @@ ht-degree: 1%
 +++詳細資料
 下列資源提供資訊以進一步瞭解更新的[!DNL Target] UI：
 
-* [[!DNL Target Standard/Premium] 25.1.1 （2025年1月9日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：提供[!UICONTROL 選件程式庫]在[!DNL Target]中的主要UI變更摘要。
+* [[!DNL Target Standard/Premium] 25.1.1 （2025年1月9日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：提供&#x200B;**[!UICONTROL 選件程式庫]**&#x200B;在[!DNL Target]中的主要UI變更摘要。
 
 * [瞭解 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md)：提供簡短的總覽，協助您熟悉[!DNL Target]，並提供連結，以取得更深入的資訊和逐步指示。
 
-* [[!UICONTROL 視覺化體驗撰寫器]變更](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)： [!DNL Adobe Target Standard/Premium] 25.2.1版本（2015年2月17日）推出更新的[!UICONTROL 視覺化體驗撰寫器] (VEC)。 本文說明VEC舊版和更新版本之間的差異。
+* [[!UICONTROL 視覺化體驗撰寫器]變更](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)： [!DNL Adobe Target Standard/Premium] 25.2.1版本（2015年2月17日）推出更新的&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)。 本文說明VEC舊版和更新版本之間的差異。
 
 * [[!UICONTROL 視覺化體驗撰寫器]選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：本文說明更新的VEC UI及其選項。
 
@@ -112,7 +114,7 @@ ht-degree: 1%
 ## 更新的UI是否可供所有目前的[!DNL Target]客戶（[!UICONTROL Standard]和[!UICONTROL Premium]）使用？
 
 +++詳細資料
-更新的UI可供所有[!DNL Target]客戶使用，[!UICONTROL Standard]和[!UICONTROL Premium]。 不需要升級授權或SKU。
+更新的UI可供所有[!DNL Target]客戶使用，**[!UICONTROL Standard]**&#x200B;和&#x200B;**[!UICONTROL Premium]**。 不需要升級授權或SKU。
 
 如需有關轉出和取代暫時UI版本切換的詳細資訊，請參閱[您需要瞭解的時間性更新](/help/main/r-release-notes/release-notes.md#time-sensitive)。
 
@@ -152,11 +154,11 @@ UI版本切換是暫時功能，可讓您使用切換按鈕，在更新的[!DNL 
 ## 更新後的VEC如何處理重新排列、調整大小、移動、隱藏和移除選項，這些選項與舊版VEC有何不同？ {#options}
 
 +++詳細資料
-**[!UICONTROL 重新排列*]*：在舊版VEC中，重新排列選項會使用覆蓋來讓使用者在其同層級群組內重新定位元素。 移動僅限於變更同層級元素之間的順序。
+**[!UICONTROL 重新排列]**：在舊版VEC中，重新排列選項會使用覆蓋來讓使用者在其同層級群組內重新定位元素。 移動僅限於變更同層級元素之間的順序。
 
 在更新的VEC中，此功能會透過向前移動和向後移動動作而簡化。 這些控制項會以棧疊順序向前或向後移動元素，來調整元素在版面中的位置（水平與垂直）。
 
-**調整大小**： [!UICONTROL 調整大小]功能位於[!UICONTROL 大小]區段下的[!UICONTROL 屬性]面板中。 使用者可以直接調整元素的寬度和高度。 進階設定包括：
+**調整大小**： **[!UICONTROL 調整大小]**&#x200B;功能位於&#x200B;**[!UICONTROL 大小]**&#x200B;區段下的&#x200B;**[!UICONTROL 屬性]**&#x200B;面板中。 使用者可以直接調整元素的寬度和高度。 進階設定包括：
 
 * 最小/最大寬度和高度控制項
 * 溢位行為設定。
@@ -164,17 +166,17 @@ UI版本切換是暫時功能，可讓您使用切換按鈕，在更新的[!DNL 
 
 這些工具可精確控制元素維度和版面配置行為。
 
-**移動**：在[!UICONTROL 位置]區段下的[!UICONTROL 屬性]面板中找到[!UICONTROL 移動]選項。 此選項可讓使用者：
+**移動**：在&#x200B;**[!UICONTROL 位置]**&#x200B;區段下的&#x200B;**[!UICONTROL 屬性]**&#x200B;面板中找到&#x200B;**[!UICONTROL 移動]**&#x200B;選項。 此選項可讓使用者：
 
 * 設定元素的位置（例如，絕對、相對、固定）
 * 定義分層的z索引
 * 選擇定位型別
 
-更新的[!UICONTROL 屬性]邊欄也支援自訂的內嵌樣式，可在預設集選項不符合版面配置需求時提供彈性。
+更新的&#x200B;**[!UICONTROL 屬性]**&#x200B;邊欄也支援自訂的內嵌樣式，可在預設集選項不符合版面配置需求時提供彈性。
 
-**[!UICONTROL 隱藏]**： [!UICONTROL 隱藏]功能位於[!UICONTROL 屬性]面板。 選取元素後，按一下[!UICONTROL 隱藏元素]以將其從檢視中移除，而不將其刪除。 這對於在設計或預覽期間管理可見性很有用。
+**[!UICONTROL 隱藏]**： **[!UICONTROL 隱藏]**&#x200B;功能位於&#x200B;**[!UICONTROL 屬性]**&#x200B;面板。 選取元素後，按一下&#x200B;**[!UICONTROL 隱藏元素]**&#x200B;以將其從檢視中移除，而不將其刪除。 這對於在設計或預覽期間管理可見性很有用。
 
-**[!UICONTROL 移除]**： [!UICONTROL 移除]功能可透過[!UICONTROL 屬性]面板存取。 選取元素後，按一下移除元素，即可將其從頁面中刪除。 此動作會從版面中永久移除元素。
+**[!UICONTROL 移除]**： **[!UICONTROL 移除]**&#x200B;功能可透過&#x200B;**[!UICONTROL 屬性]**&#x200B;面板存取。 選取元素後，按一下移除元素，即可將其從頁面中刪除。 此動作會從版面中永久移除元素。
 
 +++
 
@@ -182,30 +184,30 @@ UI版本切換是暫時功能，可讓您使用切換按鈕，在更新的[!DNL 
 
 +++詳細資料
 
-可以，您可以收合這些邊欄，讓您展開[!UICONTROL 設計]畫布，更輕鬆進行編輯。 方法如下:
+可以，您可以收合這些邊欄，讓您展開&#x200B;**[!UICONTROL 設計]**&#x200B;畫布，更輕鬆進行編輯。 方法如下:
 
 >[!NOTE]
 >
->[!UICONTROL 顯示元件]圖示（![顯示元件圖示](/help/main/assets/icons/Add.svg)）和[!UICONTROL 顯示修改]圖示（![顯示修改邊欄](/help/main/assets/icons/History.svg)）可作為切換來顯示適當的選項。
+>**[!UICONTROL 顯示元件]**&#x200B;圖示（![顯示元件圖示](/help/main/assets/icons/Add.svg)）和&#x200B;**[!UICONTROL 顯示修改]**&#x200B;圖示（![顯示修改邊欄](/help/main/assets/icons/History.svg)）可作為切換來顯示適當的選項。
 
 **收合[!UICONTROL 元件]邊欄**
 
-若要收合[!UICONTROL 元件]邊欄並放大[!UICONTROL 設計]畫布，當[!UICONTROL 元件]邊欄開啟時，請按一下（![顯示元件圖示](/help/main/assets/icons/Add.svg) ）圖示。
+若要收合&#x200B;**[!UICONTROL 元件]**&#x200B;邊欄並放大&#x200B;**[!UICONTROL 設計]**&#x200B;畫布，當&#x200B;**[!UICONTROL 元件]**&#x200B;邊欄開啟時，請按一下（![顯示元件圖示](/help/main/assets/icons/Add.svg) ）圖示。
 
 **收合[!UICONTROL 修改]邊欄**
 
-若要收合[!UICONTROL 修改]邊欄並放大[!UICONTROL 設計]畫布，當[!UICONTROL 修改]邊欄開啟時，請按一下[!UICONTROL 顯示修改]圖示（![顯示修改邊欄](/help/main/assets/icons/History.svg) ）圖示。
+若要收合&#x200B;**[!UICONTROL 修改]**&#x200B;邊欄並放大&#x200B;**[!UICONTROL 設計]**&#x200B;畫布，當&#x200B;**[!UICONTROL 修改]**&#x200B;邊欄開啟時，請按一下&#x200B;**[!UICONTROL 顯示修改]**&#x200B;圖示（![顯示修改邊欄](/help/main/assets/icons/History.svg) ）圖示。
 
 **收合[!UICONTROL 屬性]邊欄**
 
-若要收合[!UICONTROL 屬性]邊欄並放大[!UICONTROL 設計]畫布，請按一下邊欄右側的[!UICONTROL 顯示/隱藏屬性]圖示（ ![屬性圖示](/help/main/assets/icons/Propertie.svg)）以收合或顯示[!UICONTROL 屬性]邊欄。
+若要收合&#x200B;**[!UICONTROL 屬性]**&#x200B;邊欄並放大&#x200B;**[!UICONTROL 設計]**&#x200B;畫布，請按一下邊欄右側的&#x200B;**[!UICONTROL 顯示/隱藏屬性]**&#x200B;圖示（ ![屬性圖示](/help/main/assets/icons/Propertie.svg)）以收合或顯示&#x200B;**[!UICONTROL 屬性]**&#x200B;邊欄。
 
 +++
 
 ## [!UICONTROL 另存為草稿]和[!UICONTROL 正在同步]狀態是否仍然可用？
 
 +++詳細資料
-隨著使用者介面的最新更新，[!UICONTROL 另存為草稿]和[!UICONTROL 正在同步]狀態已無法使用。 如需詳細資訊，請參閱&#x200B;*[!UICONTROL 活動總覽]*&#x200B;中[套用篩選器至活動清單](/help/main/c-activities/activities.md#filters)下的狀態。
+隨著使用者介面的最新更新，**[!UICONTROL 另存為草稿]**&#x200B;和&#x200B;**[!UICONTROL 正在同步]**&#x200B;狀態已無法使用。 如需詳細資訊，請參閱[將篩選器套用至活動清單](/help/main/c-activities/activities.md#filters)下的狀態。
 
 +++
 
@@ -219,21 +221,21 @@ UI版本切換是暫時功能，可讓您使用切換按鈕，在更新的[!DNL 
 ## 在舊版和更新的UI中建立優惠方案有何不同？ 是否需要其他屬性？
 
 +++詳細資料
-[!UICONTROL 選件程式庫] UI要求所有選件的屬性定義一致。 建立僅限於此活動（臨機）的選件時，使用者也必須指定選件名稱。 此資訊會顯示在[!UICONTROL 表單式體驗撰寫器]中，如此一來，您就更容易辨識優惠方案，而不需檢閱程式碼或內容。
+**[!UICONTROL 選件程式庫]** UI要求所有選件的屬性定義一致。 建立僅限於此活動（臨機）的選件時，使用者也必須指定選件名稱。 此資訊會顯示在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中，如此一來，您就更容易辨識優惠方案，而不需檢閱程式碼或內容。
 
 +++
 
 ## 更新後的UI中的優惠方案預覽連結有什麼改變？
 
 +++詳細資料
-[!UICONTROL 體驗片段]預覽連結可在[!UICONTROL 快速資訊]彈出視窗中使用，按一下與所選片段對應的資訊圖示（ ![資訊圖示](/help/main/assets/icons/InfoOutline.svg)）時顯示。
+**[!UICONTROL 體驗片段]**&#x200B;預覽連結可在&#x200B;**[!UICONTROL 快速資訊]**&#x200B;彈出視窗中使用，按一下與所選片段對應的資訊圖示（ ![資訊圖示](/help/main/assets/icons/InfoOutline.svg)）時顯示。
 
 +++
 
 ## 使用更新的UI編輯現有活動時，我必須停用[!UICONTROL 增強體驗撰寫器]。 [!DNL Adobe]是否觀察到與其他客戶類似的行為？
 
 +++詳細資料
-是. 使用[!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension]時，您可能需要停用[!UICONTROL 增強體驗撰寫器] (EEC) 。
+是. 使用[!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension]時，您可能需要停用&#x200B;**[!UICONTROL 增強體驗撰寫器]** (EEC) 。
 
 如需詳細資訊，請參閱「[Visual Editing Helper 擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)」。
 
@@ -244,7 +246,7 @@ UI版本切換是暫時功能，可讓您使用切換按鈕，在更新的[!DNL 
 +++詳細資料
 如需可加入允許清單之IP位址的詳細資訊，請參閱下列文章：
 
-* **增強體驗撰寫器(EEC)**：請參閱[EEC不會在&#x200B;*疑難排解增強體驗撰寫器的相關問題*&#x200B;中，載入無法於公用IP上存取的內部QA URL &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)
+* **增強體驗撰寫器(EEC)**：請參閱[EEC不會載入無法在公用IP上存取的內部QA URL](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)
 * **[!UICONTROL 建議]**：檢視Recommendations摘要處理伺服器使用的[IP位址](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md)。
 
 +++
@@ -252,7 +254,7 @@ UI版本切換是暫時功能，可讓您使用切換按鈕，在更新的[!DNL 
 ## 環境是否會依預設在新的Recommendations UI上重設為測試？
 
 +++詳細資料
-環境現在預設為客戶使用的最後一個環境。 若要切換環境，請使用[!UICONTROL 目錄搜尋] UI右上角的[!UICONTROL 環境]選取器。
+環境現在預設為客戶使用的最後一個環境。 若要切換環境，請使用&#x200B;**[!UICONTROL 目錄搜尋]** UI右上角的&#x200B;**[!UICONTROL 環境]**&#x200B;選取器。
 
 ![環境引數](/help/main/c-intro/assets/environmnent.png)
 

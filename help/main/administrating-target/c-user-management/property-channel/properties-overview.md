@@ -1,8 +1,8 @@
 ---
 keywords: 新增使用者; 專案; 使用者群組; 屬性; 工作區; 管理屬性; 屬性; at_property; 角色; 權限
-description: 瞭解如何新增使用者至Adobe Target；建立工作區、使用者群組和屬性；更新您的實作；以及指定角色和許可權。
-title: 如何設定企業許可權？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+description: 瞭解如何新增使用者至Adobe Target；建立工作區、使用者群組和屬性；更新實作；以及指定角色和許可權。
+title: 設定企業權限
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -41,57 +41,55 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '1513'
-ht-degree: 52%
+source-wordcount: '1396'
+ht-degree: 21%
 ---
-# 設定企業權限
+# 設定企業權限 {#configure-enterprise-permissions}
 
-關於新增使用者至您的[!DNL Target]實作；建立工作區、使用者群組和屬性；更新您的[!DNL Target]實作以包括`at_property`引數；以及指定角色和許可權所需工作的資訊。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增使用者、建立工作區、使用者群組和屬性、使用`at_property`引數更新實作，以及指定[!DNL Target Premium]的角色和許可權。
+
+>[!ENDSHADEBOX]
+
+建立屬性和指派使用者角色和許可權涉及[!DNL Adobe Admin Console for Enterprise]和[!DNL Target] UI中的工作。 下表列出這些工作的執行順序。 接下來的章節將說明每項工作。
 
 >[!NOTE]
 >
 >屬性和權限功能屬於 [Target Premium](/help/main/c-intro/intro.md#premium) 解決方案的一部分。 在沒有 [!DNL Target Standard] 授權的 [!DNL Target Premium] 中無法使用。
 
-下表列出要建立屬性和指派使用者角色和權限，您應該執行的工作。 請參閱以下各節，瞭解各工作的詳細資訊。
+| 任務 | 執行位置 |
+|---|---|
+| [步驟1：新增使用者（選擇性）](#add-users) | [!DNL Adobe Admin Console for Enterprise] |
+| [步驟2：建立工作區（產品設定檔）](#create-workspace) | [!DNL Adobe Admin Console for Enterprise] |
+| [步驟3：建立使用者群組（選擇性）](#create-user-groups) | [!DNL Adobe Admin Console for Enterprise] |
+| [步驟4：建立屬性](#create-properties) | [!DNL Target] UI |
+| [步驟5：更新實作以包含`at_property`引數](#update-implementation) | [!DNL Adobe Experience Platform]中的[!DNL Target] UI、at.js函式或標籤 |
+| [步驟6：指定角色和許可權](#specify-roles) | [!DNL Adobe Admin Console for Enterprise] |
 
-| 任務 | 執行於 |
-|--- |--- |
-| &#x200B;1. 新增使用者（選擇性） | [!DNL Adobe Admin Console for Enterprise] |
-| &#x200B;2. 建立工作區（產品設定檔） | [!DNL Adobe Admin Console for Enterprise] |
-| &#x200B;3. 建立使用者群組（可選） | [!DNL Adobe Admin Console for Enterprise] |
-| &#x200B;4. 建立屬性 | [!DNL Target] UI |
-| 5：更新您的實作以包含`at_property`引數 | [!DNL Adobe Experience Platform]中的[!DNL Target] UI、at.js函式或標籤 |
-| 6: 指定角色和權限 | [!DNL Adobe Admin Console for Enterprise] |
+## 存取 Admin Console {#access-console}
 
-對於在[!DNL Adobe Admin Console for Enterprise]中執行的那些工作，請遵循下列步驟來存取主控台：
+在[!DNL Adobe Admin Console for Enterprise]中執行的工作需要存取主控台：
 
-1. 在Adobe Target中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 屬性]** > **[!UICONTROL 指派屬性給工作區]**。
+1. 使用下列其中一個方法:
+   * 在[!DNL Adobe Target]中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 屬性]** > **[!UICONTROL 指派屬性給工作區]**。
+   * 移至[https://adminconsole.adobe.com/enterprise](https://adminconsole.adobe.com/enterprise/)，然後使用Adobe ID登入（如果尚未登入）。
+1. 如果存在多個組織的[!DNL Admin Console for Enterprise]存取權，請按一下上方導覽列右角的使用者頭像，然後選取所要的組織。
 
-   或
+## 步驟1：新增使用者（可選） {#add-users}
 
-   前往[https://adminconsole.adobe.com/enterprise](https://adminconsole.adobe.com/enterprise/) >使用Adobe ID登入（如果尚未登入）。
+使用新的&#x200B;**[!UICONTROL 屬性]**&#x200B;功能時，必須在[!DNL Adobe Admin Console for Enterprise]中執行所有使用者管理。 [!DNL Target]中的所有現有使用者將會從[!DNL Target]移轉至[!DNL Admin Console for Enterprise]。
 
+1. [在Admin Console](#access-console)中，按一下頁面頂端的&#x200B;**[!UICONTROL 使用者]**&#x200B;索引標籤> **[!UICONTROL 新增使用者]**&#x200B;以建立新使用者或編輯現有的使用者。
+1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/enterprise/help/users.html)中的指示操作。
 
-1. (條件式) 如果您可以存取一個以上組織的 [!DNL Admin Console for Enterprise]，請按一下右上角或上方導覽列中的使用者頭像，然後選取需要的組織。
-
-## 步驟 1. 新增使用者（可選） {#section_A92AF0F921B743FEB9E9033433BD816A}
-
-當您開始使用新的[!UICONTROL 屬性]功能時，必須在[!DNL Adobe Admin Console for Enterprise]中執行所有使用者管理。 不過，[!DNL Target] 中的所有現有使用者將會從 [!DNL Target] 移轉至 [!DNL Admin Console for Enterprise]。
-
-1. [在Admin Console](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_79796E0227D048F59BAE0AB02E544EBE)中，按一下頁面頂端的&#x200B;**[!UICONTROL 使用者]**&#x200B;索引標籤> **[!UICONTROL 新增使用者]**&#x200B;以建立新使用者或編輯現有的使用者。
-1. 依照&#x200B;*企業版使用手冊*&#x200B;中的[在 Experience Cloud 中管理使用者和群組](https://helpx.adobe.com/tw/enterprise/help/users.html)中的指示進行。
-
-## 步驟 2. 建立工作區（產品設定檔） {#section_B82EB409B67C4D9D9D20CE30E48DB1DC}
+## 步驟2：建立工作區（產品設定檔） {#create-workspace}
 
 工作區（產品設定檔）可讓組織將特定一組使用者指派至特定一組屬性。 工作區有許多地方皆與 [!DNL Analytics] 中的報表套裝相似。
 
-組織可以透過在[!DNL Admin Console]內建立新工作區，指派[!DNL Target]屬性給這些工作區，並將使用者從「預設Workspace」組態移動至這些較新、限制存取的工作區，藉此開始利用企業許可權功能。
-
-客戶可以使用這些工作區來依地區、事業單位、網站區段或透過其選擇的任何其他方法來對不同團隊區分存取權。
-
-使用者可以屬於多個工作區並且甚至可具有每個工作區內不同的角色。
+組織可以透過在[!DNL Admin Console]內建立新工作區、將[!DNL Target]屬性指派給這些工作區，並將使用者從「預設Workspace」組態移動到這些較新、限制存取的工作區，藉此開始利用企業許可權功能。 客戶可以使用這些工作區，依地區、業務單位、網站區段或他們選擇的任何其他方法，將不同團隊的存取權分開。 使用者可以屬於多個工作區並且甚至可具有每個工作區內不同的角色。
 
 1. 在[!DNL Admin Console]中，按一下&#x200B;**[!UICONTROL 產品]**，然後選取所要產品的名稱。
 
@@ -101,85 +99,68 @@ ht-degree: 52%
 
    * **預設存取:** 所有現有活動將合併到稱為「預設存取」的單一專案。 這對客戶沒有影響。 所有使用者角色和功能將保持與此變更之前完全相同。
 
-     所有透過 [!DNL Adobe Experience Manager] (AEM)、[!DNL Adobe Mobile Services] 和 [!DNL Target Classic] 建立的活動也會是「預設存取」工作區的一部分。 您目前無法將專案從「預設存取」移動至另一個專案。
+     所有透過 [!DNL Adobe Experience Manager] (AEM)、[!DNL Adobe Mobile Services] 和 [!DNL Target Classic] 建立的活動也會是「預設存取」工作區的一部分。 目前無法將專案從「預設存取」移動到另一個專案。
 
-   * **新工作區 (產品設定檔):** 您可以透過下列方式，開始利用新權限功能:
+   * **新工作區（產品設定檔）：**&#x200B;若要開始利用新許可權功能，請在[!DNL Admin Console for Enterprise]內建立新工作區，並將[!DNL Target]屬性指派給工作區。
 
-     * 在 [!DNL Admin Console for Enterprise] 內建立新工作區。
-     * 對工作區指派 Target 屬性。
-
-   您可以使用這些工作區來依地區、事業單位、網站區段或透過您選擇的任何其他方法來對不同團隊劃分存取權。 使用者可以屬於多個工作區並且可具有每個工作區內不同的角色。
-
-1. 遵循&#x200B;*《企業使用者指南》*&#x200B;的[建立和管理產品組態](https://helpx.adobe.com/tw/enterprise/help/manage-products-and-configurations.html)中的指示。
+1. 遵循[建立和管理產品組態](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)中的指示。
 
 >[!NOTE]
->請觀看下方的訓練影片，以瞭解關於設定工作區的詳細資訊。
+>
+>請參閱本文結尾的訓練影片，瞭解設定工作區的詳細資訊。
 
 ### 取得工作區ID {#workspace-id}
 
-您必須傳遞工作區ID，才能在[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}中運用企業許可權。
+必須傳遞工作區識別碼，才能在[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}中運用企業許可權。
 
-1. 在[Adobe Admin Console](https://adminconsole.adobe.com)中，按一下[!UICONTROL 產品]標籤，然後按一下左側功能表中的產品以顯示PLC（工作區）清單。
-1. 按一下想要的 PLC(workspace)，然後在 URL 中找出「輪廓」ID，如下所示。
+1. 在[Adobe Admin Console](https://adminconsole.adobe.com)中，按一下&#x200B;**[!UICONTROL 產品]**&#x200B;標籤，然後按一下左側功能表中的產品以顯示PLC （工作區）清單。
+1. 按一下所需的PLC （工作區），然後在URL中找到「設定檔」ID，如下所示。
 
    ![workspaceID](/help/main/administrating-target/c-user-management/property-channel/assets/workspace-id-newest.png)
 
-## 步驟 3. 建立使用者群組（可選） {#section_5F5CB9AA7A9F4D26953E22016DA59605}
+## 步驟3：建立使用者群組（可選） {#create-user-groups}
 
-您可以建立使用者群組，例如開發人員、分析人員、行銷人員、行政人員等，然後跨多個 Adobe 產品和工作區指派權限。 跨不同的 Adobe 產品為新團隊成員指派所有適當的權限，就如同將它們新增至特定使用者群組一樣簡單。
+您可以建立使用者群組（例如開發人員、分析人員、行銷人員、高階主管等），接著可以在多個Adobe產品和工作區之間指派許可權。 指派新團隊成員跨不同Adobe產品的所有適當許可權，就像將團隊成員新增至特定使用者群組一樣簡單。
 
 1. 在Admin Console中，按一下頁面頂端的&#x200B;**[!UICONTROL 使用者]**&#x200B;索引標籤> **[!UICONTROL 使用者群組]**&#x200B;以建立新使用者群組或編輯現有的群組。
-1. 遵循[《企業使用者指南》](https://helpx.adobe.com/tw/enterprise/help/manage-products-and-configurations.html)的&#x200B;*管理產品設定的使用者和群組*&#x200B;中的指示。
+1. 遵循[管理產品組態的使用者和群組](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)中的指示。
 
-## 步驟 4. 建立屬性 {#section_E8F2C92BE0F4466AB87604059C9CF3FD}
+## 步驟4：建立屬性 {#create-properties}
 
-透過將特定名稱/值組新增為具有任何呼叫（[!DNL Target]呼叫、API呼叫等）的引數，來啟用屬性 至[!DNL Target]。
+將特定名稱/值組新增為引數，再搭配任何呼叫（[!DNL Target]呼叫、API呼叫等）至[!DNL Target]，即可啟用屬性。 屬性屬於特定管道 (Web、行動電話、電子郵件和 API/其他)。
 
-屬性屬於特定管道 (Web、行動電話、電子郵件和 API/其他)。
-
-**提示**: 請觀看下方的訓練影片，瞭解關於如何建立屬性的詳細資訊。
-
-1. 在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 屬性]**&#x200B;以顯示[!UICONTROL 屬性]清單。
-1. 按一下&#x200B;**「建立屬性」**。
-
-   填寫欄位:
+1. 在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 屬性]**&#x200B;以顯示&#x200B;**[!UICONTROL 屬性]**&#x200B;清單。
+1. 按一下&#x200B;**建立屬性**，然後填寫欄位：
 
    * **屬性名稱（必要）：**&#x200B;指定屬性的描述性名稱。
    * **說明:** 指定此屬性的可選說明。
    * **管道:** 選取屬性需要的管道: Web、行動應用程式、電子郵件或其他/API (例如電視盒或 PlayStation 主控台)。
 
-1. 按一下「**[!UICONTROL 複製]**」將代碼複製到剪貼簿，在[5：更新您的實作以包括at_property引數](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_9B17A59807A94712BE642942442EBBC8)中執行步驟時將使用該代碼。
+1. 按一下&#x200B;**[!UICONTROL 複製]**，將代碼複製到剪貼簿。 此程式碼用於[步驟5：更新實作以包含at_property引數](#update-implementation)。
 1. 完成時，按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
 >[!NOTE]
->請觀看下方的訓練影片，以瞭解關於建立屬性的詳細資訊。
+>
+>請參閱本文結尾的訓練影片，瞭解關於建立屬性的詳細資訊。
 
-## 步驟5：更新您的實作以包括at_property引數 {#section_9B17A59807A94712BE642942442EBBC8}
+## 步驟5：更新實作以包括at_property引數 {#update-implementation}
 
-若要使用[!DNL Target]使用者許可權功能，您必須將`at_property`引數新增至點選[!DNL Target]的任何呼叫（Target呼叫、API呼叫等）。
+若要使用[!DNL Target]使用者許可權功能，必須將`at_property`引數新增至點選[!DNL Target]的任何呼叫（[!DNL Target]呼叫、API呼叫等等）。
 
-**若要取得 `at_property` 參數程式碼:**
+若要取得`at_property`引數程式碼：
 
-1. （視條件而定）在[4中執行步驟時，請使用您產生並儲存至剪貼簿的實作程式碼。 建立屬性](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_E8F2C92BE0F4466AB87604059C9CF3FD)並繼續進行步驟2。
+1. 使用在[步驟4：建立屬性](#create-properties)中複製到剪貼簿的實作程式碼。 如果該程式碼無法使用，請再次取得：
 
-   或
-
-   在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 屬性]**&#x200B;以顯示[!UICONTROL 屬性]清單。
-
-   1. 將滑鼠指標停留在要顯示的所需屬性的[!UICONTROL 上次更新時間]欄上，然後按一下[!UICONTROL 代碼]圖示（![代碼圖示](/help/main/assets/icons/Code.svg)）。
+   1. 在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 屬性]**&#x200B;以顯示&#x200B;**[!UICONTROL 屬性]**&#x200B;清單。
+   1. 將滑鼠指標停留在要顯示的所需屬性的&#x200B;**[!UICONTROL 上次更新時間]**&#x200B;資料行上，然後按一下&#x200B;**[!UICONTROL 代碼]**&#x200B;圖示（![代碼圖示](/help/main/assets/icons/Code.svg)）。
 
       ![屬性暫留程式碼](/help/main/administrating-target/c-user-management/property-channel/assets/code_property_new.png)
 
-   1. 以滑鼠右鍵按一下醒目提示的實作程式碼，以將它複製到您的剪貼簿。
+   1. 以滑鼠右鍵按一下醒目提示的實作程式碼，以將它複製到剪貼簿。
 
-1. 使用在上一步中取得的實作程式碼更新您的[!DNL Target]實作。
+1. 以在上一步中取得的實作程式碼更新[!DNL Target]實作。 有數種方式可更新[!DNL Target]實作。 例如，下列方法可以用於網頁:
 
-   更新您的 [!DNL Target] 實作有數個方式。 例如，下列方法可以用於網頁:
-
-   * 透過[!DNL Adobe Experience Platform]內標籤中的「自訂引數」**：**
-
-     如需詳細資訊，請參閱&#x200B;*標籤總覽*&#x200B;檔案中的[新增Mbox引數](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=zh-Hant#add-mbox-params)。
-
+   * **透過[!DNL Adobe Experience Platform]：**&#x200B;內標籤中的「自訂引數」取得詳細資訊，請參閱[新增Mbox引數](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params)。
    * **透過targetPageParamsAll()函式：**&#x200B;將下列程式碼放入`<head>`標籤中的at.js參考上方。
 
      ```javascript
@@ -194,67 +175,59 @@ ht-degree: 52%
 
      如需如何對at.js執行此動作的詳細資訊，請參閱[targetPageParamsAll](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparamsall.html?lang=en){target=_blank}。
 
-## 步驟6：指定角色和許可權 {#section_8C425E43E5DD4111BBFC734A2B7ABC80}
+## 步驟6：指定角色和許可權 {#specify-roles}
 
-1. 在 Admin Console 中，按一下&#x200B;**[!UICONTROL 「產品」]**，然後選取所需產品的名稱。
+1. 在Admin Console中，按一下&#x200B;**[!UICONTROL 產品]**，然後選取所需產品的名稱。
 
-   ![工作區](/help/main/administrating-target/c-user-management/c-user-management/assets/workspace-publisher.png)
+   ![工作區](/help/main/administrating-target/c-user-management/c-user-management/assets/workspace-new.png)
 
 1. 按一下所需設定檔的名稱（例如，預設Workspace）。
 
    ![預設工作區](/help/main/administrating-target/c-user-management/c-user-management/assets/default-workspace-new.png)
 
-1. 按一下「**[!UICONTROL 使用者]**」。
-
-   [!UICONTROL 使用者]索引標籤會顯示該工作區中的所有使用者。
+1. 按一下「**[!UICONTROL 使用者]**」。 **[!UICONTROL 使用者]**&#x200B;索引標籤會顯示該工作區中的所有使用者。
 
    ![設定使用者](/help/main/administrating-target/c-user-management/c-user-management/assets/configuration_users-new-publisher.png)
 
-1. 使用[!UICONTROL 產品角色]欄中每個使用者的下拉式清單，Select所需的許可權角色（核准者、編輯者、觀察者或發佈者）。
+1. 使用&#x200B;**[!UICONTROL 產品角色]**&#x200B;欄中每個使用者的下拉式清單，Select所需的許可權角色（核准者、編輯者、觀察者或發佈者）。 如需每個角色的描述，請參閱[辭彙與定義](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。
 
-   ![「產品角色」下拉式清單](/help/main/administrating-target/c-user-management/c-user-management/assets/product-role-new.png)
+如需詳細資訊，請參閱[在Admin Console中管理產品許可權和角色](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)。
 
-   | 角色 | 說明 |
-   |--- |--- |
-   | 核准者 | 可以建立、編輯和啟動或停止活動。 |
-   | 編輯者 | 可以在活動上線之前建立和編輯活動，但無法核准活動的啟動。 |
-   | 觀察者 | 可以檢視活動，但無法建立或編輯活動。 |
-   | 發佈者 | 類似於觀察者角色 (可以查看活動，但不能建立或編輯活動)。 不過，發佈者角色具有啟用活動的額外權限。 |
-
-   如需詳細資訊，請參閱&#x200B;*企業版使用手冊*&#x200B;中的[在 Admin Console 中管理產品權限和角色](https://helpx.adobe.com/tw/enterprise/help/manage-permissions-and-roles.html)。
-
-## 培訓影片
+## 培訓影片 {#training-videos}
 
 以下影片含有本文章探討之概念的詳細資訊。
 
 >[!NOTE]
 >
->[!DNL Target] [!UICONTROL 管理]功能表UI （先前稱為[!UICONTROL 安裝程式]）已經過重新設計，可提供改良的效能、縮短發布新功能所需的維護時間，並改善整個產品的使用者體驗。 以下影片中的資訊通常是正確的；但是，選項的位置可能略有不同。 我們很快就會發佈更新的影片。
+>[!DNL Target] **[!UICONTROL 管理]**&#x200B;功能表UI （先前稱為&#x200B;**[!UICONTROL 安裝程式]**）已經過重新設計，可提供改良的效能、縮短發布新功能所需的維護時間，並改善整個產品的使用者體驗。 以下影片中的資訊通常是正確的，但選項的位置可能略有不同。 我們很快就會發佈更新的影片。
 
-### 如何設定Adobe Target工作區(6:55) ![教學課程徽章](/help/main/assets/tutorial.png)
++++ 如何設定Adobe Target工作區(6:55)
 
-此影片說明如何建立工作區。
+此影片說明如何建立工作區:
 
 * 從 Adobe Target 介面存取 Adobe Admin Console (3 個方式)
-* 在 Adobe Admin Console 中設定工作區
-
+* 在Adobe Admin Console中設定工作區：
   * 新增使用者至工作區
   * 新增屬性至工作區
-
 * 瞭解預設工作區
 
 >[!VIDEO](https://video.tv.adobe.com/v/19463/)
 
-### 如何在Adobe Target中建立屬性(3:05) ![教學課程徽章](/help/main/assets/tutorial.png)
++++
+
++++ 如何在Adobe Target中建立屬性(3:05)
+
+本影片涵蓋下列主題：
 
 * 如何在 [!DNL Adobe Target] 介面中建立屬性
-* 如何產生要包括在您的屬性實作中的屬性 Token
-* 讓您自己熟悉這三個實作方法:
-
+* 如何產生要包含在屬性實作中的屬性代號
+* 三種實作方法：
   * Web
   * 行動應用程式
   * 電子郵件、機上盒或API呼叫
 
 >[!VIDEO](https://video.tv.adobe.com/v/18990/)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-property-channel-properties-overview.md}}

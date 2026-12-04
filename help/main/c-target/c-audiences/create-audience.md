@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 50%
 ---
 # 在[!DNL Target]中建立對象
 
-建立自訂對象，並將其儲存至[!DNL Adobe Target] [!UICONTROL 對象]資料庫以用於您的活動。 您也可以複製現有對象，然後編輯以建立類似的對象並合併多個對象。
+建立自訂對象，並將其儲存至[!DNL Adobe Target] **[!UICONTROL 對象]**&#x200B;資料庫以用於您的活動。 您也可以複製現有對象，然後編輯以建立類似的對象並合併多個對象。
 
 ## 客群概觀
 
@@ -49,11 +49,11 @@ ht-degree: 50%
 
    ![受眾清單影像](assets/audiences_list.png)
 
-1. 從[!UICONTROL 對象]清單中，按一下&#x200B;**[!UICONTROL 建立對象]**。
+1. 從&#x200B;**[!UICONTROL 對象]**&#x200B;清單中，按一下&#x200B;**[!UICONTROL 建立對象]**。
 
    或
 
-   若要複製現有對象，請從[!UICONTROL 對象]清單中，按一下您要複製之對象的&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallListVert.svg) ），然後按一下&#x200B;**[!UICONTROL 複製]**。 然後您可以編輯客群以建立類似的客群。
+   若要複製現有對象，請從&#x200B;**[!UICONTROL 對象]**&#x200B;清單中，按一下您要複製之對象的&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallListVert.svg) ），然後按一下&#x200B;**[!UICONTROL 複製]**。 然後您可以編輯客群以建立類似的客群。
 
 1. 輸入不重複、描述性的對象名稱和選擇性說明。
 
@@ -79,7 +79,7 @@ ht-degree: 50%
 
 1. （視條件而定）繼續新增及定義所需的屬性。
 
-   若要建立另一個容器，請按一下[新增容器] **&#x200B;**，或直接將另一個屬性拖曳到[對象產生器]窗格。 然後，您可以使用下拉式清單調整運運算元（AND或OR）。
+   若要建立另一個容器，請按一下[新增容器] ****，或直接將另一個屬性拖曳到[對象產生器]窗格。 然後，您可以使用下拉式清單調整運運算元（AND或OR）。
 
 1. 按一下&#x200B;**[!UICONTROL 「完成」]**。
 
@@ -92,6 +92,6 @@ ht-degree: 50%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

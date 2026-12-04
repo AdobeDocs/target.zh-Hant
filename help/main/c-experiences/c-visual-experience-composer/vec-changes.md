@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -25,15 +25,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面：**&#x200B;瞭解[!DNL Adobe Target Standard/Premium] 25.2.1版本中引入的更新[!UICONTROL 視覺化體驗撰寫器] (VEC)與舊版有何不同。
+**在此頁面：**&#x200B;瞭解[!DNL Adobe Target Standard/Premium] 25.2.1版本中引入的更新&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)與舊版有何不同。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target Standard/Premium] 25.2.1版（2025年2月17日）推出更新的[!UICONTROL 視覺化體驗撰寫器] (VEC)。 本文說明VEC舊版與更新版之間的差異。
+[!DNL Adobe Target Standard/Premium] 25.2.1版（2025年2月17日）推出更新的&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)。 本文說明VEC舊版與更新版之間的差異。
 
 >[!IMPORTANT]
 >
->更新的[!UICONTROL 視覺化體驗撰寫器]需要[!DNL Chrome Web Store]中可用的[!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
+>更新的&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;需要[!DNL Chrome Web Store]中可用的[!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper ]**擴充功能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)。
 
 VEC會在建立活動或編輯現有活動時顯示。
 
@@ -133,7 +133,7 @@ VEC中的![復原圖示](/help/main/c-experiences/c-visual-experience-composer/a
 
 ## 有關已更新UI的更多資訊
 
-* [[!DNL Target Standard/Premium] 25.2.1 （2025年2月17日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：提供&#x200B;**[!UICONTROL 活動]**、**[!UICONTROL Recommendations]**&#x200B;和[!UICONTROL Visual Experience Composer] (VEC)在[!DNL Target]中的主要UI變更摘要。
+* [[!DNL Target Standard/Premium] 25.2.1 （2025年2月17日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：提供&#x200B;**[!UICONTROL 活動]**、**[!UICONTROL Recommendations]**&#x200B;和&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)在[!DNL Target]中的主要UI變更摘要。
 
 * [[!DNL Target Standard/Premium] 25.1.1 （2025年1月9日）發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：提供&#x200B;**[!UICONTROL 選件程式庫]**&#x200B;在[!DNL Target]中的主要UI變更摘要。
 
@@ -141,6 +141,6 @@ VEC中的![復原圖示](/help/main/c-experiences/c-visual-experience-composer/a
 
 * [[!UICONTROL 視覺化體驗撰寫器]選項](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：說明VEC UI及其選項。
 
-* [[!DNL Target] UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)：解決有關新[!DNL Target] UI和[!UICONTROL Visual Experience Composer] (VEC)的常見問題，包括導覽變更、功能位置以及暫時性UI版本切換的淘汰。
+* [[!DNL Target] UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)：解決有關新[!DNL Target] UI和&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)的常見問題，包括導覽變更、功能位置以及暫時性UI版本切換的淘汰。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: 歡迎套件;target 歡迎套件;介紹;簡介;開始
 description: 使用執行摘要結果範本協助您傳達Adobe [!DNL Target]活動的成功結果。
-title: 如何與我的組織分享我的[!DNL Target]活動結果？
+title: 第 8 章：溝通活動結果
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# 第 8 章：溝通活動結果
 
-如果您執行活動並取得令人驚艷的結果，您必須將這些結果與組織分享。 或許您剛剛贏得更多客戶、增加收入、減少客服中心來電以節省金錢，或提高了平均訂單值。 使用 [!DNL Target] 最佳化及個人化，向利害關係人展示您為業務所做的事。
+# 第 8 章：溝通活動結果 {#welcome-kit-8}
 
-在傳達這些結果時，如同講故事一樣處理這些結果會很有幫助。 讓它變得有趣，並清楚地說明測試或個人化的內容，以及原因和結果。 使用審閱這些結果的人員所瞭解的語言和術語。
+>[!BEGINSHADEBOX]
 
-我們在 Microsoft PowerPoint 中加入了[執行摘要結果範本](/help/main/assets/executive-summary.zip)。 使用您組織的色彩配置和標誌重新命名，並使用它來呈現您第一次測試或個人化活動的結果。 和Activity Planner一樣，歡迎套件也隨附於此處，做為一個獨立檔案，但我們也新增了它的影像以及範本每個區域要包含的資訊型別範例。
+**在此頁面上：**&#x200B;瞭解如何使用執行摘要結果範本將活動結果傳達給組織。
+
+>[!ENDSHADEBOX]
+
+活動的結果（尤其是強大的活動）需要與組織分享。 例如，它們可能會顯示：
+
+* 獲得更多客戶
+* 增加收入
+* 減少客服中心來電以節省金錢
+* 較高的平均訂購值
+
+共用這些結果會顯示使用[!DNL Target]最佳化及個人化可為企業完成哪些工作。
+
+在傳達結果時，將工作處理為講述故事會有所幫助：
+
+* 讓故事變得有趣。
+* 清楚地說明哪些專案已測試或個人化、原因以及結果。
+* 使用審閱結果的人所理解的語言和術語。
+
+歡迎套件包括Microsoft PowerPoint中的[執行摘要結果範本](/help/main/assets/executive-summary.zip)。 使用組織的色彩配置和標誌重新命名範本，並使用它來呈現第一次測試或個人化活動的結果。 和Activity Planner一樣，歡迎套件也包含範本作為獨立檔案。 下圖顯示了範本，其中包含要包含在每個區域中的資訊型別範例。
 
 ![執行摘要報告](/help/main/c-intro/assets/executive-summary-report.png)

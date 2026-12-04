@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1278'
 ht-degree: 6%
@@ -51,7 +51,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->可以在&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**&#x200B;頁面或[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建立遠端選件。 無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中建立或套用這些內容，因為內容會插入到[!DNL Target]要求位置，而此位置很可能不適合全域[!DNL Target]要求。
+>可以在&#x200B;**[!UICONTROL 選件]** > **[!UICONTROL 代碼選件]**&#x200B;頁面或[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)中建立遠端選件。 無法在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中建立或套用這些內容，因為內容會插入到[!DNL Target]要求位置，而此位置很可能不適合全域[!DNL Target]要求。
 
 ## 使用遠端選件的最佳作法 {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -71,7 +71,7 @@ ht-degree: 6%
 * 當優惠方案與[!DNL Target]請求位於相同的網域時，**[!UICONTROL 站上快取]**&#x200B;選項可允許優惠方案位置的相對URL。 當活動從中繼伺服器移至生產環境時，內容仍可存取，無需手動變更URL。
 
 * 對於涉及伺服器動態產生資料的測試，**[!UICONTROL 站上動態]**&#x200B;選項可能是正確的選擇。
-* 若要僅測試現有遠端選件內容的外觀，請使用[!UICONTROL 視覺化體驗撰寫器]來變更內容管理系統傳回內容的外觀與風格。
+* 若要僅測試現有遠端選件內容的外觀，請使用&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;來變更內容管理系統傳回內容的外觀與風格。
 * [遠端選件選擇矩陣](#reference_B23BEDD29DDD47709A7651AFD27E776B)有助於選擇最適合特定案例的選件型別。 如有疑問，請洽詢客戶代表。
 
 ## [!UICONTROL 站上快取]和[!UICONTROL 站上動態] URL {#url-type}
@@ -94,7 +94,7 @@ ht-degree: 6%
 
 動態遠端選件會呼叫裝載內容的系統，而不是在訪客載入網站時由[!DNL Target]定期快取及傳送的內容。 特定資訊可在該呼叫中傳遞，因此每個使用者傳回的選件可以是動態或不同的。 例如，當使用者登入信用卡網站，體驗中包含動態遠端選件時，包含使用者帳戶資訊的引數可傳遞至URL。 然後，網站會提供使用者特有的資訊，例如帳戶餘額。
 
-若要新增一或多個[!DNL Target]要求或要求引數，請按一下[新增引數]。**&#x200B;**
+若要新增一或多個[!DNL Target]要求或要求引數，請按一下[新增引數]。****
 
 ### 動態遠端選件如何運作 {#concept_CC2A969420B34364A9FA78C1CE251818}
 
@@ -126,7 +126,7 @@ ht-degree: 6%
 
 ## 從[!UICONTROL 代碼選件]頁面建立遠端選件 {#create-from-code-offers}
 
-在[!UICONTROL 代碼選件]頁面上建立的遠端選件會參考在CMS或其他系統中託管的內容，因此[!DNL Target]可以在活動中傳遞此內容。
+在&#x200B;**[!UICONTROL 代碼選件]**&#x200B;頁面上建立的遠端選件會參考在CMS或其他系統中託管的內容，因此[!DNL Target]可以在活動中傳遞此內容。
 
 1. 按一下&#x200B;**[!UICONTROL 「選件」]**，然後選取&#x200B;**[!UICONTROL 「代碼選件」]**&#x200B;索引標籤。
 1. 按一下&#x200B;**[!UICONTROL 建立選件]** > **[!UICONTROL 遠端選件]**。
@@ -135,9 +135,9 @@ ht-degree: 6%
 
 1. 在&#x200B;**[!UICONTROL 建立遠端選件]**&#x200B;對話方塊中，輸入選件的描述性名稱。
 
-   描述性名稱可協助使用者在[!UICONTROL 選件]資料庫中快速找到選件。
+   描述性名稱可協助使用者在&#x200B;**[!UICONTROL 選件]**&#x200B;資料庫中快速找到選件。
 
-1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)。
 
 1. Select URL型別，**[!UICONTROL 現場快取]**&#x200B;或&#x200B;**[!UICONTROL 現場動態]**。 請參閱[站上快取與站上動態URL](#url-type)。
 
@@ -163,9 +163,9 @@ ht-degree: 6%
 
 1. 輸入優惠方案的描述性名稱。
 
-   描述性名稱可協助使用者在[!UICONTROL Assets]資料庫中快速找到選件。
+   描述性名稱可協助使用者在&#x200B;**[!UICONTROL Assets]**&#x200B;資料庫中快速找到選件。
 
-1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)。
+1. （視條件而定）若為[[!DNL Target Premium] 帳戶](/help/main/c-intro/intro.md#premium)，請選取[工作區](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)。
 
 1. Select URL型別，**[!UICONTROL 現場快取]**&#x200B;或&#x200B;**[!UICONTROL 現場動態]**。 請參閱[站上快取與站上動態URL](#url-type)。
 
@@ -177,9 +177,9 @@ ht-degree: 6%
 
 ## 在活動中使用遠端選件 {#use-remote-offers}
 
-遠端選件套用至[[!UICONTROL 表單式體驗撰寫器]](/help/main/c-experiences/form-experience-composer.md)，這是用來建立體驗和選件的非視覺化介面。 當[!UICONTROL 視覺化體驗撰寫器]無法使用或不實用的情況下，撰寫器在[!UICONTROL A/B測試]、[!UICONTROL 體驗鎖定目標] (XT)、[!UICONTROL Automated Personalization] (AP)及[!UICONTROL Recommendations]活動中相當實用，例如建立使用遠端選件的體驗。 目前無法在[!UICONTROL 視覺化體驗撰寫器] (VEC)中套用遠端選件。
+遠端選件套用至[[!UICONTROL 表單式體驗撰寫器]](/help/main/c-experiences/form-experience-composer.md)，這是用來建立體驗和選件的非視覺化介面。 當&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**&#x200B;無法使用或不實用的情況下，撰寫器在&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL 體驗鎖定目標]** (XT)、**[!UICONTROL Automated Personalization]** (AP)及&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動中相當實用，例如建立使用遠端選件的體驗。 目前無法在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中套用遠端選件。
 
-1. 在[!UICONTROL 表單式體驗撰寫器]中建立或編輯活動。
+1. 在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中建立或編輯活動。
 
    如需詳細逐步指示，請參閱[表單式體驗撰寫器](/help/main/c-experiences/form-experience-composer.md)。
 

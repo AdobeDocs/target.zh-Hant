@@ -2,7 +2,7 @@
 keywords: 行為資料來源；analytics；建議；條件；產品變數
 description: 瞭解如何在[!DNL Target Recommendations]中使用[!DNL Adobe Analytics]作為行為資料來源。
 title: 使用 Adobe Analytics 和推薦
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # 搭配[!DNL Recommendations]使用[!DNL Adobe Analytics] {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ ht-degree: 1%
 >
 >如果是內容網站，個別內容片段必須視為「產品」，而該內容的關聯屬性必須作為屬性傳遞。 此類屬性可包括作者名稱、發佈日期、內容標題、發行月份等。 企業應根據使用案例的需求，決定類別層級的詳細程度或類別型別。
 
-如需如何設定產品變數的詳細資訊，請參閱&#x200B;*實作Adobe Analytics*&#x200B;指南中的[產品](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=zh-Hant)。 該檔案中的一些附註（例如有關類別）需要部署該檔案的團隊做出判斷。 建議先諮詢[!DNL Adobe]再進行此活動。
+如需如何設定產品變數的詳細資訊，請參閱[產品](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html)。 該檔案中的一些附註（例如有關類別）需要部署該檔案的團隊做出判斷。 建議先諮詢[!DNL Adobe]再進行此活動。
 
 ### 考量事項 {#considerations}
 
@@ -93,11 +93,11 @@ ht-degree: 1%
 
 1. Select **[!UICONTROL Analytics分類]**，然後指定報表套裝。
 
-1. 按一下[下一步]&#x200B;**&#x200B;**&#x200B;以前進到&#x200B;**[!UICONTROL 排程]**&#x200B;設定，然後選取摘要的頻率： **[!UICONTROL 每日]**、**[!UICONTROL 每週]**、**[!UICONTROL 每兩週]**&#x200B;或&#x200B;**[!UICONTROL 永不]**。 您也可以選取一天中要處理的摘要時間。
+1. 按一下[下一步]****&#x200B;以前進到&#x200B;**[!UICONTROL 排程]**&#x200B;設定，然後選取摘要的頻率： **[!UICONTROL 每日]**、**[!UICONTROL 每週]**、**[!UICONTROL 每兩週]**&#x200B;或&#x200B;**[!UICONTROL 永不]**。 您也可以選取一天中要處理的摘要時間。
 
    ![使用「每日」、「每週」、「每兩週」和「永不」頻率選項，以及「每日時間」欄位，排程「建立摘要」對話方塊的步驟](../assets/feeds_3.png)
 
-1. 按一下[下一步]&#x200B;**&#x200B;**&#x200B;前進到&#x200B;**[!UICONTROL 對應]**&#x200B;設定，然後將欄位資料行標題對應到適當的&#x200B;**[!UICONTROL Recommendations]**&#x200B;欄位名稱。
+1. 按一下[下一步]****&#x200B;前進到&#x200B;**[!UICONTROL 對應]**&#x200B;設定，然後將欄位資料行標題對應到適當的&#x200B;**[!UICONTROL Recommendations]**&#x200B;欄位名稱。
 
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 

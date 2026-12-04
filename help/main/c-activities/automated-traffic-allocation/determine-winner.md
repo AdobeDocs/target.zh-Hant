@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # 解譯[!UICONTROL 自動分配]報告 {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ ht-degree: 3%
 
 「尚未有贏家」和「贏家」徽章會出現在&#x200B;**[!UICONTROL 活動]**&#x200B;清單中的活動資訊快顯視窗中。 在[!DNL Analysis Workspace]的&#x200B;**[!UICONTROL A4T]**&#x200B;面板中或您在[!DNL Target]中檢視相同報表時，不會顯示這些報表。 如果A4T **[!UICONTROL 自動分配]**&#x200B;活動的[!DNL Target]報告顯示獲勝者「星星」徽章，請忽略該報告。
 
-如需此專案以及其他限制和附註的詳細資訊，請參閱[!UICONTROL 自動分配]和[!UICONTROL 自動鎖定目標]活動&#x200B;*在* A4T支援中的[自動分配](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)。
+如需此專案以及其他限制和附註的詳細資訊，請參閱[自動分配](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)。
 
 +++
 

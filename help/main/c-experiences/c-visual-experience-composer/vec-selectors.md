@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -29,7 +29,7 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解專案選取器在[!UICONTROL 視覺化體驗撰寫器] (VEC)中的運作方式、如何選擇使用的選取器，以及[!DNL Target]如何產生專案的選取器。
+**在此頁面上：**&#x200B;瞭解專案選取器在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中的運作方式、如何選擇使用的選取器，以及[!DNL Target]如何產生專案的選取器。
 
 >[!ENDSHADEBOX]
 

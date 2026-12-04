@@ -2,7 +2,7 @@
 keywords: 建議；建議活動；條件；演演算法；建議金鑰；自訂金鑰；垂直產業；零售；eccommerce；銷售機會產生；b2b；金融服務；媒體；發佈
 description: 瞭解如何在Adobe [!DNL Target] [!DNL Recommendations]中使用條件。
 title: 如何在[!DNL Target]建議中使用條件？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User
 level: Beginner, Intermediate
@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 5%
 ---
 # 開始使用[!UICONTROL 條件] {#get-started-criteria}
@@ -61,8 +61,8 @@ ht-degree: 5%
 
 | 演演算法型別 | 使用時機 | 可用的演演算法 |
 | --- | --- | --- |
-| **[!UICONTROL 購物車型]** | 根據使用者的購物車內容提供建議。 | <ul><li>**[!UICONTROL 瀏覽過這些專案的使用者，也瀏覽了]**</li><li>**[!UICONTROL 瀏覽過這些商品的人們也購買了]**</li><li>**[!UICONTROL 已購買這些商品的人，也已購買]**</li></ul>如需詳細資訊，請參閱&#x200B;*以推薦索引鍵*&#x200B;為基礎的建議[購物車型](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based)。 |
-| **[!UICONTROL 以熱門程度為基礎]** | 根據網站中專案的整體人氣或使用者最喜愛或檢視次數最多類別、品牌、型別等內的專案人氣提供建議。 | <ul><li>整個網站檢視次數最多&#x200B;**&#x200B;**</li><li>依類別檢視次數最多&#x200B;**&#x200B;**</li><li>**[!UICONTROL 檢視次數最多的專案屬性]**</li><li>**[!UICONTROL 依輪廓屬性的檢視次數最多項目]**</li><li>整個網站&#x200B;**[!UICONTROL 最暢銷商品]**</li><li>**[!UICONTROL 依類別排名的最暢銷商品]**</li><li>**[!UICONTROL 依專案屬性的最暢銷商品]**</li><li>**[!UICONTROL 依個人檔案屬性的最暢銷商品]**</li><li>**[!UICONTROL Analytics量度排名最前]**</li></ul> |
+| **[!UICONTROL 購物車型]** | 根據使用者的購物車內容提供建議。 | <ul><li>**[!UICONTROL 瀏覽過這些專案的使用者，也瀏覽了]**</li><li>**[!UICONTROL 瀏覽過這些商品的人們也購買了]**</li><li>**[!UICONTROL 已購買這些商品的人，也已購買]**</li></ul>如需詳細資訊，請參閱[購物車型](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based)。 |
+| **[!UICONTROL 以熱門程度為基礎]** | 根據網站中專案的整體人氣或使用者最喜愛或檢視次數最多類別、品牌、型別等內的專案人氣提供建議。 | <ul><li>整個網站檢視次數最多&#x200B;****</li><li>依類別檢視次數最多&#x200B;****</li><li>**[!UICONTROL 檢視次數最多的專案屬性]**</li><li>**[!UICONTROL 依輪廓屬性的檢視次數最多項目]**</li><li>整個網站&#x200B;**[!UICONTROL 最暢銷商品]**</li><li>**[!UICONTROL 依類別排名的最暢銷商品]**</li><li>**[!UICONTROL 依專案屬性的最暢銷商品]**</li><li>**[!UICONTROL 依個人檔案屬性的最暢銷商品]**</li><li>**[!UICONTROL Analytics量度排名最前]**</li></ul> |
 | **[!UICONTROL 專案型]** | 根據與使用者目前正在檢視或最近檢視之專案相似的專案提供建議。 | <ul><li>**[!UICONTROL 瀏覽過此專案、也瀏覽了其他專案的使用者]**</li><li>**[!UICONTROL 瀏覽過此專案、但購買了其他專案的使用者]**</li><li>**[!UICONTROL 購買了此專案、也購買了其他專案的使用者]**</li><li>**[!UICONTROL 具有類似屬性的專案]**</li></ul> |
 | **[!UICONTROL 以使用者為基礎]** | 根據使用者的行為提供建議。 | <ul><li>**[!UICONTROL 最近查看的項目]**</li><li>**[!UICONTROL 為您推薦]**</li></ul> |
 | **[!UICONTROL 自訂條件]** | 根據上傳的自訂檔案提出建議。 | <ul><li>自訂演演算法</li></ul> |
@@ -83,7 +83,7 @@ Recommendations也可以根據自訂設定檔屬性的值。 例如，可根據�
 
 1. 在[建議的演演算法](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#rec-algo)區段中，從&#x200B;**[!UICONTROL 演演算法型別]**&#x200B;清單中選取&#x200B;**[!UICONTROL 以專案為基礎]**。
 
-1. Select **[!UICONTROL 瀏覽過此專案，但從**&#x200B;[!UICONTROL &#x200B;演演算法&#x200B;]&#x200B;**清單中檢視了]**&#x200B;專案的使用者。
+1. Select **[!UICONTROL 瀏覽過此專案，但從**[!UICONTROL &#x200B;演演算法&#x200B;]**清單中檢視了]**&#x200B;專案的使用者。
 
 1. 從&#x200B;**[!UICONTROL 建議索引鍵]**&#x200B;清單Select自訂設定檔屬性（例如&#x200B;**[!UICONTROL 最近新增到觀看清單的節目]**）。
 

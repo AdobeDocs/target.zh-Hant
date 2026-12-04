@@ -2,7 +2,7 @@
 keywords: 多值實體屬性;自訂實體屬性;有效的 JSON;實體屬性值;JSON 陣列;多值
 description: 瞭解如何使用單值和多值自訂實體屬性，以定義Adobe [!DNL Target] Recommendations目錄中專案的相關額外資訊。
 title: 如何使用自訂實體屬性？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 54%
+source-wordcount: '1341'
+ht-degree: 53%
 ---
 # 自訂實體屬性 {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ ht-degree: 54%
 
 >[!NOTE]
 >
->若要將屬性從多值變成單值，您必須刪除目錄並上傳產品資料。 刪除目錄並不會刪除與產品 ID 相關聯的歷程資料。 如需相關資訊，請參閱 *Adobe 建議傳統版本*&#x200B;說明文件中的[從系統中刪除所有項目](/help/main/assets/adobe-recommendations-classic.pdf)。
+>若要將屬性從多值變成單值，您必須刪除目錄並上傳產品資料。 刪除目錄並不會刪除與產品 ID 相關聯的歷程資料。 如需詳細資訊，請參閱[從系統](/help/main/assets/adobe-recommendations-classic.pdf)刪除所有專案。
 
 **限制**:
 
@@ -144,7 +144,7 @@ function targetPageParams() {
   }
 ```
 
-如需使用傳送和儲存實體API的相關資訊，請參閱[Adobe Recommendations API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}。
+如需使用傳送和儲存實體API的相關資訊，請參閱[Adobe Recommendations API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}。
 
 ## 使用運運算元處理多值屬性 {#section_83C2288A805242D9A02EBC4F07DEE945}
 

@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -54,7 +54,7 @@ ht-degree: 40%
 
 >[!NOTE]
 >
->此頁面著重於[!DNL Target]/RTCDP整合。 自2026年8月起，Experience Platform目的地目錄中的基礎&#x200B;**[!UICONTROL Adobe Target]**&#x200B;目的地也適用於沒有Real-Time CDP且擁有[!DNL Adobe Journey Optimizer]的組織。 如需每個軟體權利檔案型別可用的功能的詳細資訊，請參閱[軟體權利檔案](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=zh-Hant#entitlement){target=_blank}。
+>此頁面著重於[!DNL Target]/RTCDP整合。 自2026年8月起，Experience Platform目的地目錄中的基礎&#x200B;**[!UICONTROL Adobe Target]**&#x200B;目的地也適用於沒有Real-Time CDP且擁有[!DNL Adobe Journey Optimizer]的組織。 如需每個軟體權利檔案型別可用的功能的詳細資訊，請參閱[軟體權利檔案](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}。
 
 重要功能包含：
 
@@ -68,13 +68,13 @@ ht-degree: 40%
 
 | 實施 | 解決方案 | 使用案例已啟用 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) 和 [!DNL Target] | 下一個工作階段的個人化 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium 或 Ultimate) 和 [!DNL Target] | 下一個工作階段的個人化 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | 下一個工作階段的個人化 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) 和 [!DNL Target] | 下一個工作階段的個人化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium 或 Ultimate) 和 [!DNL Target] | 下一個工作階段的個人化 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | 下一個工作階段的個人化 |
 | [!DNL Adobe Experience Platform Web SDK]或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (任何 SKU) 和 [!DNL Target] | <ul><li>下一個工作階段的個人化</li><li>透過 Edge 進行同一頁面的個人化</li><li>共用區段時強制執行控管</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK]或 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>[!DNL AAM] 區段</li><li>透過 [!DNL AAM] 進行第三方區段</li></ul></li><li>透過 Edge 進行同一頁面的個人化<ul><li>[!DNL RTCDP] 區段</li><li>共用區段時強制執行控管</li></ul></li></ul> |
-| 混合使用[!UICONTROL at.js]和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU) 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有[!UICONTROL at.js]的頁面</li></ul></li><li>同一頁面的個人化<ul><li>針對所有頁面和 [!DNL Platform Web SDK]</li></ul></li></ul> |
-| 混合使用[!UICONTROL at.js]和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有[!UICONTROL at.js]的頁面</li><li>[!DNL AAM] 區段</li><li>透過 [!DNL AAM] 進行第三方區段</li></ul></li></ul> |
+| 混合使用&#x200B;**[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU) 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有&#x200B;**[!UICONTROL at.js]**&#x200B;的頁面</li></ul></li><li>同一頁面的個人化<ul><li>針對所有頁面和 [!DNL Platform Web SDK]</li></ul></li></ul> |
+| 混合使用&#x200B;**[!UICONTROL at.js]**&#x200B;和[!DNL Platform Web SDK] | [!DNL RTCDP] (任何 SKU)、[!DNL AAM] 和 [!DNL Target] | <ul><li>下一個工作階段的個人化<ul><li>針對所有具有&#x200B;**[!UICONTROL at.js]**&#x200B;的頁面</li><li>[!DNL AAM] 區段</li><li>透過 [!DNL AAM] 進行第三方區段</li></ul></li></ul> |
 
 ## 區段評估時間 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ ht-degree: 40%
 | 藍本 | Edge 區段 (毫秒評估) | 串流區段 (分鐘評估) | 批次區段評估 |
 | --- | --- | --- | --- |
 | 來自 [!DNL Adobe Experience Platform] SDK 的事件/資料 | 是 | 是 | 不適用 |
-| 來自[!UICONTROL at.js]的事件 | 無 | 是 | 不適用 |
+| 來自&#x200B;**[!UICONTROL at.js]**&#x200B;的事件 | 無 | 是 | 不適用 |
 | 來自 [!DNL Target Mobile] SDK 的事件 | 無 | 是 | 不適用 |
 | 來自批次的事件 | 無 | 無 | 是 |
 | 來自離線資料的事件 (串流) | 無 | 是 | 是 |
@@ -131,11 +131,11 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 如需詳細資訊，請參閱下列主題:
 
 * [目的地發行說明](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=zh-Hant#destinations){target=_blank}
-* [設定相同頁面和下一頁個人化的個人化目的地](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=zh-Hant){target=_blank}
-* [Adobe Target 連線](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=zh-Hant){target=_blank}
+* [設定相同頁面和下一頁個人化的個人化目的地](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html){target=_blank}
+* [Adobe Target 連線](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html){target=_blank}
 * [對應屬性](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=zh-Hant#map-attributes){target=_blank}
-* [啟用對象以邊緣個人化目的地](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=zh-Hant){target=_blank}
-* [透過 [!DNL Adobe Target] 和自訂Personalization目的地實現相同頁面和下一頁個人化](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=zh-Hant#same-next-page-personalization){target=_blank}
+* [啟用對象以邊緣個人化目的地](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}
+* [透過 [!DNL Adobe Target] 和自訂Personalization目的地實現相同頁面和下一頁個人化](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}
 
 ## 影片和部落格文章 {#videos-blogs}
 
@@ -155,7 +155,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何在[!DNL Real-Time Customer Data Platform]中設定[!DNL Adobe Target]目的地，以開始從[!DNL Real-Time CDP]傳送區段和設定檔屬性到[!DNL Target]。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449804/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何啟用從[!DNL Adobe Real-Time Customer Data Platform]到[!DNL Adobe Target]的區段和設定檔屬性，以在網站、行動應用程式和其他數位內容中顯示即時個人化內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447366/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何在[!DNL Adobe Target]中使用[!DNL Real-Time Customer Data Platform]區段，在網站和行動應用程式上提供個人化體驗。
 
->[!VIDEO](https://video.tv.adobe.com/v/3446838/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Real-Time CDP 輪廓屬性可與 [!DNL Target] 共用，用於 HTML 產品建議
 
 此影片說明如何在[!DNL Adobe Target]中使用[!DNL Adobe Real-Time Customer Data Platform]設定檔屬性，在網站和行動應用程式上提供個人化體驗。
 
->[!VIDEO](https://video.tv.adobe.com/v/3451904/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
 
 +++
 

@@ -2,7 +2,7 @@
 keywords: 自動鎖定目標；鎖定目標；流量分配；常見問題；faq；疑難排解；疑難排解
 description: 瞭解[!UICONTROL 自動鎖定目標]活動如何根據客戶設定檔和類似訪客的行為，提供每位訪客量身打造的最佳體驗。
 title: 什麼是[!UICONTROL 自動鎖定目標]活動？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ A/B活動流程中的此選項可讓您使用機器學習，根據市場行銷�
 
 當您想要定義整個體驗、使用整套&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)功能，或對您的頁面進行結構性變更時，請考慮&#x200B;**[!UICONTROL 自動鎖定目標]**，而非&#x200B;**[!UICONTROL Automated Personalization]**。
 
-| | [!UICONTROL 自動鎖定目標] | [!UICONTROL 自動個人化] |
+| | **[!UICONTROL 自動鎖定目標]** | **[!UICONTROL 自動個人化]** |
 |---|---|---|
 | **體驗定義** | 您可以定義包含多項變更的整個體驗。 | 個別選件會自動結合以形成體驗。 |
 | **[!UICONTROL 視覺化體驗撰寫器]功能** | **[!UICONTROL 自動鎖定目標]**&#x200B;內嵌於A/B活動工作流程中，因此可享用更成熟且完整的VEC。 您也可以使用[QA連結](/help/main/c-activities/c-activity-qa/activity-qa.md)。 | 不支援自訂程式碼編輯器、多個體驗對象和其他功能。 |

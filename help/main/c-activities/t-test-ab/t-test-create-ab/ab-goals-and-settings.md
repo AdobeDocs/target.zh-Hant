@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ ht-degree: 18%
 
 可用的設定視您使用Target或[Analytics做為報表來源](/help/main/c-integrating-target-with-mac/a4t/a4t.md)而定。
 
-相同的設定適用於[!UICONTROL 體驗鎖定目標] (XT)和[!UICONTROL 多變數測試] (MVT)活動，但[統計方法](#section_statistical-methodology)除外，其僅適用於A/B活動。
+相同的設定適用於&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)和&#x200B;**[!UICONTROL 多變數測試]** (MVT)活動，但[統計方法](#section_statistical-methodology)除外，其僅適用於A/B活動。
 
 * [活動設定](#section_DCBDC354261F420EBD4B43EA34947BAC)：目標、優先順序和持續時間
 * [報表設定](#section_13119392051044FBA6387D9B3B1C43CF)：報表來源、目標量度、其他量度和對象
@@ -112,7 +112,7 @@ ht-degree: 18%
 
   +++ 深入瞭解Customer Journey Analytics作為報表來源
 
-  請參閱 [!DNL Adobe Customer Journey Analytics]&#x200B;[&#128279;](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中的[!DNL Target] 報告，瞭解[!DNL Customer Journey Analytics]中支援的活動型別、沙箱和資料檢視選擇、目標量度和報告設定。
+  請參閱 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中的[[!DNL Target] 報告，瞭解[!DNL Customer Journey Analytics]中支援的活動型別、沙箱和資料檢視選擇、目標量度和報告設定。
   +++
 
 如果已在您的[帳戶設定](/help/main/administrating-target/reporting.md)中指定報表來源，則會使用指定的來源，而且此設定不會顯示。
@@ -196,7 +196,7 @@ ht-degree: 18%
 
 * 每個加入者&#x200B;**[!UICONTROL 一次]** （預設）
 * 每次曝光時&#x200B;**[!UICONTROL （排除頁面重新整理）]**
-* 每次曝光時&#x200B;**&#x200B;**
+* 每次曝光時&#x200B;****
 
 請參閱[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)以取得關於進階設定的詳細資訊。
 

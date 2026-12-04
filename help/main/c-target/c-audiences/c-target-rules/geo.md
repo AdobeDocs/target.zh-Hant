@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ ht-degree: 40%
 
 1. 按一下&#x200B;**[!UICONTROL 「選取」]**，然後選取下列其中一個選項:
 
-   * [!UICONTROL 國家/地區]
-   * [!UICONTROL 狀態]
-   * [!UICONTROL 城市]
-   * [!UICONTROL 郵遞區號]
-   * [!UICONTROL 經度]
-   * [!UICONTROL 緯度]
-   * [!UICONTROL DMA]
-   * [!UICONTROL 行動電信業者]
+   * **[!UICONTROL 國家/地區]**
+   * **[!UICONTROL 狀態]**
+   * **[!UICONTROL 城市]**
+   * **[!UICONTROL 郵遞區號]**
+   * **[!UICONTROL 經度]**
+   * **[!UICONTROL 緯度]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL 行動電信業者]**
 
    訪客的地理資訊是根據 [!DNL Target] 位置請求 (Mbox 請求) 的起始 IP 位置來判定。 IP 對地理位置的解析是在新工作階段的首次呼叫時完成。 也就是說，如果訪客的 IP 位址在造訪期間發生變更，地理資訊仍會根據首次呼叫的 IP 位址。
 
-   針對[!UICONTROL 行動電信業者]，[!DNL Target]會使用IP位址註冊資料（擁有IP位址區塊），以[行動國碼(MCC)和行動網路碼(MNC)](https://www.mcc-mnc.com)來決定適當的行動電信業者。
+   針對&#x200B;**[!UICONTROL 行動電信業者]**，[!DNL Target]會使用IP位址註冊資料（擁有IP位址區塊），以[行動國碼(MCC)和行動網路碼(MNC)](https://www.mcc-mnc.com)來決定適當的行動電信業者。
 
 1. 指定運運算元和適當的值。
 1. （選用）為對象設定其他規則。
@@ -196,6 +196,6 @@ ht-degree: 40%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 71%
+source-wordcount: '1324'
+ht-degree: 70%
 ---
 
 # Adobe Target 商務從業者指南 {#using}
@@ -25,27 +25,29 @@ ht-degree: 71%
     + [2024](r-release-notes/release-notes-for-previous-releases-2024.md)
 + 簡介 {#introduction}
   + [Target 簡介](c-intro/intro.md)
-  + [從 Adobe Experience Cloud 存取 Target](c-intro/target-access-from-mac.md)
-  + [Target 重要概念](c-intro/target-key-concepts.md)
-  + [了解 Target UI](/help/main/c-intro/understand-the-target-ui.md)
-  + [Target UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)
-  + [Adobe Target的同事技能](c-intro/coworker-skills.md)
-  + Adobe Target 歡迎套件 {#welcome}
-    + [開始使用Target歡迎套件](/help/main/c-intro/target-welcome-kit.md)
-    + [第 1 章：簡介](/help/main/c-intro/target-welcome-kit-1.md)
-    + [第 2 章：Target 總覽](/help/main/c-intro/target-welcome-kit-2.md)
-    + [第 3 章：提出您的測試和個人化構想](/help/main/c-intro/target-welcome-kit-3.md)
-    + [第 4 章：使用 Target 的提示](/help/main/c-intro/target-welcome-kit-4.md)
-    + [第 5 章：測試和個人活動的靈感](/help/main/c-intro/target-welcome-kit-5.md)
-    + [第 6 章：容易避免的陷阱](/help/main/c-intro/target-welcome-kit-6.md)
-    + [第 7 章：建立和執行第一個 Target 活動](/help/main/c-intro/target-welcome-kit-7.md)
-    + [第 8 章：溝通活動結果](/help/main/c-intro/target-welcome-kit-8.md)
-    + [第 9 章：接續步續和資源](/help/main/c-intro/target-welcome-kit-9.md)
-  + [字彙表](c-intro/glossary.md)
-  + [Target 的運作方式](c-intro/how-target-works.md)
-  + [培訓與認證](c-intro/training-and-certification.md)
-  + [Target Standard 和 Premium 培訓影片](c-intro/target-standard-premium-training-videos.md)
-  + [Target 最佳化和個人化常見問答](c-intro/cmp-target-standard-cheatsheet.md)
+  + 瞭解Target {#understand}
+    + [Target 重要概念](c-intro/target-key-concepts.md)
+    + [Target 的運作方式](c-intro/how-target-works.md)
+    + [了解 Target UI](/help/main/c-intro/understand-the-target-ui.md)
+    + {hide-from-toc}[Target UI更新常見問題集](/help/main/c-intro/updated-ui-faq.md)
+    + [字彙表](c-intro/glossary.md)
+  + 開始使用 {#get-started}
+    + [從 Adobe Experience Cloud 存取 Target](c-intro/target-access-from-mac.md)
+    + [Adobe Target的同事技能](c-intro/coworker-skills.md)
+    + Adobe Target 歡迎套件 {#welcome}
+      + [開始使用Target歡迎套件](/help/main/c-intro/target-welcome-kit.md)
+      + [第 1 章：簡介](/help/main/c-intro/target-welcome-kit-1.md)
+      + [第 2 章：Target 總覽](/help/main/c-intro/target-welcome-kit-2.md)
+      + [第 3 章：提出您的測試和個人化構想](/help/main/c-intro/target-welcome-kit-3.md)
+      + [第 4 章：使用 Target 的提示](/help/main/c-intro/target-welcome-kit-4.md)
+      + [第 5 章：測試和個人活動的靈感](/help/main/c-intro/target-welcome-kit-5.md)
+      + [第6章：可避免的陷阱](/help/main/c-intro/target-welcome-kit-6.md)
+      + [第 7 章：建立和執行第一個 Target 活動](/help/main/c-intro/target-welcome-kit-7.md)
+      + [第 8 章：溝通活動結果](/help/main/c-intro/target-welcome-kit-8.md)
+      + [第 9 章：接續步續和資源](/help/main/c-intro/target-welcome-kit-9.md)
+  + 瞭解並取得協助 {#learn}
+    + [培訓與認證](c-intro/training-and-certification.md)
+    + [Target 最佳化和個人化常見問答](c-intro/cmp-target-standard-cheatsheet.md)
 + 管理 Target {#administer}
   + [開始管理Target](administrating-target/administrating-target.md)
   + [管理員入門](administrating-target/start-target.md)
@@ -56,19 +58,15 @@ ht-degree: 71%
   + [Scene7 設定](administrating-target/scene7-settings.md)
   + [實施](/help/main/administrating-target/implementation.md)
   + [內容預先隱藏](administrating-target/content-pre-hiding.md)
+  + 企業使用者權限 {#enterprise}
+    + [企業使用者權限](administrating-target/c-user-management/property-channel/property-channel.md)
+    + [設定企業權限](administrating-target/c-user-management/property-channel/properties-overview.md)
+    + [授予 Adobe I/O 整合功能對工作區的存取權並指派角色](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
   + [主機](administrating-target/hosts.md)
   + [環境](/help/main/administrating-target/environments.md)
   + [已加入允許清單的URL](administrating-target/allowlisted-urls.md)
   + [回應 Token](administrating-target/response-tokens.md)
-  + 管理使用者 {#manage-users}
-    + [使用者管理](administrating-target/c-user-management/user-management.md)
-    + 使用者 {#users}
-      + [開始使用使用者](administrating-target/c-user-management/c-user-management/user-management.md)
-      + [疑難排解使用者管理](administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
-    + 企業使用者權限 {#enterprise}
-      + [企業使用者權限](administrating-target/c-user-management/property-channel/property-channel.md)
-      + [設定企業權限](administrating-target/c-user-management/property-channel/properties-overview.md)
-      + [授予 Adobe I/O 整合功能對工作區的存取權並指派角色](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
+  + [管理使用者](administrating-target/c-user-management/c-user-management/user-management.md)
   + [推薦](/help/main/administrating-target/recommendations-settings.md)
 + 實作 Target {#implement-target}
   + [開始實作Target](c-implementing-target/implementing-target.md)
@@ -106,7 +104,7 @@ ht-degree: 71%
     + {hide-from-toc}[整合 [!DNL Adobe Target Recommendations] 和 [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/recs-ajo-integration.md)
     + Adobe Journey Optimizer使用案例 {#use-cases}
       + {hide-from-toc}[Adobe Journey Optimizer中最佳化使用案例 — 網頁和程式碼型管道](/help/main/c-integrating-target-with-mac/ajo/top-ajo-use-cases.md)
-      + {hide-from-toc}[在Adobe Journey Optimizer中透過A/B測試進行內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+      + 在Adobe Journey Optimizer中透過A/B測試進行{hide-from-toc}[內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
       + {hide-from-toc}[在網頁中新增或隱藏元件](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 客群](/help/main/c-integrating-target-with-mac/mmp.md)
   + 將Target與Adobe Experience Manager (AEM)整合 {#aem}

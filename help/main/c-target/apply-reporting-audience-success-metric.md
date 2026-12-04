@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -32,13 +32,13 @@ ht-degree: 43%
 
 選擇符合使用者在[!DNL Adobe Target]中報表對象資格的成功量度。
 
-對於所有活動，[!UICONTROL 「套用於」]下拉式清單可讓您將對象套用至成功量度，在達到量度之後和針對後續動作，您就可以檢視報表數字。
+對於所有活動，**[!UICONTROL 「套用於」]**&#x200B;下拉式清單可讓您將對象套用至成功量度，在達到量度之後和針對後續動作，您就可以檢視報表數字。
 
 ![success_metric映像](assets/success_metric.png)
 
 例如，假設您已經為所有從首頁進入並抵達轉換頁面的訪客建立活動，但對於轉換之前已在購物車中增加 $50 以上的訪客，您還想要進一步向下鑽研。
 
-[!UICONTROL 套用的At]下拉式清單可能會提供三個類別：
+**[!UICONTROL 套用的At]**&#x200B;下拉式清單可能會提供三個類別：
 
 * 活動的任何訪客
 * 僅限達到活動中特定步驟的訪客
@@ -48,7 +48,7 @@ ht-degree: 43%
 
 >[!NOTE]
 >
->[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)必須先設定給活動才可使用。 如果您尚未定義成功量度，您只會從下拉式清單中看到兩個選項： [!UICONTROL 促銷活動專案]和[!UICONTROL 轉換]。
+>[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)必須先設定給活動才可使用。 如果您尚未定義成功量度，您只會從下拉式清單中看到兩個選項： **[!UICONTROL 促銷活動專案]**&#x200B;和&#x200B;**[!UICONTROL 轉換]**。
 
 
 ## 考量事項
@@ -57,11 +57,11 @@ ht-degree: 43%
 
 * 只有從套用對象的量度開始的成功量度，才會顯示依對象分段的報表資料
 * 對象套用之前的成功量度不會依對象分段，且會顯示所有訪客資料
-* 系統會根據量度在活動定義中的順序來考慮量度，並將[!UICONTROL 主要目標]設定為最後一個。
+* 系統會根據量度在活動定義中的順序來考慮量度，並將&#x200B;**[!UICONTROL 主要目標]**&#x200B;設定為最後一個。
 
 ## 在報告中檢視分段
 
-若要在報告中檢視細分，請從活動報告的[!UICONTROL 對象]下拉式清單中選取所需的對象。
+若要在報告中檢視細分，請從活動報告的&#x200B;**[!UICONTROL 對象]**&#x200B;下拉式清單中選取所需的對象。
 
 ![reporting_audience_dropdown影像](assets/reporting_audience_dropdown.png)
 

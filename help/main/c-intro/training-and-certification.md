@@ -1,7 +1,7 @@
 ---
 keywords: 培訓;認證;目標;線上課程;課程;課程;課程
 description: 尋找Adobe訓練服務提供的Adobe [!DNL Target]課程與認證。
-title: 在哪裡可以找到培訓和認證課程？
+title: 訓練與認證
 feature: Overview
 role: User
 level: Beginner
@@ -19,20 +19,25 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 89%
+source-wordcount: '109'
+ht-degree: 33%
 ---
-# 培訓與認證
+# 訓練與認證 {#training-and-certification}
 
-Adobe Training 服務提供 Adobe 產品與解決方案 (包括Adobe Target) 的 Adobe Target 課程與認證。
+>[!BEGINSHADEBOX]
 
-如需講師授課和線上課程的清單，請造訪 [Adobe 客戶訓練網站](https://training.adobe.com/training/courses.html#solution=adobeTarget)。
+**在此頁面上：**&#x200B;尋找Adobe培訓服務為[!DNL Adobe Target]提供的課程與認證，以及每個地區的連絡人。
 
-如需詳細資訊，請洽詢您所在地區的 Adobe 訓練服務中心。
+>[!ENDSHADEBOX]
 
-| 美國 | [ats@adobe.com](mailto:ats@adobe.com) |
+Adobe訓練服務提供適用於Adobe產品和解決方案（包括[!DNL Adobe Target]）的課程與認證。 如需可用的講師授課和線上課程清單，請參閱[Adobe客戶訓練網站](https://training.adobe.com/training/courses.html#solution=adobeTarget)。
+
+如需詳細資訊，請聯絡地理區域的Adobe培訓服務中心：
+
+| 地區 | 聯絡 |
 |---|---|
+| 美國 | [ats@adobe.com](mailto:ats@adobe.com) |
 | 歐洲、中東及非洲 | [ats_emea@adobe.com](mailto:ats_emea@adobe.com) |
 | 亞太地區 | [ats_apac@adobe.com](mailto:ats_apac@adobe.com) |

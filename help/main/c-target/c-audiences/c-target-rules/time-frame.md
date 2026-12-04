@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ ht-degree: 26%
 
    ![target_timeframe_dialog影像](assets/target_timeframe_dialog.png)
 
-1. 指定對象的[!UICONTROL 開始]和[!UICONTROL 結束]日期和時間。
+1. 指定對象的&#x200B;**[!UICONTROL 開始]**&#x200B;和&#x200B;**[!UICONTROL 結束]**&#x200B;日期和時間。
 
    將開始日期保持空白，以根據活動的排程來鎖定目標。 將結束日期保持空白，以繼續鎖定目標直到活動的結束日期和時間為止。
 
@@ -51,13 +51,13 @@ ht-degree: 26%
 
    ![週與日劃分](assets/week_and_day_parting.png)
 
-   例如，您可使用[!UICONTROL 頻率]選項，只在您客服中心人員配備的白天和小時向訪客顯示「立即聊天」選項。
+   例如，您可使用&#x200B;**[!UICONTROL 頻率]**&#x200B;選項，只在您客服中心人員配備的白天和小時向訪客顯示「立即聊天」選項。
 
    選取一或多個星期幾，然後設定開始和結束時間。 按一下&#x200B;**[!UICONTROL 新增頻率]**，視需要指定其他模式。
 
    >[!NOTE]
    >
-   >[!UICONTROL 周與日劃分]的時區會顯示為GMT +/- NN:NN，其中NN:NN是GMT時差，會反映帳戶層級時區，而非訪客的時區。 例如，加州太平洋日光節約時間的時區會顯示為GMT -07:00。
+   >**[!UICONTROL 周與日劃分]**&#x200B;的時區會顯示為GMT +/- NN:NN，其中NN:NN是GMT時差，會反映帳戶層級時區，而非訪客的時區。 例如，加州太平洋日光節約時間的時區會顯示為GMT -07:00。
 
 1. （選用）為對象設定其他規則。
 
@@ -72,6 +72,6 @@ ht-degree: 26%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

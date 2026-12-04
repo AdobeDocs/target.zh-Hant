@@ -2,7 +2,7 @@
 keywords: 建議摘要；摘要；SAINT；ftp；sftp；csv；分類；analytics分類
 description: 瞭解摘要如何使用CSV檔案、[!DNL Google Product Search]摘要格式和[!DNL Analytics]產品分類將實體匯入至[!DNL Adobe Target] [!DNL Recommendations]。
 title: 如何在[!DNL Target Recommendations]中使用[!UICONTROL 摘要]？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '2810'
+source-wordcount: '2805'
 ht-degree: 25%
 ---
 # 摘要 {#feeds}
@@ -64,7 +64,7 @@ ht-degree: 25%
 
 ### 摘要清單
 
-[!UICONTROL 摘要]清單（**[!UICONTROL Recommendations]** > **[!UICONTROL 摘要]**）提供您已建立的任何摘要的相關資訊。 它包含下列欄：
+**[!UICONTROL 摘要]**&#x200B;清單（**[!UICONTROL Recommendations]** > **[!UICONTROL 摘要]**）提供您已建立的任何摘要的相關資訊。 它包含下列欄：
 
 | 欄 | 說明 |
 |---|---|
@@ -141,7 +141,7 @@ na3457,RipCurl Watch with Black Dial,Watches & Sport,Cutting edge matte black wi
 
 [!DNL Google Product Search]摘要型別使用[!DNL Google]格式，而非[!DNL Adobe]專屬CSV格式。 您可以重複使用現有的[!DNL Google Product Feed]，將產品資料匯入[!DNL Recommendations]。
 
-[!DNL Recommendations]接受遵循[!DNL Google]摘要規格的.xml、.txt和.tsv檔案，並使用Google[&#128279;](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定義的屬性。 指定摘要的URL或FTP位置，讓[!DNL Recommendations]伺服器可以擷取檔案並建置您的目錄。
+[!DNL Recommendations]接受遵循[!DNL Google]摘要規格的.xml、.txt和.tsv檔案，並使用Google](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定義的[屬性。 指定摘要的URL或FTP位置，讓[!DNL Recommendations]伺服器可以擷取檔案並建置您的目錄。
 
 請注意，主控[!DNL Google]摘要的伺服器必須允許POST方法。
 
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics]產品分類 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics]產品分類是建議唯一可用的分類。 如需此分類檔案的詳細資訊，請參閱&#x200B;*Analytics元件*&#x200B;指南中的[關於分類](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=zh-Hant)。 目前的實作中不一定有建議所需的所有資訊，因此，如果您想要新增至分類檔案，請遵循此使用者指南。
+[!DNL Adobe Analytics]產品分類是建議唯一可用的分類。 如需此分類檔案的詳細資訊，請參閱[關於分類](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)。 目前的實作中不一定有建議所需的所有資訊，因此，如果您想要新增至分類檔案，請遵循此使用者指南。
 
 >[!IMPORTANT]
 >
@@ -316,7 +316,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. (可選) 如果要讓摘要屬於某個環境 (主機群組)，請選取主機群組。
 
-   依預設，摘要會屬於所有主機群組。 這可確保此摘要中的項目可以在任何環境中使用。 如需詳細資訊，請參閱[主機](/help/main/administrating-target/hosts.md#concept_516BB01EBFBD4449AB03940D31AEB66E)。
+   依預設，摘要會屬於所有主機群組。 這可確保此摘要中的項目可以在任何環境中使用。 如需詳細資訊，請參閱[主機](/help/main/administrating-target/hosts.md#hosts)。
 
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 

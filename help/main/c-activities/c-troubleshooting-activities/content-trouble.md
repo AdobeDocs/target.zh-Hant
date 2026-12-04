@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # 疑難排解內容傳送 {#content-trouble}
 
@@ -58,7 +58,7 @@ mboxTrace和mboxDebug會公開促銷活動資料和設定檔資料給外部對�
 
 * 至少&#x200B;**[!UICONTROL 編輯者]**&#x200B;許可權（或&#x200B;**[!UICONTROL 核准者]**）
 
-  如需有關 [!DNL Target Standard] 客戶的詳細資訊，請參閱&#x200B;*使用者*&#x200B;中的[指定角色與權限](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 如需有關 [!DNL Target Premium] 客戶的詳細資訊，請參閱[設定企業權限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)。
+  如需[!DNL Target Standard]客戶的詳細資訊，請參閱[指定角色和許可權](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)。 如需有關 [!DNL Target Premium] 客戶的詳細資訊，請參閱[設定企業權限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)。
 
 * 工作區/產品設定檔層級的管理員角色
 
@@ -69,7 +69,7 @@ mboxTrace和mboxDebug會公開促銷活動資料和設定檔資料給外部對�
 擷取授權權杖：
 
 1. 存取&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 實作]**。
-1. 在[偵錯工具]區段中，按一下[產生]新驗證Token **。**
+1. 在[偵錯工具]區段中，按一下[產生]新驗證Token ]**。**[!UICONTROL 
 
    ![產生新驗證權杖](/help/main/c-implementing-target/c-considerations-before-you-implement-target/c-methods-to-get-data-into-target/assets/debugger-auth-token.png)
 
@@ -136,7 +136,7 @@ mboxTrace 不會影響您網站的正常功能和外觀。 訪客會看到您的
 
 Adobe Experience Cloud Debugger可協助您瞭解[!DNL Target]實作。 您可以檢視程式庫組態、確認已正確傳遞自訂引數、開啟主控台記錄，以及停用所有[!DNL Target]要求。 在Experience Cloud中驗證之後，您可以使用mboxTrace來檢查您的活動和對象資格以及訪客設定檔。
 
-如需詳細資訊，請參閱本頁結尾的[訓練影片](#training-videos)和使用Adobe Experience Cloud Debugger偵錯at.js [&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}。
+如需詳細資訊，請參閱本頁結尾的[訓練影片](#training-videos)和使用Adobe Experience Cloud Debugger偵錯at.js ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}。[
 
 ## 常見問題 {#common-problems}
 
@@ -197,7 +197,7 @@ Adobe Experience Cloud Debugger可協助您瞭解[!DNL Target]實作。 您可�
 
 **[!UICONTROL 活動URL]**&#x200B;決定符合活動訪客資格的頁面，並向使用者呈現活動體驗。 在活動建立期間出現提示時，輸入完整 URL 並不一定能確保在該網站頁面上傳遞內容，尤其是包含查詢字串參數的 URL。
 
-根據預設，[!UICONTROL 視覺化體驗撰寫器] (VEC)會開啟[視覺化體驗撰寫器設定](/help/main/administrating-target/visual-experience-composer-set-up.md)中指定的頁面。 您也可以在活動建立期間指定不同的頁面。
+根據預設，**[!UICONTROL 視覺化體驗撰寫器]** (VEC)會開啟[視覺化體驗撰寫器設定](/help/main/administrating-target/visual-experience-composer-set-up.md)中指定的頁面。 您也可以在活動建立期間指定不同的頁面。
 
 若要在VEC開啟之後顯示不同的頁面，請按一下&#x200B;**[!UICONTROL 設定齒輪圖示]** >選取&#x200B;**[!UICONTROL 頁面傳送]** >然後在&#x200B;**[!UICONTROL 活動URL]**&#x200B;欄位中指定所需URL。
 
@@ -235,7 +235,7 @@ Adobe Experience Cloud Debugger可協助您瞭解[!DNL Target]實作。 您可�
 
   +++ 檢視範本規則設定
 
-  在此案例中，URL為`https://shopping.mycart.com?type=Summers%20Offers`，而其他範本規則指定具有&#x200B;**[!UICONTROL type]** > **[!UICONTROL 的**&#x200B;[!UICONTROL &#x200B;查詢&#x200B;]&#x200B;**為（區分大小寫）]** > type=Summers%20Offers，以OR運運算元分隔：
+  在此案例中，URL為`https://shopping.mycart.com?type=Summers%20Offers`，而其他範本規則指定具有&#x200B;**[!UICONTROL type]** > **[!UICONTROL 的**[!UICONTROL &#x200B;查詢&#x200B;]**為（區分大小寫）]** > type=Summers%20Offers，以OR運運算元分隔：
 
   ![範本規則利用 URL 的特定部分](assets/option3.png)
 

@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ ht-degree: 55%
 
 ## 概觀 {#section_303CBC78194D49A2A004945D425441E1}
 
-客群是由可決定要從 [!DNL Target] 活動中包括或排除的規則定義。 對象定義可以包括多個規則，並且每個規則可以包括多個參數。 如果您包含的其中一個規則使用[!UICONTROL 訪客設定檔]類別，您可以根據訪客設定檔屬性的特定值來定義規則，或將該屬性的值與另一個訪客設定檔屬性進行比較。
+客群是由可決定要從 [!DNL Target] 活動中包括或排除的規則定義。 對象定義可以包括多個規則，並且每個規則可以包括多個參數。 如果您包含的其中一個規則使用&#x200B;**[!UICONTROL 訪客設定檔]**&#x200B;類別，您可以根據訪客設定檔屬性的特定值來定義規則，或將該屬性的值與另一個訪客設定檔屬性進行比較。
 
 例如，假設您在一家傢俱公司工作，並將兩個客戶傾向分數上傳至[!DNL Target]：
 
@@ -44,7 +44,7 @@ ht-degree: 55%
 
 您可以建立一個對象，定義成購買餐廳家具的傾向大於購買客廳家具的傾向。 [!DNL Target]接著會動態比較特定訪客的餐廳和起居室的傾向分數，以判斷該訪客是否符合此對象的資格。
 
-如需詳細資訊，請參閱[將資料傳入 Target 的方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hant){target=_blank}。
+如需詳細資訊，請參閱[將資料傳入 Target 的方法](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}。
 
 ## 建立輪廓屬性比較客群 {#section_7A62FD47D5C74C3EBC3417ACDBB85013}
 

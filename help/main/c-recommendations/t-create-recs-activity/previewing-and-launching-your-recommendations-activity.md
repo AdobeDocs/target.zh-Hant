@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-在啟動活動之前預覽建議會確認結果是否可用。 這適用於包含[建議選件](/help/main/c-recommendations/recommendations-as-an-offer.md)的[!UICONTROL Recommendations]、[!UICONTROL A/B測試]和[!UICONTROL 體驗鎖定目標] (XT)活動。 [!DNL Target Recommendations]提供多種預覽建議的方式。
+在啟動活動之前預覽建議會確認結果是否可用。 這適用於包含[建議選件](/help/main/c-recommendations/recommendations-as-an-offer.md)的&#x200B;**[!UICONTROL Recommendations]**、**[!UICONTROL A/B測試]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]** (XT)活動。 [!DNL Target Recommendations]提供多種預覽建議的方式。
 
 ## 檢查演演算法狀態 {#check-status}
 

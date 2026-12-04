@@ -16,33 +16,47 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 53%
+source-wordcount: '376'
+ht-degree: 3%
 ---
-# 排除極端值
+# 排除極端值 {#exclude-extreme-values}
 
-您可以排除極端值，以免影響[!DNL Adobe Target]中的報表，讓少數不尋常的訂單不會影響您的活動結果。 異常訂單的範例可能是為整個團隊購買制服的教練，而非購買個別制服的個別購買者。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[!DNL Adobe Target]個報表中標示極端訂單值，以及如何從您的報表資料中排除它們。
+
+>[!ENDSHADEBOX]
+
+排除極端值，可避免一些異常訂單影響[!DNL Adobe Target]報表中的活動結果。 不尋常訂單的範例是教練為整個團隊購買制服，而非個別購物者購買個別制服。
 
 >[!NOTE]
 >
->[!UICONTROL 排除極端值]旗標僅適用於具有[!UICONTROL 收入]和[!UICONTROL 參與]量度型別的活動。
+>**[!UICONTROL 排除極端值]**&#x200B;旗標僅適用於具有&#x200B;**[!UICONTROL 收入]**&#x200B;和&#x200B;**[!UICONTROL 參與]**&#x200B;量度型別的活動。
 
-系統會根據下述規則自動標記極端值。 您可在報表中的查看極端訂單和排除極端值之間切換。 一旦活動執行超過一小時或 15 筆訂單 (以先到者為準)，活動便會排除其極端值。
+## 極端值的標幟方式
 
-如果值與使用上個月資料的平均訂購值 (直到進行計算的時間點) 相差超過 +/- 3 個標準差，就視為極端值。
+[!DNL Target]會根據下列規則自動標示極端值。 您可以在顯示和排除報表中的標幟值之間切換。
 
-例如，極端值篩選器在使用 RPV 時經常相當實用。 RPV 結合了轉換率和平均訂購值，通常會公開這些的揮發性。 如果您使用RPV並判定訂單似乎無法正常分配，則若套用極端訂單篩選條件，您可能會看到較正常的結果。
+* 活動執行一小時或收到15份訂單（以先出現者為準）後，會排除活動的極端值。
+* 值高於或低於平均訂購值超過3個標準差時，即為極值。 計算方式是使用資料的最後一個月，直到資料建立的日期為止。
+* 已標幟訂單的訂單值會被上個月體驗的平均訂單值取代，極端值則除外。 在&#x200B;**[!UICONTROL 訂單詳細資料]**&#x200B;報告和CSV下載每日結果中，訂單也標籤為極端。
 
-將值標記為極端時，其在促銷活動期間至該時間點的訂單值會以「體驗的平均訂購值」取代，並排除極端訂購內容。 在[!UICONTROL 訂單詳細資料]報告和CSV下載每日結果中，訂單也標籤為極端。
+## 使用篩選器的時機
 
-**若要從您的報表中排除極端值:**
+此篩選器對於RPV特別有用。 RPV結合了轉換率和平均訂單值，這通常會暴露兩個量度的波動性。 如果您使用RPV且訂單似乎不是正常分配，則套用極端訂單篩選條件可以產生更正常的結果。
 
-1. 開啟包含[!UICONTROL 收入]或[!UICONTROL 參與]量度型別的活動，然後按一下&#x200B;**[!UICONTROL 報表]**&#x200B;索引標籤。
-1. 按一下「報表設定」（![報表設定圖示](/help/main/assets/icons/Setting.svg)）圖示，以顯示&#x200B;**[!UICONTROL 設定]**&#x200B;對話方塊。
+## 從報表中排除極端值
 
-1. 視需要滑動&#x200B;**[!UICONTROL 排除極端值]**&#x200B;切換至「開啟」或「關閉」位置。
+在活動的報告設定中開啟&#x200B;**[!UICONTROL 排除極端值]**&#x200B;切換按鈕。
+
+1. 開啟具有&#x200B;**[!UICONTROL 收入]**&#x200B;或&#x200B;**[!UICONTROL 參與]**&#x200B;量度型別的活動，然後按一下&#x200B;**[!UICONTROL 報表]**&#x200B;索引標籤。
+1. 按一下「**[!UICONTROL 報表設定]**」（「![報表設定」圖示](/help/main/assets/icons/Setting.svg)）圖示以開啟「**[!UICONTROL 設定]**」對話方塊。
+
+   ![設定對話方塊的[排除極端值]切換](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
+
+1. 視需要將&#x200B;**[!UICONTROL 排除極端值]**&#x200B;切換設定為開啟或關閉。
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

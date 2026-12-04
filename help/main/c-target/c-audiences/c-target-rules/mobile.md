@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -32,7 +32,7 @@ ht-degree: 31%
 
 在[!DNL Adobe Target]中建立受眾，根據行動裝置、裝置型別、裝置廠商、畫面維度等引數來鎖定行動裝置。
 
-例如，您可能想要對使用電話造訪您頁面的使用者顯示與使用電腦造訪時顯示的不同內容。 在這種情況下，您可以選取[!UICONTROL 行動裝置]對象，然後選取&#x200B;**[!UICONTROL 是行動電話]**&#x200B;選項。 接著，您就可以新增您認為重要的任何特定詳細資料，例如手機型別、熒幕大小（畫素）等。
+例如，您可能想要對使用電話造訪您頁面的使用者顯示與使用電腦造訪時顯示的不同內容。 在這種情況下，您可以選取&#x200B;**[!UICONTROL 行動裝置]**&#x200B;對象，然後選取&#x200B;**[!UICONTROL 是行動電話]**&#x200B;選項。 接著，您就可以新增您認為重要的任何特定詳細資料，例如手機型別、熒幕大小（畫素）等。
 
 行動定位是由 [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester) 所提供，這是一項 DotMobi 服務。 DeviceAtlas 是全面性的行動裝置資料庫，其中包含從眾多來源 (包括製造商及網路營運商) 彙整而成的資料。 這些資料會經過確認、交叉參考及驗證，以建立準確的大型行動裝置資料庫。
 
@@ -88,7 +88,7 @@ ht-degree: 31%
 
 ### 鎖定執行iOS 12.2或更新版本的裝置
 
-由於iOS 12.2中推出的新變更，若使用由[!UICONTROL 裝置行銷名稱]和指定iPhone模型的[!UICONTROL 裝置模型]定義的規則來建立對象，則會受到影響。 [!DNL Target]無法再鎖定已安裝iOS 12.2 （或更新版本）之iPhone的使用者。 不過，如果這些使用者沒有iOS 12.2 （或更新版本），則iPhone模型鎖定目標功能可繼續正常運作。
+由於iOS 12.2中推出的新變更，若使用由&#x200B;**[!UICONTROL 裝置行銷名稱]**&#x200B;和指定iPhone模型的&#x200B;**[!UICONTROL 裝置模型]**&#x200B;定義的規則來建立對象，則會受到影響。 [!DNL Target]無法再鎖定已安裝iOS 12.2 （或更新版本）之iPhone的使用者。 不過，如果這些使用者沒有iOS 12.2 （或更新版本），則iPhone模型鎖定目標功能可繼續正常運作。
 
 iOS 12.2 （或更新版本）更新不會影響下列模型的識別，因為這些模型不支援升級至iOS 12.2： iPhone、iPhone 3G、iPhone 3GS、iPhone 4、iPhone 4s、iPhone 5、iPhone 5c、iPad、iPad 2、iPad / Retina顯示器、iPad Retina （第4代）、iPod Touch 4和iPod Touch 5。
 
@@ -111,6 +111,6 @@ iOS 12.2 （或更新版本）更新不會影響下列模型的識別，因為�
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: 實作;實施
-description: 瞭解如何在您的網站上實作Adobe [!DNL Target]。 設定您的全域設定、實作方法（AEP Web SDK或at.js）等。
-title: 如何在我的網站上實作[!DNL Target]？
+description: 瞭解如何在網站上實作Adobe [!DNL Target]，包括全域設定和實施方法（AEP Web SDK或at.js）。
+title: 實施
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -28,21 +28,27 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '186'
+source-wordcount: '202'
 ht-degree: 11%
 ---
-# 實施
+# 實施 {#implementation}
 
-開始使用[!DNL Adobe Target]之前，您應在您的網站上實作它，瞭解一些基本概念和術語；熟悉[!DNL Target]如何運作以及如何與您的基礎結構整合；並瞭解[!DNL Target]系統如何追蹤訪客。
+>[!BEGINSHADEBOX]
 
-如需詳細資訊，請參閱[實作Target](/help/main/c-implementing-target/implementing-target.md)下的各種主題。
+**在此頁面上：**&#x200B;瞭解如何開啟&#x200B;**[!UICONTROL 實作]**&#x200B;頁面，以及在何處尋找在網站上實作[!DNL Target]的指引。
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target]必須先在網站上實作，然後才能使用。 實作需要瞭解一些基本概念和術語，瞭解[!DNL Target]如何運作以及如何與基礎結構整合，以及[!DNL Target]系統如何追蹤訪客。 如需詳細資訊，請參閱[實作Target](/help/main/c-implementing-target/implementing-target.md)下的主題。
 
 >[!NOTE]
 >
->[!DNL Adobe Experience Platform]中的標籤是實作[!DNL Target]的偏好方法。 [!DNL Adobe Experience Platform]中的標籤是新一代[!DNL Adobe]的標籤管理功能。 標籤可讓客戶透過簡單的方式部署及管理必要的分析、行銷及廣告標籤功能，以便支援相關客戶體驗。 如需詳細資訊，請參閱[使用 [!DNL Adobe Experience Platform]實作 [!DNL Target] &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}。
+>[!DNL Adobe Experience Platform]中的標籤是實作[!DNL Target]的偏好方法。 標籤是新一代[!DNL Adobe]的標籤管理功能，可讓客戶透過簡單的方式部署及管理必要的分析、行銷及廣告標籤功能，以便支援相關客戶體驗。 如需詳細資訊，請參閱[使用 [!DNL Adobe Experience Platform]實作 [!DNL Target] ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch.html){target=_blank}。
 
-1. 若要存取[!UICONTROL 實作]頁面，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 實作]**。
+1. 若要存取&#x200B;**[!UICONTROL 實作]**&#x200B;頁面，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 實作]**。
 
-1. 如需適用於此頁面設定的資訊，請參閱[不使用標籤管理員實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}。
+   ![報告頁面](/help/main/administrating-target/assets/implementation.png)
+
+1. 如需此頁面上的設定相關資訊，請參閱[不使用標籤管理員實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}。

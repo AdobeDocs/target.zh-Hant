@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -62,7 +62,7 @@ ht-degree: 12%
 
 1. 從活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面，按一下&#x200B;**[!UICONTROL 活動QA]**。
 
-   概觀頁面![&#128279;](../assets/activity-qa.png)活動位置區段中的活動QA按鈕
+   概觀頁面](../assets/activity-qa.png)活動位置區段中的![活動QA按鈕
 
 1. 設定&#x200B;**[!UICONTROL 符合對象規則以檢視體驗]**，以選擇測試者是否必須符合對象的資格。 開啟以確認您的對象比對有效果，或關閉以檢查活動的外觀。
 
@@ -108,7 +108,7 @@ ht-degree: 12%
 
 ### [!DNL Adobe Experience Platform Web SDK]
 
-如果您的網站已部署[[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}，您可以手動強迫自己離開，方法是在網站上載入`at_qa_mode`引數設為空值的頁面。 例如：
+如果您的網站已部署[[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}，您可以手動強迫自己離開，方法是在網站上載入`at_qa_mode`引數設為空值的頁面。 例如：
 
 `https://www.mysite.com/?at_qa_mode=`
 
@@ -150,13 +150,13 @@ ht-degree: 12%
 
 +++ 具有「URL為」條件的活動
 
-如果您在表單式撰寫器[&#128279;](/help/main/c-experiences/form-experience-composer.md)的[細分或視覺化體驗撰寫器](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)的頁面傳送選項中建立活動時指定「URL是」，則QA URL無法運作，因為&#x200B;**[!UICONTROL 活動QA]**&#x200B;會附加URL引數。 若要解決此問題，請按一下 QA URL 前往您的網站，從 URL 中移除附加的參數，然後載入新的 URL。
+如果您在表單式撰寫器](/help/main/c-experiences/form-experience-composer.md)的[細分或視覺化體驗撰寫器](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)的[頁面傳送選項中建立活動時指定「URL是」，則QA URL無法運作，因為&#x200B;**[!UICONTROL 活動QA]**&#x200B;會附加URL引數。 若要解決此問題，請按一下 QA URL 前往您的網站，從 URL 中移除附加的參數，然後載入新的 URL。
 
 +++
 
 +++ 封鎖第三方Cookie的瀏覽器(at.js 1.*x*)
 
-如果您有at.js 1.*x*，如果您使用Safari或其他封鎖第三方Cookie的瀏覽器，**[!UICONTROL 活動QA]**&#x200B;模式不會在頁面之間持續存在。 在這些情況下，您必須將預覽引數新增至您導覽到的每個URL。 如果您已實作[CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=zh-Hant){target=_blank}，也同樣如此。
+如果您有at.js 1.*x*，如果您使用Safari或其他封鎖第三方Cookie的瀏覽器，**[!UICONTROL 活動QA]**&#x200B;模式不會在頁面之間持續存在。 在這些情況下，您必須將預覽引數新增至您導覽到的每個URL。 如果您已實作[CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}，也同樣如此。
 
 +++
 
@@ -198,7 +198,7 @@ ht-degree: 12%
 | `at_preview_evaluate_as_true_audience_ids` | 字串 | 空白 | 以底線分隔的(「_」)區段ID清單，在[!DNL Target]請求的範圍內，應該一律（在目標定位和報告層級）評估為「true」。 |
 | `_AT_Debug` | 字串 | 視窗或主控台 | 主控台記錄或新視窗。 |
 | `adobe_mc_ref` |  |  | 將預設頁面的轉介 URL 傳給新頁面。 與 `AppMeasurement.js` 2.1 版 (或更新版) 一起使用時，[!DNL Adobe Analytics] 會在新頁面上將此參數值當作轉介 URL。 |
-| `adobe_mc_sdid` |  |  | 將[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]從預設頁面傳給新頁面。 傳遞這些ID可讓[!UICONTROL Analytics for Target] (A4T)將預設頁面上的[!DNL Target]要求與新頁面上的[!DNL Analytics]要求「拼接」起來。 |
+| `adobe_mc_sdid` |  |  | 將[!DNL Supplemental Data Id] (SDID)和[!DNL Experience Cloud Org Id]從預設頁面傳給新頁面。 傳遞這些ID可讓&#x200B;**[!UICONTROL Analytics for Target]** (A4T)將預設頁面上的[!DNL Target]要求與新頁面上的[!DNL Analytics]要求「拼接」起來。 |
 
 +++
 
@@ -206,20 +206,20 @@ ht-degree: 12%
 
 [!DNL Target]支援下列JavaScript資料庫：
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
-* [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html)
 
 下表列出各種活動型別，並指出每個程式庫是否支援&#x200B;**[!UICONTROL 活動QA]**&#x200B;模式：
 
 | 活動類型 | at.js 1.x | at.js 2.x | 平台網頁SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B 測試] | 是 | 是 | 是 |
-| [!UICONTROL 自動分配] | 是 | 是 | 是 |
-| [!UICONTROL 自動鎖定目標] | 是 | 是 | 是 |
-| [!UICONTROL Automated Personalization] (AP) | 是 | 是 | 是 |
-| [!UICONTROL 體驗鎖定] (XT) | 是 | 是 | 是 |
-| [!UICONTROL 多變數測試] (MVT) | 是 | 是 | 是 |
-| [!UICONTROL 推薦] | 是 | 是 | 是 |
+| **[!UICONTROL A/B 測試]** | 是 | 是 | 是 |
+| **[!UICONTROL 自動分配]** | 是 | 是 | 是 |
+| **[!UICONTROL 自動鎖定目標]** | 是 | 是 | 是 |
+| **[!UICONTROL Automated Personalization]** (AP) | 是 | 是 | 是 |
+| **[!UICONTROL 體驗鎖定]** (XT) | 是 | 是 | 是 |
+| **[!UICONTROL 多變數測試]** (MVT) | 是 | 是 | 是 |
+| **[!UICONTROL 推薦]** | 是 | 是 | 是 |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

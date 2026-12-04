@@ -2,7 +2,7 @@
 keywords: 疑難排解;常見問答;FAQ;FAQs;推薦;特殊字元;屬性加權;內容相似度
 description: 檢視有關[!DNL Target Recommendations]活動的常見問答清單。
 title: 哪裡可以找到有關[!DNL Recommendations]的問答？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ 透過API建立的[!DNL Recommendations]物件是否顯示在[!DNL Target] UI中？
 
-是. 透過API建立的[!UICONTROL Recommendations]物件（**[!UICONTROL 條件]**、**[!UICONTROL 設計]**、**[!UICONTROL 集合]**&#x200B;和&#x200B;**[!UICONTROL 排除專案]**）可在UI中使用，並可透過API或[!DNL Target] UI進行編輯。
+是. 透過API建立的&#x200B;**[!UICONTROL Recommendations]**&#x200B;物件（**[!UICONTROL 條件]**、**[!UICONTROL 設計]**、**[!UICONTROL 集合]**&#x200B;和&#x200B;**[!UICONTROL 排除專案]**）可在UI中使用，並可透過API或[!DNL Target] UI進行編輯。
 
 +++
 
@@ -158,12 +158,12 @@ ht-degree: 10%
 
 可用的條件取決於目前類別。 建立建議選件時，演演算法選擇器會根據類別ID顯示條件。 如果套用條件的位置不含類別ID，則某些條件不會出現在演演算法選擇器中。 如果使用mbox中存在類別ID的位置，則條件選擇器包含所有適用的條件。
 
-[!DNL Target]的[篩選不相容的條件](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}設定可控制演演算法選擇器的智慧型篩選。 若要存取&#x200B;**[!UICONTROL 篩選不相容的條件]**&#x200B;設定，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 建議]**。
+[!DNL Target]的[篩選不相容的條件](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}設定可控制演演算法選擇器的智慧型篩選。 若要存取&#x200B;**[!UICONTROL 篩選不相容的條件]**&#x200B;設定，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 建議]**。
 
 ![含有篩選不相容條件選項的Recommendations設定頁面反白顯示](assets/recs_settings_filter.png)
 
 * 如果未啟用&#x200B;**[!UICONTROL 篩選不相容的條件]**&#x200B;設定，[!DNL Target]就不會篩選演演算法選擇器中的演演算法，且所有演演算法都會顯示。
-* 如果已啟用此設定，在[!UICONTROL 視覺化體驗撰寫器] (VEC)活動中，[!DNL Target]會從選取的位置讀取entityId和類別ID。 接著會根據`currentItem|currentCategory`顯示演演算法（如果該位置有個別的值）。 因此，依照預設，只有與所選位置相容的演演算法會顯示在演演算法選擇器中。 選取條件時，清除&#x200B;**[!UICONTROL 相容]**&#x200B;核取方塊，仍可檢視不相容的演演算法。
+* 如果已啟用此設定，在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)活動中，[!DNL Target]會從選取的位置讀取entityId和類別ID。 接著會根據`currentItem|currentCategory`顯示演演算法（如果該位置有個別的值）。 因此，依照預設，只有與所選位置相容的演演算法會顯示在演演算法選擇器中。 選取條件時，清除&#x200B;**[!UICONTROL 相容]**&#x200B;核取方塊，仍可檢視不相容的演演算法。
 
   ![Select條件畫面中，反白顯示「相容」核取方塊](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->**[!UICONTROL 篩選不相容的條件]**&#x200B;設定僅適用於[!UICONTROL 視覺化體驗撰寫器] (VEC)中建立的活動。 此設定不適用於在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中建立的活動，因為[!DNL Target]沒有位置內容。
+>**[!UICONTROL 篩選不相容的條件]**&#x200B;設定僅適用於&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)中建立的活動。 此設定不適用於在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中建立的活動，因為[!DNL Target]沒有位置內容。
 
 +++
 
@@ -252,7 +252,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 +++ 在[!DNL Adobe Recommendations Classic]中建立的演演算法是否可用於[!DNL Recommendations Premium]？
 
-[!DNL Recommendations Premium] 不支援在 [!DNL Recommendations Classic] 中建立的演算法。 舊版演演算法可能可在[!DNL Target Premium]中使用，但在[!DNL Target Premium] UI中停用或刪除活動時，可能會產生同步問題。 如需這兩個解決方案之間差異的詳細資訊，請參閱 [!DNL Target Premium]&#x200B;[&#128279;](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[!DNL Recommendations Classic] 與 [!DNL Recommendations] 活動。
+[!DNL Recommendations Premium] 不支援在 [!DNL Recommendations Classic] 中建立的演算法。 舊版演演算法可能可在[!DNL Target Premium]中使用，但在[!DNL Target Premium] UI中停用或刪除活動時，可能會產生同步問題。 如需這兩個解決方案之間差異的詳細資訊，請參閱 [!DNL Target Premium]](/help/main/c-recommendations/c-recommendations-faq/recommendations-classic-versus-recommendations-activities-target-premium.md)中的[[!DNL Recommendations Classic] 與 [!DNL Recommendations] 活動。
 
 +++
 
@@ -351,7 +351,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 ## 已知問題 {#known-issues}
 
-下列是[!UICONTROL Recommendations]活動的已知問題：
+下列是&#x200B;**[!UICONTROL Recommendations]**&#x200B;活動的已知問題：
 
 * 當[!DNL Target]傳回含`getOffer()`的JSON選件時，它會傳回JSON型別。 但是，JSON [!DNL Recommendations]設計傳回HTML型別。
 * 若60天內未經由動態消息或API收到更新，過期的實體即會確實過期。 不過，到期的實體不會在到期後從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 透過摘要或API刪除的實體目前也不會從&#x200B;**[!UICONTROL 目錄搜尋]**&#x200B;索引中移除。 (IRI-857)

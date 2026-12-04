@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 15%
@@ -107,7 +107,7 @@ ht-degree: 15%
 | ![第 2 回合](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-2.png){width="200" zoomable="yes"} | **第2**&#x200B;回合： 80%的流量已分配給體驗A和D （各40%）。 20%的流量是隨機分配的，因此體驗A、B、C和D各會獲得5%的流量。 在此回合中，體驗 B 表現良好。<ul><li>演演算法會挑選體驗D來進行下一個循環，因為它有最高的轉換率（如每個活動的垂直比例尺所指示）。</li><li>演算法還會挑選體驗 B 來前進，因為相較剩餘的體驗，它的 Bernstein 95% 信賴區間上界最高。</li></ul>體驗 D 和 B 會前進。 |
 | ![第 3 回合](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-3.png){width="200" zoomable="yes"} | **第3**&#x200B;回合： 80%的流量已分配給體驗B和D （各40%）。 20%的流量是隨機分配的，因此體驗A、B、C和D各會獲得5%的流量。 在此回合中，體驗 D 持續表現良好，體驗 C 也表現良好。<ul><li>演演算法會挑選體驗D來進行下一個循環，因為它有最高的轉換率（如每個活動的垂直比例尺所指示）。</li><li>演算法還會挑選體驗 C 來前進，因為相較於剩餘的體驗，它的 Bernstein 95% 信賴區間上界最高。</li></ul>體驗 D 和 C 會前進。 |
 | ![第 4 回合](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-4.png){width="200" zoomable="yes"} | **第4**&#x200B;回合： 80%的流量分配給體驗C和D （各40%）。 20%的流量是隨機分配的，因此體驗A、B、C和D各會獲得5%的流量。 在此回合中，體驗 C 表現良好。<ul><li>演演算法會挑選體驗C來進行下一個循環，因為它有最高的轉換率（如每個活動的垂直刻度所示）。</li><li>演算法還會挑選體驗 D 來前進，因為相較於剩餘的體驗，它的 Bernstein 95% 信賴區間上界最高。</li></ul>體驗 C 和 D 會前進。 |
-| ![第 n 回合](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-n.png){width="200" zoomable="yes"} | **回合&#x200B;*n***：隨著活動進行，表現優異的體驗會開始浮現，過程會持續到出現勝出體驗為止。 當轉換率最高的體驗和任何其他體驗的信賴區間不重疊時，即會標示為獲勝者。 [徽章會顯示在成功活動的頁面](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)和&#x200B;**[!UICONTROL &#x200B;活動&#x200B;]**&#x200B;清單中。<ul><li>演算法會挑選體驗 C 成為確定贏家。</li></ul>此時，演演算法會將80%的流量提供給體驗C，繼續將20%的流量隨機提供給所有體驗（A、B、C和D）。 C 總共獲得 85% 的流量。 萬一獲勝者的信賴區間再次開始重疊，演演算法會回復到第4回合。<br>**重要**：如果您在程式期間較早手動選擇獲勝者，很容易會選擇錯誤的體驗。 因此，最好等待演算法決定勝出體驗。 |
+| ![第 n 回合](/help/main/c-activities/automated-traffic-allocation/assets/aa-phase-n.png){width="200" zoomable="yes"} | **回合&#x200B;*n***：隨著活動進行，表現優異的體驗會開始浮現，過程會持續到出現勝出體驗為止。 當轉換率最高的體驗和任何其他體驗的信賴區間不重疊時，即會標示為獲勝者。 [徽章會顯示在成功活動的頁面](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)和&#x200B;****[!UICONTROL 活動]****清單中。<ul><li>演算法會挑選體驗 C 成為確定贏家。</li></ul>此時，演演算法會將80%的流量提供給體驗C，繼續將20%的流量隨機提供給所有體驗（A、B、C和D）。 C 總共獲得 85% 的流量。 萬一獲勝者的信賴區間再次開始重疊，演演算法會回復到第4回合。<br>**重要**：如果您在程式期間較早手動選擇獲勝者，很容易會選擇錯誤的體驗。 因此，最好等待演算法決定勝出體驗。 |
 
 >[!NOTE]
 >
@@ -299,7 +299,7 @@ ht-degree: 15%
 * 選取您的流量分配方法
 * 在不同體驗之間分配流量
 
->[!VIDEO](https://video.tv.adobe.com/v/3507598?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
 
 ### 建立A/B測試(8:36) ![教學課程徽章](/help/main/assets/tutorial.png)
 

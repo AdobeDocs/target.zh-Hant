@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 活動URL]決定活動中使用的頁面。 這是在[!UICONTROL 視覺化體驗撰寫器] (VEC)或[!UICONTROL 表單式體驗撰寫器]中開啟的頁面（當活動設計於[!DNL Adobe Target]中時）。
+**[!UICONTROL 活動URL]**&#x200B;決定活動中使用的頁面。 這是在&#x200B;**[!UICONTROL 視覺化體驗撰寫器]** (VEC)或&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中開啟的頁面（當活動設計於[!DNL Adobe Target]中時）。
 
 ## 指定活動URL {#specify-url}
 
@@ -41,9 +41,9 @@ ht-degree: 25%
 
 >[!NOTE]
 >
->[!DNL Target]不會區分URL通訊協定（[!DNL https]和[!DNL http]）。 因此，[!DNL `http://www.adobe.com/tw`]和[!DNL `https://www.adobe.com/tw`]都相符。
+>[!DNL Target]不會區分URL通訊協定（[!DNL https]和[!DNL http]）。 因此，[!DNL `http://www.adobe.com`]和[!DNL `https://www.adobe.com`]都相符。
 
-如果您指定的網站URL不包括[!DNL Target] [at.js JavaScript資料庫或 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=zh-Hant){target=_blank}，則無法選取頁面元素。
+如果您指定的網站URL不包括[!DNL Target] [at.js JavaScript資料庫或 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}，則無法選取頁面元素。
 
 ## 顯示其他頁面 {#different-page}
 

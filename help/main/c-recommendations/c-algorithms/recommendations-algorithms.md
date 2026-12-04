@@ -2,7 +2,7 @@
 keywords: 建議演演算法；模型訓練；模型服務；內容傳送；專案型；使用者型；人氣型；購物車型；自訂條件
 description: 瞭解[!DNL Target Recommendations]中使用的演演算法，包括模型訓練和模型服務。
 title: Target 推薦演算法背後的科學
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User
 level: Experienced
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -94,7 +94,7 @@ ht-degree: 0%
 
 步驟如下：
 
-* **輸入資料**：當您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集之訪客檢視和購買形式的行為資料。
+* **輸入資料**：當您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集之訪客檢視和購買形式的行為資料。
 
 * **模型訓練**：
 
@@ -102,7 +102,7 @@ ht-degree: 0%
   * **專案相似度計算**：核心計算步驟。 [!DNL Target]會計算所有候選專案配對之間的對數似然比相似度，並依據此分數排名配對。
   * **離線篩選**：套用任何進一步適用的動態篩選（例如，動態類別排除）。 接著，預先計算的建議會快取至全域，以便伺服。
 
-* **模型服務**：建議是從[!DNL Target]的[全域「Edge」網路](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934)傳遞。 向[!DNL Target]發出mbox要求並判定建議內容應傳送至頁面時，會從要求中剖析演演算法所需的[專案索引鍵](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)，或從訪客設定檔中查詢。 [!DNL Target]使用此索引鍵來擷取先前步驟中計算的建議、套用進一步的動態篩選器，然後轉譯適當的[設計](/help/main/c-recommendations/c-design-overview/create-design.md)。
+* **模型服務**：建議是從[!DNL Target]的[全域「Edge」網路](/help/main/c-intro/how-target-works.md#edge-network)傳遞。 向[!DNL Target]發出mbox要求並判定建議內容應傳送至頁面時，會從要求中剖析演演算法所需的[專案索引鍵](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)，或從訪客設定檔中查詢。 [!DNL Target]使用此索引鍵來擷取先前步驟中計算的建議、套用進一步的動態篩選器，然後轉譯適當的[設計](/help/main/c-recommendations/c-design-overview/create-design.md)。
 
 ## 內容相似度
 
@@ -118,7 +118,7 @@ ht-degree: 0%
 
 步驟如下：
 
-* **輸入資料**：此演演算法僅使用目錄資料，透過[目錄摘要、實體API或頁面上的更新擷取到[!DNL Target]。](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}
+* **輸入資料**：此演演算法僅使用目錄資料，透過[目錄摘要、實體API或頁面上的更新擷取到[!DNL Target]。](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}
 
 * **模型訓練**：
 
@@ -156,7 +156,7 @@ ht-degree: 0%
 
 步驟如下：
 
-* **輸入資料**：與專案 — 專案協同篩選(CF)方法相同。 **[!UICONTROL 為您推薦的]**&#x200B;和購物車型演演算法都使用使用者檢視和購買形式的行為資料，這些資料是在您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=zh-Hant){target=_blank}時或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的。
+* **輸入資料**：與專案 — 專案協同篩選(CF)方法相同。 **[!UICONTROL 為您推薦的]**&#x200B;和購物車型演演算法都使用使用者檢視和購買形式的行為資料，這些資料是在您[實作Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}時或從[Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}收集的。
 
 * **模型訓練**：
 
@@ -185,8 +185,8 @@ ht-degree: 0%
 
 演演算法包括：
 
-* 整個網站檢視次數最多&#x200B;**&#x200B;**
-* 依類別檢視次數最多&#x200B;**&#x200B;**
+* 整個網站檢視次數最多&#x200B;****
+* 依類別檢視次數最多&#x200B;****
 * **[!UICONTROL 檢視次數最多的專案屬性]**
 * **[!UICONTROL 依輪廓屬性的檢視次數最多項目]**
 * 整個網站&#x200B;**[!UICONTROL 最暢銷商品]**

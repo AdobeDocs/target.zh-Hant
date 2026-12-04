@@ -1,7 +1,7 @@
 ---
 keywords: 環境；疑難排解；最佳實務；ubox；重新導向；重新導向；白名單；黑名單；封鎖清單；允許清單
-description: 瞭解如何使用Adobe [!DNL Target]中的環境來組織您的網站和生產前環境，以便輕鬆管理和分隔報表。
-title: 什麼是環境？如何使用環境？
+description: 瞭解如何使用Adobe [!DNL Target]中的環境來組織網站和生產前環境，以便輕鬆管理和分隔報表。
+title: 環境
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -30,92 +30,99 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '711'
-ht-degree: 43%
+source-wordcount: '712'
+ht-degree: 9%
 ---
-# 環境
+# 環境 {#environments}
 
-組織您的網站和生產前環境，適用於簡易管理和分開的報表。
+>[!BEGINSHADEBOX]
 
-主機會整合至環境以便輕鬆管理。 例如，您可能有許多主機聚集在兩個或三個環境中。 預設環境包括[!UICONTROL 生產]、[!UICONTROL 測試]和[!UICONTROL 開發]。 您可以新增環境並重新命名環境 (如需要)。
+**在此頁面上：**&#x200B;瞭解如何新增、重新命名和刪除環境、設定報告的預設環境，以及依環境篩選Recommendations集合和排除專案。
 
-一個環境（預設環境）已預先命名為[!UICONTROL 生產]。 即使重新命名此預設環境，亦無法刪除此環境。 [!DNL Target] 假設這是您提供最終批准活動與測試的地方。
+>[!ENDSHADEBOX]
 
-從新網站或網域收到[!DNL Target]要求時，這些新網域一律會出現在[!UICONTROL 生產]環境中。 [!UICONTROL 生產]環境無法變更其設定，因此可保證未知或新網站只會看到作用中且準備就緒的內容。 主機管理亦可讓您在啟動活動之前，輕鬆針對測試、預備和開發環境確保新活動和內容的品質。
+組織網站和生產前環境，以方便管理和分隔報表。
+
+主機會整合至環境以便輕鬆管理。 例如，數十部主機可以分組到兩個或三個環境中。 預設環境是&#x200B;**[!UICONTROL 生產]**、**[!UICONTROL 測試]**&#x200B;和&#x200B;**[!UICONTROL 開發]**。 可以新增環境，也可以重新命名現有環境。
+
+一個環境（預設環境）已預先命名為&#x200B;**[!UICONTROL 生產]**。 無法刪除此預設環境，即使已重新命名亦然。 [!DNL Target]假設這是提供最終核准活動與測試的地方。
+
+從新網站或網域收到[!DNL Target]要求時，網域一律會出現在&#x200B;**[!UICONTROL 生產]**&#x200B;環境中。 無法變更&#x200B;**[!UICONTROL 生產]**&#x200B;環境的設定，因此可保證未知或新網站只會看到作用中且準備就緒的內容。 在啟動活動之前，主機管理還可以確保測試、測試和開發環境中新活動和內容的品質。
 
 {{permissions-update}}
 
 若要管理環境，請按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 環境]**。
 
-## 新增環境 {#section_32097D0993724DF3A202D164D3F18674}
+## 管理環境 {#manage-environments}
 
-1. 從[!UICONTROL 環境]清單，按一下&#x200B;**[!UICONTROL 新增環境]**。
+>[!NOTE]
+>
+>無法刪除&#x200B;**[!UICONTROL 生產]**&#x200B;環境，但可以重新命名。
+
+新環境群組主機超出預設集&#x200B;**[!UICONTROL 生產]**、**[!UICONTROL 測試]**&#x200B;和&#x200B;**[!UICONTROL 開發]**&#x200B;環境，以便更輕鬆管理和分開的報表。 不再需要環境時，也可以重新命名或刪除環境。
+
+若要新增環境：
+
+1. 從&#x200B;**[!UICONTROL 環境]**&#x200B;清單，按一下&#x200B;**[!UICONTROL 新增環境]**。
+
+   ![](assets/env_create_1.png)
+
 1. 為環境指定描述性名稱。
-1. 為環境指定所需的使用中模式: [!UICONTROL 使用中的活動]或[!UICONTROL 使用中或非使用中的活動]。
 
-   如果您指定[!UICONTROL 使用中和非使用中活動]，則來自此環境的主機也會顯示非使用中活動。
+1. 為環境指定所需的使用中模式: **[!UICONTROL 使用中的活動]**&#x200B;或&#x200B;**[!UICONTROL 使用中或非使用中的活動]**。
+
+   指定&#x200B;**[!UICONTROL 作用中和非作用中活動]**&#x200B;時，來自此環境的主機也會顯示非作用中活動。
+
+   ![](assets/env_create_2.png)
 
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
-## 設定報告的預設環境 {#section_4F8539B07C0C45E886E8525C344D5FB0}
+1. 若要管理您建立的&#x200B;**[!UICONTROL 環境]**，請按一下&#x200B;**[!UICONTROL 編輯]**&#x200B;圖示。
 
-您可以選取想要的環境作為所有活動報表的預設環境。
+   ![](assets/env_create_3.png)
 
-如果您使用[!UICONTROL Production]作為預設值，則所有未知主機會自動新增到此處，而來自該處的報表資料會包含在預設報表檢視中。 反之，建立「全新」環境可確保只包含您的核心網站/網域。
+1. 若要在不再需要某個環境時將其刪除，請按一下&#x200B;**[!UICONTROL 刪除]**&#x200B;圖示。
 
-若要設定報表的預設環境:
+1. 按一下「**[!UICONTROL 刪除]**」以確認刪除。
 
-1. 從[!UICONTROL 環境]清單，按一下星號圖示
+## 設定報告的預設環境 {#default-environment}
+
+您可以選取一個環境作為所有活動報表的預設環境。 當&#x200B;**[!UICONTROL 生產]**&#x200B;為預設值時，所有未知的主機都會自動新增到該處，且來自這些主機的報表資料會包含在預設報表檢視中。 建立「乾淨」的環境可確保只包含核心網站和網域。
+
+若要設定報表的預設環境，請從&#x200B;**[!UICONTROL 環境]**&#x200B;清單中按一下「星號」圖示。
+
+![](assets/env_create_4.png)
 
 >[!NOTE]
 >
 >[!DNL Recommendations]如果主機會切換主機群組， 的使用者必須重建其行為資料庫和產品資料庫。
 >
->如果您在 [!DNL Adobe Experience Platform] 資料流[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=zh-Hant#target){target=_blank}中指定預設環境，此設定會覆寫[!DNL Target]中的設定。
+>在 [!DNL Adobe Experience Platform] 資料流](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}中指定[預設環境時，此設定會覆寫[!DNL Target]中的設定。
 
-## 變更環境的名稱 {#section_9F5F94285F8E495E9CE69810CE94CA08}
-
-1. 從[!UICONTROL 環境]清單中，按一下&#x200B;**[!UICONTROL 編輯]**&#x200B;圖示。
-1. 變更環境名稱。
-1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
-
-## 刪除環境 {#section_737F8869612047868D03FC755B1223D3}
-
-您可以刪除不再需要的環境。
-
-1. 從[!UICONTROL 環境]清單中，按一下&#x200B;**[!UICONTROL 刪除]**&#x200B;圖示。
-1. 按一下「**[!UICONTROL 刪除]**」以確認刪除。
-
->[!NOTE]
->
->您無法刪除[!UICONTROL 生產]環境，但您可以重新命名。
-
-## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="檢視Target Premium包含的內容。"}建議：根據環境（主機群組）篩選集合和排除專案
-
-您可以預覽所選環境 (主機群組) 的建議集合和排除項目。
+## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="檢視Target Premium包含的內容。"}建議：根據環境（主機群組）篩選集合和排除專案 {#recs-environment}
 
 {{premium-note}}
 
-環境可用來將目錄中可用專案區分為不同用途。 例如，您可以將主機群組用於[!UICONTROL 開發]和[!UICONTROL 生產]環境、不同品牌或不同地理位置。 依照預設，「目錄搜尋」、「集合」和「排除項目」中的預覽結果是根據預設主機群組所產生。 (您也可以使用「環境」(Environment)篩選條件，選取不同的主機群組來預覽結果。) 依預設，除非在建立或更新專案時指定環境ID，否則新加入的專案可在所有主機群組中使用。
+您可以為選取的環境（主機群組）預覽Recommendations集合和排除專案的內容。 環境可用來將目錄中可用專案區分為不同用途，例如&#x200B;**[!UICONTROL 開發]**&#x200B;和&#x200B;**[!UICONTROL 生產]**&#x200B;環境、不同品牌或不同地理位置。
+
+依預設，「目錄搜尋」、「集合」和「排除專案」中的預覽結果是根據預設主機群組。 可以使用&#x200B;**[!UICONTROL 環境]**&#x200B;篩選器選取不同的主機群組來預覽結果。 變更選取的環境後，按一下&#x200B;**[!UICONTROL 搜尋]**&#x200B;以更新傳回的結果。
+
+依預設，除非在建立或更新專案時指定環境ID，否則新加入的專案可在所有主機群組中使用。
 
 >[!NOTE]
 >
 >提供的建議取決於要求中指定的主機群組或環境ID。
 
+看不到產品時，請確保使用正確的主機群組。 例如，當建議設定為使用測試環境且主機群組設定為測試時，可能需要在測試環境中重新建立集合，才會顯示產品。 若要查看每個環境中可用的產品，請對每個環境使用「目錄搜尋」。
 
-如果沒有看見您的產品，請確定您使用正確的主機群組。 例如，假設您將建議設定為使用測試環境，並將主機群組設為「測試」，則可能需要在測試環境中重建集合，才會顯示產品。 若要查看每個環境中可用的產品，請對每個環境使用「目錄搜尋」。 您也可以針對所選的環境 (主機群組)，預覽推薦集合和排除項目的內容。
+**[!UICONTROL 環境]**&#x200B;篩選器可從[!DNL Target] UI中的下列位置使用：
 
->[!NOTE]
->在變更選取的環境後，您必須按一下「搜尋」來更新傳回的結果。
-
-[!UICONTROL 環境]篩選器可從Target UI中的下列位置取得：
-
-* 目錄搜尋（[!UICONTROL Recommendations >目錄搜尋]）
-* 建立集合對話方塊（[!UICONTROL Recommendations >集合>新建]）
-* 更新集合對話方塊（[!UICONTROL Recommendations >集合>編輯]）
-* 建立排除專案對話方塊（[!UICONTROL 建議>排除專案>新建]）
-* 更新排除專案對話方塊（[!UICONTROL 建議>排除專案>編輯]）
+* 目錄搜尋（**[!UICONTROL Recommendations]** > **[!UICONTROL 目錄搜尋]**）
+* 建立集合對話方塊（**[!UICONTROL Recommendations]** > **[!UICONTROL 集合]** > **[!UICONTROL 新建]**）
+* 更新集合對話方塊（**[!UICONTROL Recommendations]** > **[!UICONTROL 集合]** > **[!UICONTROL 編輯]**）
+* 建立排除專案對話方塊（**[!UICONTROL 建議]** > **[!UICONTROL 排除專案]** > **[!UICONTROL 新建]**）
+* 更新排除專案對話方塊（**[!UICONTROL 建議]** > **[!UICONTROL 排除專案]** > **[!UICONTROL 編輯]**）
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

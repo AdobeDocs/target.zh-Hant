@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 69%
@@ -64,7 +64,7 @@ ht-degree: 69%
 1. （選用）為對象設定其他規則。
 1. 按一下&#x200B;**[!UICONTROL 「完成」]**。
 
-下圖顯示將目標鎖定於使用AT&amp;T且連線速度為[!UICONTROL 行動]之訪客的受眾。
+下圖顯示將目標鎖定於使用AT&amp;T且連線速度為&#x200B;**[!UICONTROL 行動]**&#x200B;之訪客的受眾。
 
 ![網路目標](assets/target_network.png)
 
@@ -75,6 +75,6 @@ ht-degree: 69%
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

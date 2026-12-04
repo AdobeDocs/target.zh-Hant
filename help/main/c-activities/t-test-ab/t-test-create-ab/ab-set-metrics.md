@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -36,11 +36,11 @@ ht-degree: 24%
 
 >[!ENDSHADEBOX]
 
-在[!DNL Adobe Target] A/B、[!UICONTROL 體驗鎖定目標] (XT)或[!UICONTROL 多變數測試] (MVT)活動中使用量度以判斷造訪是否成功。 如需成功量度的詳細資訊，請參閱[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)。
+在[!DNL Adobe Target] A/B、**[!UICONTROL 體驗鎖定目標]** (XT)或&#x200B;**[!UICONTROL 多變數測試]** (MVT)活動中使用量度以判斷造訪是否成功。 如需成功量度的詳細資訊，請參閱[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)。
 
 >[!NOTE]
 >
->此頁面適用於[!DNL Adobe Target]為報表來源時。 若為其他報表來源，請參閱[[!DNL Adobe Analytics] 作為 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中 [!DNL Target]&#x200B;[&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) and [!DNL Target] 報表的報表來源。
+>此頁面適用於[!DNL Adobe Target]為報表來源時。 若為其他報表來源，請參閱[[!DNL Adobe Analytics] 作為 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中 [!DNL Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) and [[!DNL Target] 報表的報表來源。
 
 ## 設定量度 {#set-a-metric}
 

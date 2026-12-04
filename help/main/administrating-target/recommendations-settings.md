@@ -1,8 +1,8 @@
 ---
 keywords: 建議；實作recommendations；使用者端代碼；驗證Token；垂直產業；篩選不相容模式；預設主機群組；縮圖基底；產生驗證Token；驗證Token；
-description: 瞭解如何設定[!DNL Adobe Target Recommendations]的設定。
-title: 如何設定Recommendations的設定？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+description: 瞭解如何設定Adobe Target Recommendations的設定。
+title: 設定Recommendations的設定
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -26,27 +26,35 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 0%
+source-wordcount: '155'
+ht-degree: 4%
 ---
-# 設定[!DNL Recommendations]的設定
+# 設定[!DNL Recommendations]的設定 {#recommendations-settings}
 
-瞭解如何設定[!DNL Adobe Target Recommendations]的設定。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何開啟[!DNL Recommendations]設定，以及可以為[!DNL Adobe Target Recommendations]設定哪些設定。
+
+>[!ENDSHADEBOX]
+
+[!DNL Recommendations]設定會定義[!DNL Adobe Target Recommendations]使用的預設值，例如使用者端代碼、API的授權權杖及主機群組。
 
 {{permissions-update}}
 
-若要存取[!DNL Recommendations]設定選項，請在[!DNL Adobe Experience Cloud]中開啟[!DNL Target]，然後按一下[!UICONTROL 管理] > [!UICONTROL 建議]。
+若要存取[!DNL Recommendations]設定，請在[!DNL Adobe Experience Cloud]中開啟[!DNL Target]，然後按一下&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 建議]**。
 
-您可以進行下列設定：
+![選取產品設定檔](assets/recommendation.png)
 
-* 指定您的使用者端代碼
-* 產生[!DNL Target] API的授權權杖
-* 指定您的產業或垂直
+可設定下列設定：
+
+* 用戶端代碼
+* [!DNL Target] API的授權權杖
+* 產業或垂直
 * 篩選不相容的條件
-* 指定您的預設主機群組
-* 指定縮圖基底URL
-* 設定自訂屬性金鑰
+* 預設主機群組
+* 縮圖基底URL
+* 自訂屬性索引鍵
 
-如需詳細資訊，請參閱&#x200B;**[!DNL Adobe Target]開發人員指南**&#x200B;中的[計畫和實作建議](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations){target=_blank}。
+如需詳細資訊，請參閱[計畫和實作建議](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}。

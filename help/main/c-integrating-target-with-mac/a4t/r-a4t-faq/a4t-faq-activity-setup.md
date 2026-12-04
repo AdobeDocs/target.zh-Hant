@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,13 +47,13 @@ ht-degree: 9%
 
 請勿對使用A4T報表之不同[工作區](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)中的兩個活動使用相同的活動名稱。
 
-雖然[!DNL Target]為報表來源時支援此功能，但當[!UICONTROL Analytics for Target]為報表來源時，不支援對兩個活動使用相同的活動名稱。
+雖然[!DNL Target]為報表來源時支援此功能，但當&#x200B;**[!UICONTROL Analytics for Target]**&#x200B;為報表來源時，不支援對兩個活動使用相同的活動名稱。
 
 +++
 
 +++ 無法存取目標量度的進階設定
 
-對於使用[!DNL Analytics]作為報告來源(A4T)的活動，目標量度會在每次曝光&#x200B;**設定上使用**&#x200B;[!UICONTROL &#x200B;遞增計數並保留活動中的使用者&#x200B;]&#x200B;**和**。 這些設定是&#x200B;*不可設定的*。
+對於使用[!DNL Analytics]作為報告來源(A4T)的活動，目標量度會在每次曝光&#x200B;]**設定上使用**[!UICONTROL &#x200B;遞增計數並保留活動中的使用者&#x200B;]**和**[!UICONTROL 。 這些設定是&#x200B;*不可設定的*。
 
 如需詳細資訊，請參閱[量度定義 — A4T常見問題集](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)中的「目標量度無法存取進階設定」。
 
@@ -102,7 +102,7 @@ ht-degree: 9%
 
 +++ 以區段作為自動分配活動中最佳化目標的二項式Analytics量度
 
-已套用區段的[!DNL Analytics]量度無法用作[!UICONTROL 自動分配]活動中的最佳化目標。 做為因應措施，請定義達成相同目標的自訂事件，並將其作為最佳化目標量度。
+已套用區段的[!DNL Analytics]量度無法用作&#x200B;**[!UICONTROL 自動分配]**&#x200B;活動中的最佳化目標。 做為因應措施，請定義達成相同目標的自訂事件，並將其作為最佳化目標量度。
 
 +++
 
