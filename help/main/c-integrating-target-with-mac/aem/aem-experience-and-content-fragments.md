@@ -76,6 +76,6 @@ ht-degree: 12%
 
 [!DNL Adobe Experience Manager] **[!UICONTROL 體驗片段]**&#x200B;和&#x200B;**[!UICONTROL 內容片段]**&#x200B;表面上看起來可能類似，但每個片段型別在不同使用案例中會扮演主要角色。
 
-如需&#x200B;**[!UICONTROL 體驗片段]**&#x200B;與&#x200B;**[!UICONTROL 內容片段]**&#x200B;如何相似與不同，以及何時及如何使用每個體驗片段，請參閱[瞭解[!UICONTROL 內容片段]與[!UICONTROL 體驗片段]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html){target=_blank}。
+如需&#x200B;**[!UICONTROL 體驗片段]**&#x200B;與&#x200B;**[!UICONTROL 內容片段]**&#x200B;如何相似與不同，以及何時及如何使用每個體驗片段，請參閱[瞭解[!UICONTROL 內容片段]與[!UICONTROL 體驗片段]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=zh-Hant){target=_blank}。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

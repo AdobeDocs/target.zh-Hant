@@ -108,11 +108,11 @@ ht-degree: 17%
 
 ### 用戶端
 
-在使用者端實作中，[!DNL Target]會將與活動相關聯的體驗直接提供給使用者端瀏覽器。 瀏覽器會決定要顯示哪個體驗，然後顯示其內容。 體驗可以使用WYSIWYG編輯器、**[!UICONTROL 視覺化體驗撰寫器]** (VEC)或非視覺化介面&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;來建立。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}。
+在使用者端實作中，[!DNL Target]會將與活動相關聯的體驗直接提供給使用者端瀏覽器。 瀏覽器會決定要顯示哪個體驗，然後顯示其內容。 體驗可以使用WYSIWYG編輯器、**[!UICONTROL 視覺化體驗撰寫器]** (VEC)或非視覺化介面&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;來建立。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant){target=_blank}。
 
 ### 伺服器端
 
-在伺服器端實作中，使用者端裝置會透過伺服器請求體驗，伺服器會將該請求傳送給[!DNL Target]，[!DNL Target]會將回應傳送回伺服器，而伺服器會決定要將哪個體驗傳送給使用者端裝置，以供其呈現。 體驗不需要顯示在瀏覽器中。 它可以透過語音助理或某些其他非視覺體驗或非瀏覽器型裝置，顯示在電子郵件或資訊站中。 因為伺服器位於使用者端與[!DNL Target]之間，所以當需要更多控制和安全性或需要在伺服器上執行複雜的後端程式時，這種型別的實作也是非常理想的選擇。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}。
+在伺服器端實作中，使用者端裝置會透過伺服器請求體驗，伺服器會將該請求傳送給[!DNL Target]，[!DNL Target]會將回應傳送回伺服器，而伺服器會決定要將哪個體驗傳送給使用者端裝置，以供其呈現。 體驗不需要顯示在瀏覽器中。 它可以透過語音助理或某些其他非視覺體驗或非瀏覽器型裝置，顯示在電子郵件或資訊站中。 因為伺服器位於使用者端與[!DNL Target]之間，所以當需要更多控制和安全性或需要在伺服器上執行複雜的後端程式時，這種型別的實作也是非常理想的選擇。 [了解詳情](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}。
 
 ### 混合實施
 

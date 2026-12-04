@@ -92,7 +92,7 @@ ht-degree: 21%
 | [Personalization Insights報表](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) （AT和AP） | AT和AP活動之兩個&#x200B;**[!UICONTROL Personalization Insights]**&#x200B;報表的相關資訊： **[!UICONTROL 自動化區段]**&#x200B;報表和&#x200B;**[!UICONTROL 重要屬性]**&#x200B;報表。 |
 | [**[!UICONTROL 多變數測試]**](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | MVT活動之兩個報表的相關資訊： **[!UICONTROL 體驗效能]**&#x200B;報表和&#x200B;**[!UICONTROL 位置貢獻]**&#x200B;報表。 如需詳細資訊，請參閱[體驗效能報表](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md) (MVT)和[位置貢獻報表](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) (MVT)。 |
 | [[!DNL Adobe Analytics] 作為Adobe Target &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)的報表Source | 使用[!DNL Adobe Analytics]做為[!DNL Target] (A4T)之報表來源的相關資訊。 A4T 可讓您存取 [!DNL Target] 活動的 [!DNL Analytics] 報表。 如需詳細資訊，請參閱 [Analytics for Target (A4T) 報表](/help/main/c-reports/analytics-for-target-a4t-reporting.md)。 |
-| [[!DNL Target] 在 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中報告 | 有關[Adobe Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/customer-journey-analytics){target=_blank}與[!DNL Target]之間整合的資訊，可為您的最佳化程式提供強大的分析與省時的工具。 |
+| [[!DNL Target] 在 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)中報告 | 有關[Adobe Customer Journey Analytics](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics){target=_blank}與[!DNL Target]之間整合的資訊，可為您的最佳化程式提供強大的分析與省時的工具。 |
 
 ## 封鎖來自指定IP位址的報告資料
 

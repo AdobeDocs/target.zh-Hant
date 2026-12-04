@@ -68,18 +68,18 @@ ht-degree: 13%
 
 [!DNL Target]透過[!DNL Experience Platform Web SDK]或at.js與網站整合：
 
-* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}：**&#x200B;此使用者端JavaScript程式庫可讓[!DNL Adobe Experience Cloud]客戶透過[!DNL Experience Platform Edge Network]與各種服務互動。 [!DNL Adobe]建議新[!DNL Target]客戶實作[!DNL Experience Platform Web SDK]。
+* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}：**&#x200B;此使用者端JavaScript程式庫可讓[!DNL Adobe Experience Cloud]客戶透過[!DNL Experience Platform Edge Network]與各種服務互動。 [!DNL Adobe]建議新[!DNL Target]客戶實作[!DNL Experience Platform Web SDK]。
 * **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}：**&#x200B;這個[!DNL Target]的實作程式庫可縮短Web實作的頁面載入時間，並為單頁應用程式提供更好的選項。 程式庫經常更新為新功能，因此[!DNL Adobe]建議所有at.js使用者[更新至最新版本](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}。
 
 >[!NOTE]
 >
 >mbox.js資料庫是[!DNL Target]的舊版實作，自2021年3月31日起不再支援。 升級至&#x200B;**[!UICONTROL Experience Platform Web SDK]** （偏好設定）或at.js最新版本。
 
-在網站的每個頁面上參考&#x200B;**[!UICONTROL Experience Platform Web SDK]**&#x200B;或at.js，例如在全域標頭中。 或者，使用Adobe Experience Platform[&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank}中的標籤來實作[!DNL Target]。
+在網站的每個頁面上參考&#x200B;**[!UICONTROL Experience Platform Web SDK]**&#x200B;或at.js，例如在全域標頭中。 或者，使用Adobe Experience Platform[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/home){target=_blank}中的標籤來實作[!DNL Target]。
 
 下列資源包含有關實作[!DNL Experience Platform Web SDK]或at.js的詳細資訊：
 
-* [[!DNL Adobe Experience Platform Web SDK]副檔名](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/sdk/overview.html){target=_blank}
+* [[!DNL Adobe Experience Platform Web SDK]副檔名](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/sdk/overview.html?lang=zh-Hant){target=_blank}
 * [使用 [!DNL Adobe Experience Platform]實作 [!DNL Target] &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
 
 每次訪客請求針對[!DNL Target]最佳化的頁面時，就會傳送即時請求給目標定位系統，以決定要提供的內容。 每次頁面載入時，都會提出並完成此要求，受行銷人員控制的活動和體驗管理。 內容將目標鎖定在個別網站訪客，可最大化回應率、贏取率和收入。 個人化內容可協助確保訪客回應、互動或進行購買。
@@ -172,7 +172,7 @@ The following information helps you understand the counting strategy used for [!
 >
 >[!DNL Target]目前在中國缺少Edge叢集，這會限制該地區中[!DNL Target]個客戶的訪客效能。 防火牆和缺少Edge叢集可能會影響網站體驗，導致轉譯和頁面載入速度緩慢。 行銷人員在使用[!DNL Target]編寫UI時也會遇到延遲。
 
-如有需要，可將[!DNL Target]個Edge叢集加入允許清單。 如需更多資訊，請參閱 [允許列出 Target 邊緣節點](https://experienceleague.adobe.com/en/docs/target-dev/developer/implementation/privacy/allowlist-edges){target=_blank}。
+如有需要，可將[!DNL Target]個Edge叢集加入允許清單。 如需更多資訊，請參閱 [允許列出 Target 邊緣節點](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/implementation/privacy/allowlist-edges){target=_blank}。
 
 ## 受保護的使用者體驗 {#protected-user-experience}
 
@@ -197,7 +197,7 @@ The following information helps you understand the counting strategy used for [!
 
 * **使用rel=&quot;canonical&quot;：**&#x200B;有時A/B測試需要不同的URL才能顯示變數。 在這些情況下，所有變異都應該包含參照原始（控制） URL的rel=&quot;canonical&quot;標籤。 例如，如果[!DNL Adobe]測試其首頁是否有每個變數的不同URL，首頁的下列canonical標籤應放置在每個變數的`<head>`標籤中：
 
-  `<link rel="canonical" href="https://www.adobe.com" />`
+  `<link rel="canonical" href="https://www.adobe.com/tw" />`
 
 * **使用302 （暫時）重新導向：**&#x200B;當測試中的變異頁面使用個別URL時，[!DNL Google]建議使用302重新導向，將流量導向測試變異。 302重新導向會通知搜尋引擎，重新導向是暫時性的，而且只有在測試執行時才有效。
 

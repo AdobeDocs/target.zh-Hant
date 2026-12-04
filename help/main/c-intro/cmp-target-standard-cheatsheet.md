@@ -90,13 +90,13 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]有社群/論壇可讓我尋找關於[!DNL Target]的答案和詳細資訊嗎？
 
-[Target社群論壇](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}會連線[!DNL Target]位從業者。 成員與使用[!DNL Target]來推動個人化和實驗的其他人分享專業知識、提出問題並共同作業。 欣欣向榮的社群有賴於積極的參與，因此貢獻的見解和經驗有助於其他人獲得成功。
+[Target社群論壇](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hant){target=_blank}會連線[!DNL Target]位從業者。 成員與使用[!DNL Target]來推動個人化和實驗的其他人分享專業知識、提出問題並共同作業。 欣欣向榮的社群有賴於積極的參與，因此貢獻的見解和經驗有助於其他人獲得成功。
 
 +++
 
 +++ [!DNL Target]支援哪些瀏覽器？
 
-[支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank}矩陣包含更多詳細資料。 支援有兩個方面： [!DNL Target Standard]和[!DNL Target Premium]介面，以及案頭和裝置上的使用者瀏覽器支援。
+[支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hant){target=_blank}矩陣包含更多詳細資料。 支援有兩個方面： [!DNL Target Standard]和[!DNL Target Premium]介面，以及案頭和裝置上的使用者瀏覽器支援。
 
 [!DNL Target]介面支援[!DNL Safari]。 可在[!DNL Safari]中建立表單式活動，其所有功能均不包括[!DNL Safari]不支援的&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)和&#x200B;**[!UICONTROL Enhanced Experience Composer]** (EEC)。 若要在VEC或EEC中編輯體驗，請使用[!DNL Google Chrome]。
 
@@ -348,7 +348,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 整合的下列方面提供主要功能：
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant)
 * [客群](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -395,7 +395,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 
 +++ 我可以在何處進一步瞭解[!DNL Target] API？
 
-[傳送API、NodeJS SDK和Recommendations API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}提供有關API的詳盡檔案。
+[傳送API、NodeJS SDK和Recommendations API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}提供有關API的詳盡檔案。
 
 +++
 

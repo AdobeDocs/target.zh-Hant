@@ -114,15 +114,15 @@ ht-degree: 35%
 
 下列主題包含有關實作[!DNL Target]的疑難排解資訊。 它們發佈在[!DNL Adobe Target Developer Guide]中。
 
-* [受支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html)
+* [受支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hant)
 * [使用雲端型例項搭配Target](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targeting-using-cloud-based-instances.html)
-* [全域mbox常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html)
+* [全域mbox常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/global-mbox-faq.html?lang=zh-Hant)
 * [at.js常見問題集](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-faq.html)
 * [使用Adobe Experience Cloud Debugger除錯at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html)
 * [at.js 版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html)
-* [適用於行動應用程式的 Target 常見問答](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html)
-* [搜尋引擎最佳化 (SEO) 友善測試](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
-* [內容安全性政策 (CSP)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html)
+* [適用於行動應用程式的 Target 常見問答](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/mobile-faq.html?lang=zh-Hant)
+* [搜尋引擎最佳化 (SEO) 友善測試](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=zh-Hant)
+* [內容安全性政策 (CSP)](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/content-security-policy.html?lang=zh-Hant)
 
 ## 管理
 

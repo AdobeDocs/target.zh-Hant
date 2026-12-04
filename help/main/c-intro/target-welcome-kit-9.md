@@ -58,7 +58,7 @@ ht-degree: 15%
 
 ## 培訓與實施
 
-* **Adobe Target教學課程：**&#x200B;瞭解基本知識或精進現有技能。 如需詳細資訊，請參閱[Adobe Target教學課程頁面](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html)。
+* **Adobe Target教學課程：**&#x200B;瞭解基本知識或精進現有技能。 如需詳細資訊，請參閱[Adobe Target教學課程頁面](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=zh-Hant)。
 * **Adobe Target隨選培訓：** Adobe提供的各種[!DNL Target]課程。 如需詳細資訊，請參閱[Adobe訓練與教學課程](https://helpx.adobe.com/tw/learning.html?promoid=KAUDK)頁面。
 * **Adobe Target認證：**&#x200B;透過Adobe Target測驗取得Adobe認證專家的地位，並排程測驗或培訓課程。 如需詳細資訊，請參閱[訓練與認證](/help/main/c-intro/training-and-certification.md)。
 * **網路研討會系列：**&#x200B;客戶成功案例中的Adobe Target基礎網路研討會系列會與[!DNL Adobe Target]位使用者一起探討最佳化基本概念。 如需詳細資訊，請參閱[Target基礎網路研討會系列](/help/main/cmp-resources-and-contact-information.md#concept_11902FAC95C64479AABE020557A7EEE4)。
@@ -72,6 +72,6 @@ ht-degree: 15%
 
 * **Adobe Target首頁：** [!DNL Adobe Target]的功能與最新成功案例。 如需詳細資訊，請參閱[Adobe Target](https://www.adobe.com/tw/marketing/target.html)。
 * **Adobe Target部落格：**&#x200B;最新消息、提示和成功案例。 如需詳細資訊，請參閱[目標部落格](https://blog.adobe.com/en/topics/target)。
-* **Experience League：**&#x200B;啟動體驗業務的指南、活動和訓練，以及存取[!DNL Target]社群以尋找答案。 如需詳細資訊，請參閱[Adobe Experience League首頁](https://experienceleague.adobe.com/#home)。
+* **Experience League：**&#x200B;啟動體驗業務的指南、活動和訓練，以及存取[!DNL Target]社群以尋找答案。 如需詳細資訊，請參閱[Adobe Experience League首頁](https://experienceleague.adobe.com/zh-hant#home)。
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

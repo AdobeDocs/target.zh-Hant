@@ -2,7 +2,7 @@
 keywords: 建議；實作recommendations；使用者端代碼；驗證Token；垂直產業；篩選不相容模式；預設主機群組；縮圖基底；產生驗證Token；驗證Token；
 description: 瞭解如何設定Adobe Target Recommendations的設定。
 title: 設定Recommendations的設定
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ ht-degree: 4%
 * 縮圖基底URL
 * 自訂屬性索引鍵
 
-如需詳細資訊，請參閱[計畫和實作建議](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}。
+如需詳細資訊，請參閱[計畫和實作建議](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations){target=_blank}。

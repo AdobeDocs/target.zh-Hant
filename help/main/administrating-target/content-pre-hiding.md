@@ -56,7 +56,7 @@ ht-degree: 0%
 
 1. 如有需要，請更新&#x200B;**[!UICONTROL 預先隱藏逾時]** （以秒為單位）。
 1. 按一下&#x200B;**[!UICONTROL 儲存]**，將忽隱忽現管理設定套用至執行個體。
-1. 按一下&#x200B;**[!UICONTROL 下載]**，然後將檔案新增至頁面`<head>`，使其在[!DNL at.js]或[!DNL Web SDK]之前載入。 如需完整的實作指示，請參閱[預先隱藏SDK的內容](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk)。
+1. 按一下&#x200B;**[!UICONTROL 下載]**，然後將檔案新增至頁面`<head>`，使其在[!DNL at.js]或[!DNL Web SDK]之前載入。 如需完整的實作指示，請參閱[預先隱藏SDK的內容](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/client-side/prehide-sdk)。
 
    ![](assets/content-pre-hiding-2.png)
 

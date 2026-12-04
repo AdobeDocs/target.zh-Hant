@@ -145,7 +145,7 @@ ht-degree: 20%
 |---|---|
 | 可重複使用的對象 | 可以為任何活動選取。 如果變更其中一個對象，則所有用到此對象的活動中皆會變更此對象。 |
 | 自訂群體 | 也稱為行銷活動特定區段。 Target Classic中促銷活動的特定專案。 建立為行銷活動的一部分，且無法在其他行銷活動中重複使用。 |
-| 共用對象 | 可以在[!DNL Adobe Experience Cloud]個解決方案之間共用。 參閲[客群](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hant)以取得範例。 |
+| 共用對象 | 可以在[!DNL Adobe Experience Cloud]個解決方案之間共用。 參閲[客群](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hant&?lang=zh-Hant)以取得範例。 |
 
 若要瞭解訪客設定檔如何追蹤網站訪客的相關資訊，請參閱[訪客設定檔](/help/main/c-target/c-visitor-profile/visitor-profile.md)。
 

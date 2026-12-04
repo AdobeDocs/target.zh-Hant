@@ -2,7 +2,7 @@
 keywords: 新增使用者; 專案; 使用者群組; 屬性; 工作區; 管理屬性; 屬性; at_property; 角色; 權限
 description: 瞭解如何新增使用者至Adobe Target；建立工作區、使用者群組和屬性；更新實作；以及指定角色和許可權。
 title: 設定企業權限
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -83,7 +83,7 @@ ht-degree: 21%
 使用新的&#x200B;**[!UICONTROL 屬性]**&#x200B;功能時，必須在[!DNL Adobe Admin Console for Enterprise]中執行所有使用者管理。 [!DNL Target]中的所有現有使用者將會從[!DNL Target]移轉至[!DNL Admin Console for Enterprise]。
 
 1. [在Admin Console](#access-console)中，按一下頁面頂端的&#x200B;**[!UICONTROL 使用者]**&#x200B;索引標籤> **[!UICONTROL 新增使用者]**&#x200B;以建立新使用者或編輯現有的使用者。
-1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/enterprise/help/users.html)中的指示操作。
+1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/tw/enterprise/help/users.html)中的指示操作。
 
 ## 步驟2：建立工作區（產品設定檔） {#create-workspace}
 
@@ -103,7 +103,7 @@ ht-degree: 21%
 
    * **新工作區（產品設定檔）：**&#x200B;若要開始利用新許可權功能，請在[!DNL Admin Console for Enterprise]內建立新工作區，並將[!DNL Target]屬性指派給工作區。
 
-1. 遵循[建立和管理產品組態](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)中的指示。
+1. 遵循[建立和管理產品組態](https://helpx.adobe.com/tw/enterprise/help/manage-products-and-configurations.html)中的指示。
 
 >[!NOTE]
 >
@@ -111,7 +111,7 @@ ht-degree: 21%
 
 ### 取得工作區ID {#workspace-id}
 
-必須傳遞工作區識別碼，才能在[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}中運用企業許可權。
+必須傳遞工作區識別碼，才能在[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}中運用企業許可權。
 
 1. 在[Adobe Admin Console](https://adminconsole.adobe.com)中，按一下&#x200B;**[!UICONTROL 產品]**&#x200B;標籤，然後按一下左側功能表中的產品以顯示PLC （工作區）清單。
 1. 按一下所需的PLC （工作區），然後在URL中找到「設定檔」ID，如下所示。
@@ -123,7 +123,7 @@ ht-degree: 21%
 您可以建立使用者群組（例如開發人員、分析人員、行銷人員、高階主管等），接著可以在多個Adobe產品和工作區之間指派許可權。 指派新團隊成員跨不同Adobe產品的所有適當許可權，就像將團隊成員新增至特定使用者群組一樣簡單。
 
 1. 在Admin Console中，按一下頁面頂端的&#x200B;**[!UICONTROL 使用者]**&#x200B;索引標籤> **[!UICONTROL 使用者群組]**&#x200B;以建立新使用者群組或編輯現有的群組。
-1. 遵循[管理產品組態的使用者和群組](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)中的指示。
+1. 遵循[管理產品組態的使用者和群組](https://helpx.adobe.com/tw/enterprise/help/manage-products-and-configurations.html)中的指示。
 
 ## 步驟4：建立屬性 {#create-properties}
 
@@ -160,7 +160,7 @@ ht-degree: 21%
 
 1. 以在上一步中取得的實作程式碼更新[!DNL Target]實作。 有數種方式可更新[!DNL Target]實作。 例如，下列方法可以用於網頁:
 
-   * **透過[!DNL Adobe Experience Platform]：**&#x200B;內標籤中的「自訂引數」取得詳細資訊，請參閱[新增Mbox引數](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params)。
+   * **透過[!DNL Adobe Experience Platform]：**&#x200B;內標籤中的「自訂引數」取得詳細資訊，請參閱[新增Mbox引數](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=zh-Hant#add-mbox-params)。
    * **透過targetPageParamsAll()函式：**&#x200B;將下列程式碼放入`<head>`標籤中的at.js參考上方。
 
      ```javascript
@@ -191,7 +191,7 @@ ht-degree: 21%
 
 1. 使用&#x200B;**[!UICONTROL 產品角色]**&#x200B;欄中每個使用者的下拉式清單，Select所需的許可權角色（核准者、編輯者、觀察者或發佈者）。 如需每個角色的描述，請參閱[辭彙與定義](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)。
 
-如需詳細資訊，請參閱[在Admin Console中管理產品許可權和角色](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)。
+如需詳細資訊，請參閱[在Admin Console中管理產品許可權和角色](https://helpx.adobe.com/tw/enterprise/help/manage-permissions-and-roles.html)。
 
 ## 培訓影片 {#training-videos}
 

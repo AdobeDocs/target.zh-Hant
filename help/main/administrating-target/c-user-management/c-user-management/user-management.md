@@ -72,7 +72,7 @@ ht-degree: 19%
 
 [!DNL Target Standard]帳戶的使用者和許可權是在[!DNL Adobe Admin Console]中進行管理。 [!DNL Target] UI列出目前的使用者，但使用者是在Admin Console中新增和管理的。
 
-如需有關管理使用者和許可權的詳細資訊，請參閱[管理產品和設定檔](https://helpx.adobe.com/enterprise/using/manage-products-and-profiles.html)。
+如需有關管理使用者和許可權的詳細資訊，請參閱[管理產品和設定檔](https://helpx.adobe.com/tw/enterprise/using/manage-products-and-profiles.html)。
 
 開始使用[!DNL Adobe Target]時，[!DNL Adobe Experience Cloud]帳戶中會預先填入ID （結尾是Adobe.com）。 這些ID是供[!DNL Adobe]團隊的成員使用，讓他們可以協助處理新帳戶及使用[!DNL Adobe Target]。 若要取得協助，請像平常一樣聯絡Adobe團隊。
 
@@ -102,14 +102,14 @@ ht-degree: 19%
 所有使用者管理都必須在 [!DNL Adobe Admin Console for Enterprise] 中執行。 [!DNL Target]中的所有現有使用者將會從[!DNL Target]移轉至[!DNL Admin Console for Enterprise]。
 
 1. [在Admin Console](#access)中，按一下&#x200B;**[!UICONTROL 使用者]** > **[!UICONTROL 使用者]**&#x200B;以建立新使用者或編輯現有的使用者。
-1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/enterprise/help/users.html)中的指示操作。
+1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/tw/enterprise/help/users.html)中的指示操作。
 
 ## 建立使用者群組 {#user-groups}
 
 可以建立使用者群組（例如開發人員、分析人員、行銷人員、高階主管等），接著可以在多個[!DNL Adobe]產品和工作區之間指派許可權。 指派新團隊成員跨不同[!DNL Adobe]產品的所有適當許可權，就像將團隊成員新增至特定使用者群組一樣簡單。
 
 1. [在Admin Console](#access)中，按一下&#x200B;**[!UICONTROL 使用者]** > **[!UICONTROL 使用者群組]**&#x200B;以建立新使用者群組或編輯現有的群組。
-1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/enterprise/help/users.html)中的指示操作。
+1. 請依照[在Experience Cloud中管理使用者和群組](https://helpx.adobe.com/tw/enterprise/help/users.html)中的指示操作。
 
 ## 指定角色和權限 {#roles-permissions}
 
@@ -135,7 +135,7 @@ ht-degree: 19%
    | **[!UICONTROL 觀察者]** | 可以檢視活動，但無法建立或編輯活動。 |
    | **[!UICONTROL 發行者]** | 類似&#x200B;**[!UICONTROL 觀察者]**&#x200B;角色（可以檢視活動，但不能建立或編輯活動）。 但是，**[!UICONTROL 發佈者]**&#x200B;角色具有啟用活動的額外許可權。 |
 
-如需詳細資訊，請參閱[在Admin Console中管理產品許可權和角色](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)。
+如需詳細資訊，請參閱[在Admin Console中管理產品許可權和角色](https://helpx.adobe.com/tw/enterprise/help/manage-permissions-and-roles.html)。
 
 ## 疑難排解使用者管理 {#troubleshoot-user-management}
 

@@ -44,7 +44,7 @@ ht-degree: 4%
 
 [!DNL Adobe Admin Console]中的系統管理員必須透過邀請管理員加入來將管理員新增為[!DNL Target]中的使用者。 系統管理員也應將其新增到一個或多個特定於角色的產品設定檔（使用者群組）。 這兩項工作都是在[Adobe Admin Console](https://adminconsole.adobe.com)中完成。
 
-如需逐步指南，請參閱Adobe Enterprise檔案中的[瞭解如何管理使用者和產品設定檔](https://helpx.adobe.com/enterprise/using/users.html)。
+如需逐步指南，請參閱Adobe Enterprise檔案中的[瞭解如何管理使用者和產品設定檔](https://helpx.adobe.com/tw/enterprise/using/users.html)。
 
 系統管理員完成這些步驟後，會傳送邀請電子郵件。
 

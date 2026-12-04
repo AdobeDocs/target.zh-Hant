@@ -42,7 +42,7 @@ ht-degree: 9%
 
 >[!ENDSHADEBOX]
 
-開始使用[!DNL Adobe Target]之前，您必須在網站上實作它。 [Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}包含您實作[!DNL Target]之前需要知道的資訊。
+開始使用[!DNL Adobe Target]之前，您必須在網站上實作它。 [Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}包含您實作[!DNL Target]之前需要知道的資訊。
 
 {{permissions-update}}
 
@@ -50,15 +50,15 @@ ht-degree: 9%
 
 | 實施類型 | 提供的資訊 |
 |---|---|
-| [使用者端](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | 使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)的實作。 |
-| [伺服器端](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | 使用Node.js、Java、.NET和Python SDK實作。 |
-| [混合式](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | 使用者端和伺服器端實作的組合實作。 |
-| [推薦](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | [!DNL Recommendations] （一種[Target Premium](/help/main/c-intro/intro.md#premium)產品）的實作。 |
-| [行動應用程式](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | 使用[!DNL Adobe Experience Platform Mobile] SDK的實作。 |
-| [電子郵件](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | 在電子郵件中實作[!DNL Target]。 |
+| [使用者端](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/client-side/overview) | 使用[!DNL Adobe Experience Platform Web SDK]或[!DNL Target Web SDK] (at.js)的實作。 |
+| [伺服器端](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/server-side/server-side-overview) | 使用Node.js、Java、.NET和Python SDK實作。 |
+| [混合式](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/hybrid-overview) | 使用者端和伺服器端實作的組合實作。 |
+| [推薦](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations) | [!DNL Recommendations] （一種[Target Premium](/help/main/c-intro/intro.md#premium)產品）的實作。 |
+| [行動應用程式](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/mobile-apps/overview) | 使用[!DNL Adobe Experience Platform Mobile] SDK的實作。 |
+| [電子郵件](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/implement-email/overview) | 在電子郵件中實作[!DNL Target]。 |
 
-如需詳細資訊，請參閱[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}。 如需可用的API，請參閱[開始使用Adobe Target SDK和API](/help/main/api/api-overview.md#get-started-api)。
+如需詳細資訊，請參閱[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}。 如需可用的API，請參閱[開始使用Adobe Target SDK和API](/help/main/api/api-overview.md#get-started-api)。
 
 >[!NOTE]
 >
->先前包含在此指南的&#x200B;*實作Target*&#x200B;區段（*Adobe Target從業者指南*）中的所有資訊，現在包含在[開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}中。
+>先前包含在此指南的&#x200B;*實作Target*&#x200B;區段（*Adobe Target從業者指南*）中的所有資訊，現在包含在[開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}中。

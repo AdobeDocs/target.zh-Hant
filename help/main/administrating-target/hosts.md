@@ -105,7 +105,7 @@ ht-degree: 6%
 
 >[!IMPORTANT]
 >
->**安全性最佳實務：**&#x200B;使用[!DNL Target]的ubox功能時，此允許清單也會控制[重新導向程式](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}可瀏覽的網域清單。 當ubox屬於實作的一部分時，新增任何需要重新導向的網域。 如果允許清單未指定，[!DNL Adobe]將無法驗證重新導向URL，並防止可能的惡意重新導向。
+>**安全性最佳實務：**&#x200B;使用[!DNL Target]的ubox功能時，此允許清單也會控制[重新導向程式](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=zh-Hant){target=_blank}可瀏覽的網域清單。 當ubox屬於實作的一部分時，新增任何需要重新導向的網域。 如果允許清單未指定，[!DNL Adobe]將無法驗證重新導向URL，並防止可能的惡意重新導向。
 >
 >允許清單的優先順序高於環境。 在使用允許清單功能之前，請清除所有主機，以便只有允許清單允許的主機才會出現在主機清單中。 然後，主機就可以移至所需的環境。
 

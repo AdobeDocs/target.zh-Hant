@@ -2,7 +2,7 @@
 keywords: IP 位址;IP 位址;合格清單;允許清單;防火牆;recs;摘要;伺服器;adobe marketing cloud;推薦
 description: 檢視用於[!DNL Target] Recommendations摘要處理伺服器的IP位址清單，協助您將防火牆設定為允許源自Adobe伺服器的IP位址。
 title: 推薦摘要處理伺服器使用哪些 IP 位址？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: Admin
 level: Intermediate

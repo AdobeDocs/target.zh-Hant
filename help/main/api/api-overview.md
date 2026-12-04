@@ -42,7 +42,7 @@ ht-degree: 5%
 
 >[!ENDSHADEBOX]
 
-[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}包含實施[!DNL Target]及使用SDK和API所需的資訊。 對於實作型別（使用者端、伺服器端、混合、建議、行動應用程式和電子郵件），請參閱[開始實作Target](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)。
+[Adobe Target開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}包含實施[!DNL Target]及使用SDK和API所需的資訊。 對於實作型別（使用者端、伺服器端、混合、建議、行動應用程式和電子郵件），請參閱[開始實作Target](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)。
 
 [!DNL Adobe Target]個API可以根據型別分組：
 
@@ -50,4 +50,4 @@ ht-degree: 5%
 * 報告API
 * 建議API
 
-如需詳細資訊，請參閱[Target API總覽](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}。
+如需詳細資訊，請參閱[Target API總覽](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=zh-Hant){target=_blank}。

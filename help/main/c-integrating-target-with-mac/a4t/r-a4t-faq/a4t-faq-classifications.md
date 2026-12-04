@@ -37,7 +37,7 @@ ht-degree: 7%
 
 ## 下載分類
 
-A4T/TNT字串的分類可從管理工具[分類匯入工具](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)下載。 匯出清單中的變數稱為「TNT」。 下載的資料包含活動、體驗等的易記名稱。
+A4T/TNT字串的分類可從管理工具[分類匯入工具](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=zh-Hant)下載。 匯出清單中的變數稱為「TNT」。 下載的資料包含活動、體驗等的易記名稱。
 
 此查詢檔案對於接收[!DNL Adobe]點按資料流資料摘要的客戶非常有用。 此檔案提供易記名稱給 `post_tnt` 和 `post_tnt_action` 欄。
 
@@ -65,6 +65,6 @@ TNT字串的格式取決於活動型別。
 
 ## 匯入分類檔案
 
-可以使用[瀏覽器匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)或[FTP匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)，經常從UI匯入分類檔案。 也可以透過工程技術服務取得檔案作為查詢表以及點按資料流饋送。
+可以使用[瀏覽器匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=zh-Hant)或[FTP匯入](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=zh-Hant)，經常從UI匯入分類檔案。 也可以透過工程技術服務取得檔案作為查詢表以及點按資料流饋送。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

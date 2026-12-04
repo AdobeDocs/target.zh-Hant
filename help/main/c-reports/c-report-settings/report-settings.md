@@ -154,7 +154,7 @@ ht-degree: 14%
 
    Select用於報表的環境（主機群組）。 如需詳細資訊，請參閱[主機](/help/main/administrating-target/hosts.md#hosts)。
 
-   如果您的組織使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP)將度量資料傳送至[!DNL Target]，則AEP資料流中的環境必須符合您[!DNL Target]報表設定中的環境。
+   如果您的組織使用[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=zh-Hant){target=_blank} (AEP)將度量資料傳送至[!DNL Target]，則AEP資料流中的環境必須符合您[!DNL Target]報表設定中的環境。
 
    +++
 

@@ -65,11 +65,11 @@ ht-degree: 11%
 
 例如，銷售點系統的購買資料可以與訪客資料相關聯。 若要這麼做，請建立包含最多200個離線變數的CSV檔案，然後透過檔案上傳直接上傳至[!DNL Adobe Experience Cloud]，或使用FTP代管檔案並排程定期更新。 一旦客戶屬性位於[!DNL Adobe Experience Cloud]中，就可以對應至[!DNL Experience Cloud]解決方案，例如[!DNL Adobe Analytics]和[!DNL Target]，以便用於分析、測試和個人化。
 
-如需逐步指示，請參閱[自訂屬性](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html??lang=zh-Hant)。
+如需逐步指示，請參閱[自訂屬性](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html?lang=zh-Hant&?lang=zh-Hant)。
 
 **很高興知道：** [!DNL Target]是開放且不可知的平台，可以搭配不同的技術運作，因此CRM或購買的資料可以多種不同的方式新增。 這可讓您選擇最適合組織的方法。
 
-如需詳細資訊，請參閱[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的方法。
+如需詳細資訊，請參閱[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hant){target=_blank}的方法。
 
 +++
 
