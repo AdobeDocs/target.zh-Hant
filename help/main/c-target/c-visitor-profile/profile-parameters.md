@@ -24,57 +24,59 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '2513'
-ht-degree: 87%
+source-wordcount: '2439'
+ht-degree: 53%
 ---
-# 個人資料屬性
+# 個人資料屬性 {#profile-attributes}
 
-[!DNL Adobe Target] 中的個人資料屬性是訪客特有的參數。 這些屬性儲存於訪客的個人資料中，以提供可用於活動中的訪客相關資訊。
+>[!BEGINSHADEBOX]
 
-使用者個人資料包含網頁訪客的人口統計和行為資訊。 此資訊可以包括年齡、性別、購買的產品、上次造訪時間等。 [!DNL Target] 使用此資訊來個人化提供給該訪客的內容。
+**在此頁面上：**&#x200B;瞭解[!DNL Adobe Target]中的訪客特定設定檔屬性、如何建立和偵錯設定檔指令碼，以及指令碼的最佳實務和JavaScript參考。
 
-當訪客瀏覽您的網站或在另一次作業中返回瀏覽時，可以使用個人資料中儲存的個人資料屬性來鎖定內容或記錄資訊，以進行區段篩選。
+>[!ENDSHADEBOX]
 
-若要設定個人資料屬性：
+[!DNL Adobe Target] 中的個人資料屬性是訪客特有的參數。 這些屬性儲存於訪客的設定檔中，以提供可用於活動的訪客相關資訊。
 
-1. 按一下&#x200B;**[!UICONTROL 對象]** > **[!UICONTROL 設定檔指令碼。]**
+使用者個人資料包含網頁訪客的人口統計和行為資訊。 此資訊可以包括年齡、性別、購買的產品、上次造訪時間等。 [!DNL Target]使用此資訊來個人化提供給該訪客的內容。 當訪客瀏覽網站或返回另一個工作階段時，可以使用儲存的設定檔屬性來定位內容，或記錄資訊以進行區段篩選。
 
-   ![「個人資料指令碼」索引標籤](/help/main/c-target/c-visitor-profile/assets/create-script.png)
+## 設定檔屬性型別 {#attribute-types}
 
-1. 按一下&#x200B;**[!UICONTROL 建立指令碼]**。
+可用的個人資料屬性類型如下:
 
-   ![「建立個人資料指令碼」對話框](/help/main/c-target/c-visitor-profile/assets/profile-script.png)
+| 參數類型 | 說明 |
+|--- |--- |
+| mbox | 建立 mbox 時透過頁面程式碼直接傳遞。 請參閱[傳遞引數至全域Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。<P>**注意**：[!DNL Target] 具有每個 mbox 呼叫 50 個獨特個人資料屬性的限制。 如果超過50個設定檔屬性必須傳遞至[!DNL Target]，請使用&#x200B;**[!UICONTROL 設定檔更新API]**&#x200B;方法來傳遞它們。 如需詳細資訊，請參閱[更新設定檔](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}。 |
+| 個人資料 | 直接使用 JavaScript 程式碼片段定義。 這些片段可儲存累積總計 (例如消費者總花費金額)，並在每個 mbox 要求上執行。 請參閱[個人資料指令碼](#profile-scripts)。 |
 
-   可用的個人資料屬性類型如下:
+## 輪廓指令碼 {#profile-scripts}
 
-   | 參數類型 | 說明 |
-   |--- |--- |
-   | mbox | 建立 mbox 時透過頁面程式碼直接傳遞。 請參閱[傳遞引數至全域Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hant){target=_blank}。<P>**注意**：[!DNL Target] 具有每個 mbox 呼叫 50 個獨特個人資料屬性的限制。 如果您必須傳遞超過50個設定檔屬性至[!DNL Target]，請使用&#x200B;**[!UICONTROL 設定檔更新API]**&#x200B;方法來傳遞它們。 如需詳細資訊，請參閱[更新設定檔](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=zh-Hant){target=_blank}。 |
-   | 個人資料 | 直接使用 JavaScript 程式碼片段定義。 這些片段可儲存累積總計 (例如消費者總花費金額)，並在每個 mbox 要求上執行。 請參閱底下的&#x200B;*個人資料指令碼屬性*。 |
-
-## 個人資料指令碼屬性 {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
-
-以相關聯的 JavaScript 程式碼片段定義個人資料指令碼屬性。
-
-您可以使用個人資料指令碼來跨多次造訪擷取訪客屬性。 個人資料指令碼是使用伺服器端 JavaScript 的某個形式定義在 [!DNL Target] 中的程式碼片段。 例如，您可能會使用個人資料指令碼來記錄訪客造訪您網站的頻率，以及該使用者上次造訪的時間。
+以相關聯的 JavaScript 程式碼片段定義個人資料指令碼屬性。 個人資料指令碼會擷取多次造訪間的訪客屬性。 這些是使用伺服器端JavaScript的某個形式定義在[!DNL Target]中的程式碼片段。 例如，個人資料指令碼可擷取訪客造訪網站的頻率，以及該訪客上次造訪的時間。
 
 個人資料指令碼與個人資料參數不同。 個人資料參數會使用 [!DNL Target] 的 mbox 程式碼實作來擷取訪客相關資訊。
 
-## 建立個人資料指令碼 {#section_CB02F8B97CAF407DA84F7591A7504810}
+### 建立設定檔指令碼 {#create}
 
-在[!DNL Target]介面的&#x200B;**[!UICONTROL 對象]**&#x200B;標籤下有設定檔指令碼可供使用。
+建立設定檔指令碼，以JavaScript程式碼片段擷取訪客屬性。 在[!DNL Target]介面的&#x200B;**[!UICONTROL 對象]**&#x200B;標籤下有設定檔指令碼可供使用。
 
-若要新增設定檔指令碼，請按一下&#x200B;**[!UICONTROL 設定檔指令碼]**&#x200B;索引標籤、**[!UICONTROL 建立指令碼]**，然後撰寫您的指令碼。
+1. 按一下&#x200B;**[!UICONTROL 對象]** > **[!UICONTROL 設定檔指令碼]**。
 
-或
+   ![「個人資料指令碼」索引標籤](/help/main/c-target/c-visitor-profile/assets/create-script.png)
 
-若要複製現有的設定檔指令碼，請從&#x200B;**[!UICONTROL 設定檔指令碼]**&#x200B;清單中，按一下所需指令碼的省略符號圖示，然後按一下&#x200B;**[!UICONTROL 複製]**。
+1. 選擇下列其中一個選項：
 
-然後您可以編輯客群以建立類似的客群。
+   * **建立新的設定檔指令碼：**&#x200B;按一下&#x200B;**[!UICONTROL 建立指令碼]**，然後撰寫指令碼。
 
-個人資料指令碼會針對每個位置要求執行個人資料屬性「捕捉器」。 在收到位置要求時，[!DNL Target] 會判斷應該執行哪一個活動，並顯示適合該活動和該體驗的內容。 [!DNL Target] 也會追蹤該活動成功與否，並執行任何相關的個人資料指令碼。 此程序可讓您追蹤有關造訪的資訊，例如訪客的位置、當天時間、訪客已造訪網站的次數、先前是否曾經購買等。 這些資訊會接著新增到該訪客的個人資料中，以便您可以更有效地追蹤訪客在您網站上的活動。
+     ![「建立個人資料指令碼」對話框](/help/main/c-target/c-visitor-profile/assets/profile-script.png)
+
+   * **複製現有的設定檔指令碼：**&#x200B;從&#x200B;**[!UICONTROL 設定檔指令碼]**&#x200B;清單中，按一下所需指令碼的進階功能表，然後按一下&#x200B;**[!UICONTROL 複製]**。 然後，可以編輯復本以建立類似的設定檔指令碼。
+
+     ![「建立個人資料指令碼」對話框](/help/main/c-target/c-visitor-profile/assets/profile-script-2.png)
+
+### 設定檔指令碼如何執行 {#how-scripts-run}
+
+個人資料指令碼會針對每個位置要求執行個人資料屬性「捕捉器」。 在收到位置要求時，[!DNL Target] 會判斷應該執行哪一個活動，並顯示適合該活動和該體驗的內容。 [!DNL Target] 也會追蹤該活動成功與否，並執行任何相關的個人資料指令碼。 此程式可讓您追蹤有關造訪的資訊，例如訪客的位置、當天時間、訪客已造訪網站的次數、訪客之前是否已購買等等。 這些資訊會接著新增至訪客的個人資料中，以便更妥善地追蹤該訪客在網站上的活動。
 
 個人資料指令碼屬性會將 `user.` 標籤插入在屬性名稱前。 例如:
 
@@ -89,27 +91,25 @@ if (mbox.name == 'Track_Interest') {
 請牢記以下資訊：
 
 * 在程式碼中使用 `user.get('parameterName')` 來參照個人資料指令碼屬性 (包括其本身)。
-* 使用 `user.setLocal('variable_name', 'value')` 儲存下次執行此指令碼時可存取的變數 (在下一個 mbox 要求上)。 使用 `user.getLocal('variable_name')` 參考變數。 當您想要參考上次要求的日期與時間時，此程序會非常有用。
+* 使用 `user.setLocal('variable_name', 'value')` 儲存下次執行此指令碼時可存取的變數 (在下一個 mbox 要求上)。 使用 `user.getLocal('variable_name')` 參考變數。 此程式適合用於需要上次請求的日期與時間的情況。
 
-  這些值就像個人資料指令碼一樣持續存在，但您只能在設定它們的指令碼中存取它們。
+  這些值就像個人資料指令碼一樣持續存在，但只能在設定它們的指令碼中存取。
 
-* 參數和值會區分大小寫。 請符合活動或測試期間所收到參數與值的大小寫。
-* 如需更多 JavaScript 語法，請參閱以下「指令碼個人資料參數的 JavaScript 參考資料」一節。
-* 在停用指令碼之後，此參數仍會留在個人資料中。 使用者的個人資料如果已包含用於某活動客群的參數，該使用者將有資格參加該活動。
+* 參數和值會區分大小寫。 請符合活動或測試期間收到的引數和值的大小寫。
+* 如需更多JavaScript語法，請參閱指令碼設定檔引數的[JavaScript參考資料](#javascript-reference)。
+* 在停用指令碼之後，此參數仍會留在個人資料中。 使用者的設定檔中如已包含用于某活動對象的引數，該使用者將有資格參加該活動。
 * 無法刪除活動中正在使用的設定檔指令碼。
 * 不建議將使用某個人資料指令碼結果建立的相依個人資料指令碼用於其他個人資料指令碼。 無法保證個人資料指令碼執行的順序。
 
-## 檢視個人資料指令碼資訊卡 {#section_18EA3B919A8E49BBB09AA9215E1E3F17}
+### 設定檔指令碼資訊卡 {#info-cards}
 
-您可以檢視個人資料指令碼資訊快顯卡，這類似產品建議資訊卡片。 您可以透過設定檔指令碼資訊卡，檢視參考特定設定檔指令碼的活動，及其他實用中繼資料。
+個人資料指令碼資訊快顯示卡片與選件資訊卡片類似，會顯示參照所選個人資料指令碼的活動，以及其他中繼資料。 若要開啟卡片，請按一下清單中所需設定檔指令碼的&#x200B;**[!UICONTROL 資訊]**&#x200B;圖示（**[!UICONTROL 對象]** > **[!UICONTROL 設定檔指令碼]**）。
 
-例如，若要存取下列個人資料指令碼資訊卡，請從清單中按一下所需個人資料指令碼的&#x200B;**[!UICONTROL 資訊]**&#x200B;圖示（**[!UICONTROL 對象]** > **[!UICONTROL 個人資料指令碼]**）。
-
-**[!UICONTROL 指令碼資訊]**&#x200B;索引標籤包含下列資訊：名稱、說明和指令碼。
+**[!UICONTROL 指令碼資訊]**&#x200B;索引標籤包含設定檔指令碼的名稱、描述和指令碼。
 
 ![個人資料指令碼資訊卡](assets/profile_script_info_card.png)
 
-按一下&#x200B;**[!UICONTROL 檢視完整詳細資料]**&#x200B;以檢視參照所選設定檔指令碼的受眾和活動。
+**[!UICONTROL 指令碼使用方式]**&#x200B;索引標籤會顯示參照所選設定檔指令碼的受眾和活動。 按一下&#x200B;**[!UICONTROL 檢視完整詳細資料]**&#x200B;以開啟。
 
 ![「個人資料指令碼資訊卡 > 指令碼使用方式」索引標籤](assets/profile_script_info_card_usage_tab.png)
 
@@ -120,13 +120,11 @@ if (mbox.name == 'Track_Interest') {
 > * 活動處於&#x200B;**[!UICONTROL 草稿]**&#x200B;狀態。
 > * 活動中使用的內容或產品建議會使用指令碼變數 (活動中的內嵌產品建議或產品建議資料庫中的產品建議)。
 
-## Target 在某些情況下會停用個人資料指令碼 {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
+### Target已停用設定檔指令碼 {#disabled}
 
 [!DNL Target] 在某些情況下會自動停用個人資料指令碼，例如指令碼執行太久或有太多指令。
 
-個人資料指令碼停用時，Target UI 中的個人資料指令碼旁邊會出現黃色警示圖示，如下所示:
-
-![profile_script_invalid 圖片](assets/profile_script_invalid.png)
+設定檔指令碼停用時，Target UI中的設定檔指令碼旁邊會顯示黃色警示圖示![profile_script_invalid image](assets/profile_script_invalid.png)，如下圖所示：
 
 暫留時，會出現有關錯誤的詳細資料，如下所示:
 
@@ -134,74 +132,79 @@ if (mbox.name == 'Track_Interest') {
 
 系統停用個人資料指令碼的常見原因包括:
 
-* 參照了未定義的變數。
+* 會參考未定義的變數。
 * 參照了無效的值。 這個錯誤通常起因於沒有適當驗證所參照的 URL 值和使用者輸入的其他資料。
-* 使用了太多 JavaScript 指令。 [!DNL Target] 具有每個指令碼 2,000 個 JavaScript 指令的限制，但無法僅透過手動讀取 JavaScript 來計算此限制。 例如，Rhino 將所有函數呼叫和「新的」呼叫視為 100 個指令。 對任何函數的任何呼叫都會使用 100 個指令。 此外，任何輸入資料的大小，例如 URL 值，皆可能影響指示計數。
-* 請注意下節[最佳做法](/help/main/c-target/c-visitor-profile/profile-parameters.md#section_64AFE5D2B0C8408A912FC2A832B3AAE0)中醒目提示的項目。
+* 使用了太多 JavaScript 指令。 [!DNL Target]具有每個指令碼2,000個JavaScript指令的限制，但無法透過手動讀取JavaScript來計算此限制。 例如，Rhino 將所有函數呼叫和「新的」呼叫視為 100 個指令。 對任何函數的任何呼叫都會使用 100 個指令。 此外，任何輸入資料的大小，例如 URL 值，皆可能影響指示計數。
+* 未遵循[最佳實務](#best)區段中強調的專案。
 
 ## 最佳做法 {#best}
 
-下列準則主要是為了協助您撰寫儘可能不會出錯或失敗的簡化描述檔指令檔，透過撰寫適當失效的程式碼處理指令碼，而無須強迫系統或指令碼暫停。 這些準則是最佳做法的結果，經證明最有執行效率。 您可以套用這些準則並搭配由 Rhino 開發社群所擬的原則與建議。
+下列准則有助於撰寫會正常失敗的簡化設定檔指令碼，以便處理指令碼時不會強制暫停系統指令碼。 這些准則源自經證明有效執行的最佳實務，並與Rhino開發社群的原則和建議一起套用。
 
-* 在使用者指令碼中，將目前指令碼值設為本機變數，將容錯移轉設為空白字串。
+### 撰寫簡單指令碼 {#write-simple}
+
+* 將目前的指令碼值設為使用者指令碼中的本機變數，並將容錯移轉設為空白字串。
 * 透過確保本機變數不是空白字串來進行驗證。
-* 使用字串架構操控函數與規則運算式的比較。
-* 使用限制性 for 迴圈與開放式 for 或 while 迴圈的比較。
-* 請勿超過 1,300 個字元或 50 個迴圈反覆。
-* 請勿超過 2,000 個 JavaScript 指令。 [!DNL Target] 具有每個指令碼 2,000 個 JavaScript 指令的限制，但無法僅透過手動讀取 JavaScript 來計算此限制。 例如，Rhino 將所有函數呼叫和「新的」呼叫視為 100 個指令。 此外，任何輸入資料的大小，例如 URL 值，皆可能影響指示計數。
-* 不僅要注意指令碼效能，還要注意所有指令碼的綜合效能。 [!DNL Adobe] 建議的最佳作法是總共少於 5,000 條指示。 指示數量的計算並不明顯，但重要的是要注意，超過 2,000 條指示的指令碼會自動停用。 作用中個人資料指令碼的數目不應超過 300 個。 每個指令碼都是透過每個 mbox 呼叫來執行。 只有在需要的情況下才執行多個指令碼。
+* 使用字串型操控函式，而非規則運算式。
+* 使用有限制的for回圈，而不是開放式for或while回圈。
+* 讓個人資料指令碼盡量小一點並且盡可能簡單。
+* 避免使用規則運算式或是只使用簡單規則運算式。 即便是簡單運算式也需要許多指示來求值。
 * 在規則運算式中，開頭幾乎永遠都不需要有點星號 (例如：`/.*match/`、`/a|.*b/`)。 規則運算式搜尋會從字串中的所有位置開始 (除非受到 `^` 限制)，因此已假設點星號。 如果此類規則運算式符合長度足夠的輸入資料 (可能至少有數百個字元)，指令碼執行可能會中斷。
-* 如果全部失敗，將指令碼包覆在 try/catch 中。
-* 以下建議可幫助您限制個人資料指令碼的複雜性。 個人資料指令碼可以執行有限數量的指示。
+* 避免使用遞迴。
+* 如果個人資料指令碼變得太複雜，請考慮改用[回應 Token](/help/main/administrating-target/response-tokens.md)。
 
-  最佳做法：
+### 保持在限制內 {#limits}
 
-  * 讓個人資料指令碼盡量小一點並且盡可能簡單。
-  * 避免使用規則運算式或是只使用簡單規則運算式。 即便是簡單運算式也需要許多指示來求值。
-  * 避免使用遞迴。
-  * 個人資料指令碼在新增到 [!DNL Target] 之前應該進行效能測試。 所有個人資料指令碼都會在每個 mbox 要求上執行。 如果個人資料指令碼無法正確執行，執行 mbox 要求需要更長的時間，因而可能影響流量和轉換。
-  * 如果個人資料指令碼變得太複雜，請考慮改用[回應 Token](/help/main/administrating-target/response-tokens.md)。
+個人資料指令碼可以執行有限數量的指示。 指示數量的計算並不明顯，但超過2,000條指示的指令碼會自動停用。
 
-* 如需詳細資訊，請參閱 JS Rhino 引擎文件。
+| 限制 | 值 |
+| --- | --- |
+| 指令碼中的字元 | 請勿超過1,300 |
+| 指令碼中的回圈反複專案 | 請勿超過50 |
+| 每個指令碼的JavaScript指示 | 請勿超過2,000。 請參閱[Target停用的設定檔指令碼](#disabled)，瞭解如何計算指示。 |
+| JavaScript指示總數 | [!DNL Adobe]建議少於5,000個 |
+| 使用中的設定檔指令碼 | 不應超過300 |
 
-## 偵錯個人資料指令碼 {#section_E9F933DE47EC4B4E9AF2463B181CE2DA}
+不僅要注意指令碼的效能，也要注意所有指令碼的組合效能。 每個指令碼都是透過每個mbox呼叫來執行，因此請視需要儘量執行多個指令碼。
 
-以下方法可用於偵錯個人資料指令碼：
+### 測試及處理失敗 {#test-failures}
+
+* 將設定檔指令碼新增到[!DNL Target]之前，先對其進行效能測試。 所有個人資料指令碼都會在每個 mbox 要求上執行。 如果個人資料指令碼無法正確執行，執行 mbox 要求需要更長的時間，因而可能影響流量和轉換。
+* 如果全部失敗，請將指令碼包裝在try/catch中。
+
+如需詳細資訊，請參閱JS Rhino引擎檔案。
+
+## 偵錯個人資料指令碼 {#debug}
 
 >[!NOTE]
 >
 >在個人資料指令碼中使用 [!DNL console.log] 將不會輸出個人資料值，因為個人資料指令碼在伺服器端執行。
 
-* **新增個人資料指令碼作為回應 Token 來偵錯個人資料指令碼：**
+以下方法可用於偵錯個人資料指令碼：
 
-  在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理]**，按一下&#x200B;**[!UICONTROL 回應Token]**，然後啟用您要偵錯的設定檔指令碼。
+* **新增設定檔指令碼作為回應Token：**&#x200B;在[!DNL Target]中，按一下&#x200B;**[!UICONTROL 管理]**，按一下&#x200B;**[!UICONTROL 回應Token]**，然後啟用設定檔指令碼以進行偵錯。
 
-  每當您在有 [!DNL Target] 的網站上載入頁面時，來自 [!DNL Target] 的部分回應將包含給定個人資料指令碼的值，如下所示：
+  只要載入上面有[!DNL Target]的網站頁面，來自[!DNL Target]的部分回應就會包含指定設定檔指令碼的值，如下所示：
 
   ![debug_profile_script_1 圖片](assets/debug_profile_script_1.png)
 
-* **使用 mboxTrace 偵錯工具可偵錯個人資料指令碼。**
+* **使用mboxTrace偵錯工具：**&#x200B;此方法需要授權權杖，此授權權杖可以透過在&#x200B;**[!UICONTROL 偵錯工具]**&#x200B;區段中按一下&#x200B;**[!UICONTROL Target]** > **[!UICONTROL 管理]** > **[!UICONTROL 實作]** > **[!UICONTROL 產生授權權杖]**&#x200B;來產生。
 
-  此方法需要授權權杖，您可以在&#x200B;**[!UICONTROL 偵錯工具]**&#x200B;區段中按一下&#x200B;**[!UICONTROL 目標]** > **[!UICONTROL 管理]** > **[!UICONTROL 實作]** > **[!UICONTROL 產生授權權杖]**&#x200B;即可產生授權權杖。
+  然後，將這兩個引數加入「？」之後的頁面URL： `mboxTrace=window&authorization=YOURTOKEN`。
 
-  然後，將這兩個參數加入頁面 URL 的「?」後面：`mboxTrace=window&authorization=YOURTOKEN`。
-
-  加入這些參數比回應 Token 更能提供資訊，因為您可獲得個人資料執行前和執行後的快照。 這樣也會顯示所有可用的個人資料。
+  新增這些引數比回應Token更能提供資訊，因為前者會顯示設定檔的執行前和執行後的快照。 它也會顯示所有可用的設定檔。
 
   ![debug_profile_script_2 圖片](assets/debug_profile_script_2.png)
 
-## 個人資料指令碼常見問題集 {#section_1389497BB6D84FC38958AE43AAA6E712}
+## 從資料層擷取資料 {#data-layer}
 
-**是否能夠使用個人資料指令碼從資料層中的頁面擷取資訊?**
+個人資料指令碼無法直接讀取頁面，包括位於資料層中的頁面，因為它們是在伺服器端執行。 資料必須透過mbox要求或其他[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的方法傳入。 將資料傳入 [!DNL Target] 後，個人資料指令碼即可讀取資料當作 mbox 參數或個人資料參數。
 
-由於個人資料指令碼於伺服器端執行，因此其無法直接讀取頁面。 資料必須透過mbox要求或其他[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hant){target=_blank}的方法傳入。 將資料傳入 [!DNL Target] 後，個人資料指令碼即可讀取資料當作 mbox 參數或個人資料參數。
+## 指令碼個人資料參數的 JavaScript 參考資料 {#javascript-reference}
 
-## 指令碼個人資料參數的 JavaScript 參考資料
+您需要有基本JavaScript知識，才能有效使用指令碼設定檔引數。 本節可作為此功能的快速參考。
 
-您需要有簡單的Javascript知識，才能有效使用指令碼設定檔
-引數。 本節可做為快速參考資料，只需要幾分鐘，就能讓您提高使用此功能的效率。
-
-您可以在 mbox/個人資料標籤下找到指令碼個人資料參數。 您可以撰寫傳回任何 Javascript 類型 (字串、整數、陣列等) 的 Javascript 程式。
+您可以在 mbox/個人資料標籤下找到指令碼個人資料參數。 JavaScript程式可寫入以傳回任何JavaScript型別（字串、整數、陣列等）。
 
 ### 指令碼個人資料參數範例 {#examples}
 
@@ -265,8 +268,8 @@ else if (mbox.param("adobeQA"))
 | `page.protocol` | 用於頁面的通訊協定 (http 或 https)。 |
 | `page.domain` | 目前的 URL 網域 (第一個正斜線之前的所有內容)。 例如，`http://www.acme.com/categories/men_jeans?color=blue&size=small` 中的 `www.acme.com`。 |
 | `page.query` | 目前頁面的查詢字串。 「?」之後的所有內容。 例如，`http://www.acme.com/categories/mens_jeans?color=blue&size=small` 中的 `blue&size=small`。 |
-| `page.param('<par_name>')` | 由 `<par_name>` 指示之參數的值。 如果您目前的 URL 是 Google 的搜尋頁面，而您已經輸入 `page.param('hl')`，則就 URL `http://www.google.com/search?hl=en& q=what+is+asdf&btnG=Google+Search` 而言會得到「en」。 |
-| `page.referrer` | 上述同一組作業適用於反向連結和登陸 (亦即，referrer.url 將會是反向連結的 URL 位址)。 |
+| `page.param('<par_name>')` | 由 `<par_name>` 指示之參數的值。 例如，對於URL `http://www.google.com/search?hl=en& q=what+is+asdf&btnG=Google+Search`，`page.param('hl')`傳回「en」。 |
+| `page.referrer` | 上述同一組作業適用於反向連結和登陸（例如，referrer.url是反向連結的URL位址）。 |
 | `landing.url`, `landing.protocol`, `landing.query`, 和 `landing.param` | 與頁面的該項目類似，但適用於登陸頁面。<P>若要登陸頁面 URL 如預期般運作，請設定 `context` > `browser` > `host`。 |
 | `mbox.name` | 使用中的 mbox 名稱。 |
 | `mbox.param('<par_name>')` | 根據使用中 mbox 的指定名稱的 mbox 參數。 |
@@ -275,9 +278,9 @@ else if (mbox.param("adobeQA"))
 | `user.categoryAffinity` | 傳回最佳類別的名稱。 |
 | `user.categoryAffinities` | 傳回具有最佳類別的陣列。 |
 | `user.isFirstSession` | 如果這是訪客的第一個工作階段，則傳回true。 |
-| `user.browser` | 傳回 HTTP 標頭中的使用者代理程式。 舉例來說，您可以建立只將目標鎖定於 Safari 使用者的運算式目標: `if (user.browser != null && user.browser.indexOf('Safari') != -1) { return true; }` |
+| `user.browser` | 傳回 HTTP 標頭中的使用者代理程式。 例如，運算式目標只能以Safari使用者為目標： `if (user.browser != null && user.browser.indexOf('Safari') != -1) { return true; }` |
 
-### 常見運算子
+### 常見運算子 {#operators}
 
 所有標準 JavaScript 運算子皆存在且可供使用。 JavaScript 運算子可用於字串和數字 (以及其他資料類型)。 快速簡短說明:
 
@@ -293,9 +296,11 @@ else if (mbox.param("adobeQA"))
 | `\|\|` | 邏輯上，「OR」左側和右側的運算式，只有在其中一側為 true 時，才會是 true (否則為 false)。 |
 | `//` | 檢查來源是否包含目標布林值包含的所有元素（陣列來源、陣列目標）。<br>`//` 會從目標擷取子字串（對應至regexp），然後將其解碼`Array/*String*/ decode(String encoding, String regexp, String target)`。<br>此功能也支援使用常數字串值、分組(`condition1 \|\| condition2) && condition3`)和規則運算式(`/[^a-z]$/.test(landing.referring.url)`)。 |
 
-## 培訓影片：個人資料指令碼 ![教學課程徽章](/help/main/assets/tutorial.png)
+## 訓練影片 {#training-video}
 
-此影片包含使用和建立個人資料指令碼的相關資訊。
++++ 輪廓指令碼
+
+此影片包含使用和建立設定檔指令碼的相關資訊：
 
 * 解釋什麼是個人資料指令碼
 * 解釋個人資料指令碼和個人資料參數有何不同
@@ -303,6 +308,8 @@ else if (mbox.param("adobeQA"))
 * 使用「可用 Token」功能表來存取可用的選項
 * 啟用和停用個人資料指令碼
 
->[!VIDEO](https://video.tv.adobe.com/v/3507916?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

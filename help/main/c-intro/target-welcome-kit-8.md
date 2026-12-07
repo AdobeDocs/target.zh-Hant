@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ ht-degree: 10%
 歡迎套件包括Microsoft PowerPoint中的[執行摘要結果範本](/help/main/assets/executive-summary.zip)。 使用組織的色彩配置和標誌重新命名範本，並使用它來呈現第一次測試或個人化活動的結果。 和Activity Planner一樣，歡迎套件也包含範本作為獨立檔案。 下圖顯示了範本，其中包含要包含在每個區域中的資訊型別範例。
 
 ![執行摘要報告](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

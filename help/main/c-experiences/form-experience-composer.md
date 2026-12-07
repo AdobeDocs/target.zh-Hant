@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ ht-degree: 4%
 
    ![](assets/form_2.png)
 
-1. 按一下&#x200B;**[!UICONTROL 新增對象細分]**，選取一或多個[對象](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然後按一下&#x200B;**[!UICONTROL 完成]**。
+1. 按一下&#x200B;**[!UICONTROL 新增對象細分]**，選取一或多個[對象](/help/main/c-target/target.md#get-started-audiences)，然後按一下&#x200B;**[!UICONTROL 完成]**。
 
-   在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中，完整的對象功能已取代細分。 現有活動的微調已移轉至[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
+   在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中，完整的對象功能已取代細分。 現有活動的微調已移轉至[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)。
 
 ## 將內容新增至位置 {#add-content}
 
@@ -98,7 +98,7 @@ ht-degree: 4%
 
   1. 按一下&#x200B;**[!UICONTROL 「變更影像選件」]**。
   1. Select影像，然後按一下&#x200B;**[!UICONTROL 編輯連結]**。
-  1. 輸入URL或選取網站頁面，然後按一下[更新]。**&#x200B;**
+  1. 輸入URL或選取網站頁面，然後按一下[更新]。****
 
 * **[!UICONTROL 變更體驗片段]**：選取體驗片段。 請參閱[體驗片段](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)。
 * **[!UICONTROL 變更內容片段]**：選取內容片段。 請參閱[內容片段](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)。
@@ -137,7 +137,7 @@ ht-degree: 4%
 
 1. （選擇性，適用於&#x200B;**[!UICONTROL A/B測試]**、**[!UICONTROL Automated Personalization]**&#x200B;和&#x200B;**[!UICONTROL 體驗鎖定目標]**&#x200B;活動）若要在其他位置傳送內容，請按一下&#x200B;**[!UICONTROL 新增位置]**，然後設定位置和內容。
 
-1. 按一下「下一步&#x200B;**&#x200B;**」，然後完成活動型別的其餘步驟：
+1. 按一下「下一步&#x200B;****」，然後完成活動型別的其餘步驟：
 
    * [建立 A/B 測試](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
    * [建立體驗鎖定目標活動](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
@@ -151,6 +151,6 @@ ht-degree: 4%
 * 瞭解何時使用&#x200B;**[!UICONTROL 表單式體驗撰寫器]**，而非&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**。
 * 使用細分來鎖定位置。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507889?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -90,13 +90,13 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]有社群/論壇可讓我尋找關於[!DNL Target]的答案和詳細資訊嗎？
 
-[Target社群論壇](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hant){target=_blank}會連線[!DNL Target]位從業者。 成員與使用[!DNL Target]來推動個人化和實驗的其他人分享專業知識、提出問題並共同作業。 欣欣向榮的社群有賴於積極的參與，因此貢獻的見解和經驗有助於其他人獲得成功。
+[Target社群論壇](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}會連線[!DNL Target]位從業者。 成員與使用[!DNL Target]來推動個人化和實驗的其他人分享專業知識、提出問題並共同作業。 欣欣向榮的社群有賴於積極的參與，因此貢獻的見解和經驗有助於其他人獲得成功。
 
 +++
 
 +++ [!DNL Target]支援哪些瀏覽器？
 
-[支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=zh-Hant){target=_blank}矩陣包含更多詳細資料。 支援有兩個方面： [!DNL Target Standard]和[!DNL Target Premium]介面，以及案頭和裝置上的使用者瀏覽器支援。
+[支援的瀏覽器](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank}矩陣包含更多詳細資料。 支援有兩個方面： [!DNL Target Standard]和[!DNL Target Premium]介面，以及案頭和裝置上的使用者瀏覽器支援。
 
 [!DNL Target]介面支援[!DNL Safari]。 可在[!DNL Safari]中建立表單式活動，其所有功能均不包括[!DNL Safari]不支援的&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)和&#x200B;**[!UICONTROL Enhanced Experience Composer]** (EEC)。 若要在VEC或EEC中編輯體驗，請使用[!DNL Google Chrome]。
 
@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ 我可以將活動排程在固定時間開始和結束嗎?
 
-使用三部分活動工作流程的[!UICONTROL 目標與設定]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步驟中的排程功能，指定開始和結束日期。
+使用三部分活動工作流程的[!UICONTROL 目標與設定]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)步驟中的[排程功能，指定開始和結束日期。
 
 請記得啟動活動，因為只有已上線的活動才遵守指定的排程。 達到結束日期之後，活動會進入&#x200B;**[!UICONTROL 已結束]**&#x200B;狀態。
 
@@ -217,25 +217,25 @@ ht-degree: 23%
 
 +++ 我可以在活動特定的活動中建立對象區段嗎? 不應在對象庫中建立這類對象，因為沒有重複使用的專案。
 
-[僅限於此活動的對象功能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)會定義活動本端的對象。
+[僅限於此活動的對象功能](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)會定義活動本端的對象。
 
 +++
 
 +++ 我如何根據使用者的位置鎖定使用者?
 
-[地理對象](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)會根據位置鎖定使用者。 此頁面也說明此功能的準確度等級。
+[地理對象](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo)會根據位置鎖定使用者。 此頁面也說明此功能的準確度等級。
 
 +++
 
 +++ 我可以根據工作階段中頁面上的部分屬性來鎖定使用者嗎?
 
-最好的方式是使用mbox和[自訂對象](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)來提供合適的體驗。
+最好的方式是使用mbox和[自訂對象](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)來提供合適的體驗。
 
 +++
 
 +++ 我可以根據跨多個造訪的訪客屬性提供體驗嗎? 我可以隨機將流量分割到兩個儲桶嗎?
 
-[個人資料指令碼功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)是個人化體驗的強大方式，雖然它需要編寫程式碼。
+[個人資料指令碼功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)是個人化體驗的強大方式，雖然它需要編寫程式碼。
 
 +++
 
@@ -283,7 +283,7 @@ ht-degree: 23%
 
 +++ 我有多個網域。 一個網域需要啟用增強體驗撰寫器，而其他網域則需要將它停用。 我應該怎麼做?
 
-使用活動層級[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的增強體驗撰寫器選項來覆寫預設設定（**[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**）。
+使用活動層級](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)的[增強體驗撰寫器選項來覆寫預設設定（**[!UICONTROL 管理]** > **[!UICONTROL 視覺化體驗撰寫器]**）。
 
 +++
 
@@ -348,7 +348,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 整合的下列方面提供主要功能：
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=zh-Hant)
+* [客戶屬性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [客群](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -375,7 +375,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 
 +++ 我可以變更評估報表的控制體驗，或變更訪客造訪的計算方法嗎?
 
-使用報表頁面[&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的設定齒輪進行這些變更。 設定說明說明計算方式的差異。
+使用報表頁面](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)上的[設定齒輪進行這些變更。 設定說明說明計算方式的差異。
 
 +++
 
@@ -395,7 +395,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 
 +++ 我可以在何處進一步瞭解[!DNL Target] API？
 
-[傳送API、NodeJS SDK和Recommendations API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=zh-Hant){target=_blank}提供有關API的詳盡檔案。
+[傳送API、NodeJS SDK和Recommendations API檔案](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}提供有關API的詳盡檔案。
 
 +++
 
@@ -403,7 +403,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 
 +++ 我如何知道[!DNL Target]的可用性狀態？
 
-[Adobe系統狀態頁面](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)顯示[!DNL Adobe]產品和[!DNL Experience Cloud]解決方案（包括[!DNL Target]）的狀態。 此頁面可協助判斷問題是否是因為系統更新或例行維護所造成。
+[Adobe系統狀態頁面](/help/main/r-release-notes/system-status-updates.md)顯示[!DNL Adobe]產品和[!DNL Experience Cloud]解決方案（包括[!DNL Target]）的狀態。 此頁面可協助判斷問題是否是因為系統更新或例行維護所造成。
 
 +++
 

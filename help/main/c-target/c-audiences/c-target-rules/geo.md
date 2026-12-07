@@ -21,21 +21,29 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1079'
-ht-degree: 40%
+source-wordcount: '1106'
+ht-degree: 21%
 ---
-# 地理
+# 地理 {#geo}
 
-在[!DNL Adobe Target]中使用受眾，根據使用者的地理位置鎖定使用者。
+>[!BEGINSHADEBOX]
 
-地理位置引數可讓您根據訪客的地理位置來鎖定目標活動和體驗。 您可以根據國家、州/省、城市、郵遞區號、緯度、經度、DMA 或行動電信業者來包含或排除訪客。 此資料會根據訪客的IP位址，與每個[!DNL Target]要求一併傳送。 選取這些參數就像任何定位值一樣。
+**在此頁面上：**&#x200B;瞭解如何根據使用者的地理位置來鎖定受眾中的使用者、地理鎖定目標有多準確，以及如何在設定檔指令碼和權杖中使用地理資訊。
 
-## 使用地理鎖定目標建立對象 {#section_49CBFFAAC8694C4AAD3DE4B2DB7B05DE}
+>[!ENDSHADEBOX]
+
+地理位置引數會根據訪客的地理位置鎖定目標活動和體驗。 可根據訪客的國家/地區、州/省、城市、郵遞區號、緯度、經度、DMA或行動電信業者來包含或排除訪客。 此資料會根據訪客的IP位址，與每個[!DNL Target]要求一併傳送。 這些引數的選取方式與其他鎖定目標值相同。
+
+## 使用地理鎖定目標建立對象 {#create}
+
+根據訪客存取活動的位置，建立對象以包含或排除訪客。
 
 1. 在[!DNL Target]介面中，按一下&#x200B;**[!UICONTROL 對象]** > **[!UICONTROL 建立對象]**。
+
 1. 為對象命名並新增選擇性說明。
+
 1. 將&#x200B;**[!UICONTROL 地理]**&#x200B;拖放至對象產生器窗格。
 
 1. 按一下&#x200B;**[!UICONTROL 「選取」]**，然後選取下列其中一個選項:
@@ -49,23 +57,33 @@ ht-degree: 40%
    * **[!UICONTROL DMA]**
    * **[!UICONTROL 行動電信業者]**
 
-   訪客的地理資訊是根據 [!DNL Target] 位置請求 (Mbox 請求) 的起始 IP 位置來判定。 IP 對地理位置的解析是在新工作階段的首次呼叫時完成。 也就是說，如果訪客的 IP 位址在造訪期間發生變更，地理資訊仍會根據首次呼叫的 IP 位址。
-
-   針對&#x200B;**[!UICONTROL 行動電信業者]**，[!DNL Target]會使用IP位址註冊資料（擁有IP位址區塊），以[行動國碼(MCC)和行動網路碼(MNC)](https://www.mcc-mnc.com)來決定適當的行動電信業者。
-
 1. 指定運運算元和適當的值。
+
 1. （選用）為對象設定其他規則。
+
 1. 按一下&#x200B;**[!UICONTROL 「完成」]**。
 
 下圖顯示某個受眾，鎖定從緯度大於44度和經度小於22度之位置存取活動的使用者。
 
 ![target_geo影像](assets/target_geo.png)
 
-## 準確度 {#section_D63D5FFCB49C42F9933AFD0BD7C79DF1}
+### 如何判斷地理資訊 {#geo-determined}
 
-地理鎖定目標的準確度取決於幾項因素。 WiFi 連線比行動電話通訊網路更準確。 當訪客使用行動資料連線時，地理查閱的準確度會受到一些因素的影響，包括位置、提供者與[DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester)的資料關係，以及其他因素。 行動通訊基地台網路連線可能比有線或 WiFi 連線更不準確。 此外，訪客的IP位址可能會對應至訪客的ISP位置，而此位置可能與訪客的實際位置不同。 某些行動地理位置問題可以使用[地理位置API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)來解決。
+訪客的地理資訊是根據[!DNL Target]位置要求（mbox要求）的原始IP位址所決定。 IP 對地理位置的解析是在新工作階段的首次呼叫時完成。 也就是說，如果訪客的IP位址在工作階段期間變更，地理資訊仍會根據首次呼叫的IP位址。
 
-下表顯示 [DigitalEnvoy](https://www.digitalelement.com/solutions/) 針對有線或 WiFi 網際網路連線所提出的 IP 型地理位置資訊的準確度。 DigitalEnvoy 提供的資料是業界最準確的。 全球準確度在國家/地區層級超過 99.9%，在城市層級也能達到 97%。 準確度資訊不適用於行動通訊基地台網路。
+針對&#x200B;**[!UICONTROL 行動電信業者]**，[!DNL Target]會使用IP位址註冊資料（擁有IP位址區塊），使用[行動國碼(MCC)和行動網路碼(MNC)](https://www.mcc-mnc.com)來決定適當的行動電信業者。
+
+## 準確度 {#accuracy}
+
+地理鎖定目標的準確度取決於數個因素：
+
+* WiFi 連線比行動電話通訊網路更準確。 行動通訊基地台網路連線可能比有線或 WiFi 連線更不準確。
+* 當訪客使用行動資料連線時，地理查閱的準確度會受到一些因素的影響，包括位置、提供者與[DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester)的資料關係，以及其他因素。
+* 訪客的IP位址可能會對應至訪客的ISP位置，而此位置可能與訪客的實際位置不同。
+
+某些行動地理位置問題可以使用[地理位置API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)來解決。
+
+下表顯示 [DigitalEnvoy](https://www.digitalelement.com/solutions/) 針對有線或 WiFi 網際網路連線所提出的 IP 型地理位置資訊的準確度。 全球正確率在國家層級超過99.9%，在城市層級高達97%。 準確度資訊不適用於行動通訊基地台網路。
 
 | 國家 | 狀態 | 城市 | 地區 |
 |--- |--- |--- |--- |
@@ -80,51 +98,34 @@ ht-degree: 40%
 | 日本 | 99.99% | 約 95% | 90% 出頭 |
 | 澳大利亞 | 99.99% | 94% | 91% |
 
-## 在設定檔指令碼中使用地理定位 {#section_92C93138542C4A94997E3F4BE3F5DA28}
+## 在設定檔指令碼和權杖中使用地理資訊 {#profile-scripts-tokens}
 
-您可以在設定檔指令碼中使用地理資訊。
+地理資訊可用於設定檔指令碼，而`profile.geolocation`值可直接用作選件、外掛程式和其他位置中的Token。
 
-例如，使用:
+| 值 | 設定檔指令碼 | 權杖 |
+| --- | --- | --- |
+| 國家 | `profile.geolocation.country` | `${profile.geolocation.country}` |
+| 狀態 | `profile.geolocation.state` | `${profile.geolocation.state}` |
+| 城市 | `profile.geolocation.city` | `${profile.geolocation.city}` |
+| 郵遞區號 | `profile.geolocation.zip` | `${profile.geolocation.zip}` |
+| DMA | `profile.geolocation.dma` | `${profile.geolocation.dma}` |
+| 網域名稱 | `profile.geolocation.domainName` | `${profile.geolocation.domainName}` |
+| ISP名稱 | `profile.geolocation.ispName` | `${profile.geolocation.ispName}` |
+| 連線速度 | `profile.geolocation.connectionSpeed` | `${profile.geolocation.connectionSpeed}` |
+| 行動電信業者 | `profile.geolocation.mobileCarrier` | `${profile.geolocation.mobileCarrier}` |
+| 緯度 | | `${profile.geolocation.latitude}` |
+| 經度 | | `${profile.geolocation.longitude}` |
 
-* `profile.geolocation.country`
-* `profile.geolocation.state`
-* `profile.geolocation.city`
-* `profile.geolocation.zip`
-* `profile.geolocation.dma`
-* `profile.geolocation.domainName`
-* `profile.geolocation.ispName`
-* `profile.geolocation.connectionSpeed`
-* `profile.geolocation.mobileCarrier`
-
-因此，您可以使用以下程式碼來撰寫稱為「來自北美」的目標運算式:
+例如，名為「來自北美」的目標運算式可以使用下列程式碼撰寫：
 
 `return profile.geolocation.country == 'united states' || profile.geolocation.country == 'canada' || profile.geolocation.country == 'mexico';`
 
-## 使用地理定位值做為代號 {#section_E7F7FDF62C3B4934A6565D04B24655F6}
+## 地理定位常見問題集 {#faq}
 
-您可以直接使用`profile.geolocation`值做為選件、外掛程式等中的Token。
+以下是有關地理定位的常見問題。
 
-例如，使用:
++++ 如何指定緯度和經度？
 
-* `${profile.geolocation.country}`
-* `${profile.geolocation.state}`
-* `${profile.geolocation.city}`
-* `${profile.geolocation.zip}`
-* `${profile.geolocation.dma}`
-* `${profile.geolocation.domainName}`
-* `${profile.geolocation.ispName}`
-* `${profile.geolocation.connectionSpeed}`
-* `${profile.geolocation.mobileCarrier}`
-* `${profile.geolocation.latitude}`
-* `${profile.geolocation.longitude}`
-
-## 地理定位常見問題集 {#section_DD308A53AF0F48FA8C81423580561FE7}
-
-以下是有關地理定位的常見問題：
-
-### 如何指定緯度和經度？
-
-+++檢視詳細資料
 * 經緯度的值應為以度為單位的數值。
 * 經緯度的值最多可精確至五位小數。
 * 緯度的值應該介於 -90 和 90 之間。
@@ -132,23 +133,20 @@ ht-degree: 40%
 
 +++
 
-### 行動裝置的地理鎖定目標如何運作？
++++ 行動裝置的地理鎖定目標如何運作？
 
-+++檢視詳細資料
-大部分行動裝置使用者透過WiFi存取內容，這表示[!DNL Target]以IP為基礎的地理鎖定目標與桌上型電腦一樣準確。 透過行動通訊基地台的連線可能較不準確，因為訪客的 IP 位址是以接收訊號的基地台為準。 某些行動地理位置問題可以使用[地理位置API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)來解決。
-
-+++
-
-### 地理功能如何處理來自AOL的訪客？
-
-+++檢視詳細資料
-由於AOL代理其流量的方式，[!DNL Target]只能在國家層級鎖定這些流量。 例如，以法國為目標的促銷活動已成功以法國的AOL使用者為目標。 但以巴黎為目標的促銷活動無法成功鎖定巴黎的AOL使用者。 如果您希望特別定位 AOL 使用者，則您可以將區域欄位設定為「aol」。 事實上，您可以指定兩個定位條件來定位美國的 AOL 使用者國家完全符合「美國」，而地區完全符合「aol」。
+大部分行動裝置使用者透過WiFi存取內容，這表示[!DNL Target]以IP為基礎的地理鎖定目標與桌上型電腦一樣準確。 因為訪客的IP位址是以訊號擷取的立式為基礎，所以以蜂窩立式為基礎的連線可能較不準確。 某些行動地理位置問題可以使用[地理位置API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)來解決。
 
 +++
 
-### 地理鎖定目標提供的位置精度如何？
++++ 地理功能如何處理來自AOL的訪客？
 
-+++檢視詳細資料
+由於AOL代理其流量的方式，[!DNL Target]只能在國家層級鎖定這些流量。 例如，以法國為目標的促銷活動已成功以法國的AOL使用者為目標。 但以巴黎為目標的促銷活動無法成功鎖定巴黎的AOL使用者。 若要特別針對AOL使用者，請將地區欄位設為「aol」。 例如，可指定兩個鎖定目標條件以鎖定美國AOL使用者：國家/地區完全符合「美國」，而地區完全符合「aol」。
+
++++
+
++++ 地理鎖定目標提供的位置精度如何？
+
 * 國家/地區 - 全球
 * 州/省/區域 - 全球
 * 城市 - 全球
@@ -158,44 +156,45 @@ ht-degree: 40%
 
 +++
 
-### 如何以來自不同位置的使用者身分來測試我的活動？
++++ 如何將活動當成訪客來自不同位置來進行測試？
 
-+++檢視詳細資料
-* **at.js 1.*x***：您可以使用不同位置的IP位址來覆寫您的IP位址，並使用`mboxOverride.browserIp url`引數。 例如，如果您的公司位於英國，但您的全球促銷活動目標訪客位在紐西蘭的奧克蘭，則您可以使用這種URL，假設`60.234.0.39`是奧克蘭境內的IP位址：
+* **at.js 1.*x***：使用`mboxOverride.browserIp` URL引數，以其他位置的IP位址覆寫IP位址。 例如，如果公司位於英國，但其全球促銷活動目標訪客位在紐西蘭的奧克蘭，則使用這種URL，假設`60.234.0.39`是奧克蘭的IP位址：
 
   `https://www.mycompany.com?mboxOverride.browserIp=60.234.0.39`
 
-  在測試活動之前清除您的Cookie。
+  在測試活動之前清除Cookie。
 
   >[!NOTE]
   >
   >只有at.js 1.*x*&#x200B;支援`mboxOverride.browserIp`。 at.js 2.*x*&#x200B;不支援此功能。
 
-* **at.js 2.*x***：若要使用at.js 2.*x*覆寫您的IP位址，請安裝瀏覽器擴充功能/外掛程式（例如Chrome或Firefox的X-Forwarded-For標頭）。 此擴充功能可讓您在頁面請求中傳遞x-forwarded-for標頭。
+* **at.js 2.*x***：若要使用at.js 2.*x*覆寫IP位址，請安裝瀏覽器擴充功能/外掛程式（例如Chrome或Firefox的X-Forwarded-For標頭）。 此擴充功能會傳遞頁面請求中的x-forwarded-for標頭。
 
 +++
 
-### 波多黎各和香港等領土如何對應至地理定位結構？
++++ 波多黎各和香港等領土如何對應至地理定位結構？
 
-+++檢視詳細資料
 波多黎各、香港和其他地區視同個別的「國家/地區」值。
 
 +++
 
-### 以地理位置定位功能鎖定活動時，[!DNL Target]是否會擷取（及儲存）如郵遞區號的資訊？
++++ 以地理位置定位功能鎖定活動時，[!DNL Target]是否會擷取（及儲存）如郵遞區號的資訊？
 
-+++檢視詳細資料
 否，[!DNL Target]只會在工作階段期間使用地理資料，然後會捨棄資料。
 
 +++
 
-## 訓練影片：建立對象![教學課程徽章](/help/main/assets/tutorial.png)
+## 訓練影片 {#training-video}
 
-此影片包括關於使用對象類別的資訊。
++++ 建立對象
+
+此影片包含使用對象類別的相關資訊：
 
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}
