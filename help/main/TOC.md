@@ -3,9 +3,9 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + 客群 {#audiences}
   + [開始使用對象](c-target/target.md)
   + 建立客群 {#create-audiences}
-    + [開始建立對象](c-target/c-audiences/audiences.md)
+    + [開始使用對象清單](c-target/c-audiences/audiences.md)
     + [在 Target 中建立客群](c-target/c-audiences/create-audience.md)
     + 客群的類別 {#categories-audiences}
       + [開始使用對象的類別](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [客戶屬性](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [mbox3rdPartyId 的即時輪廓同步](c-target/c-visitor-profile/3rd-party-id.md)
     + [輪廓和變數字彙表](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + 鎖定目標和客群常見問題集 {#faq-audiences}
-    + [鎖定目標和客群常見問題集](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [鎖定目標和客群常見問題集](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + 體驗與產品建議 {#experiences}
   + [開始使用體驗和選件](c-experiences/experiences.md)
   + 可視化體驗撰寫器 (VEC) {#vec}

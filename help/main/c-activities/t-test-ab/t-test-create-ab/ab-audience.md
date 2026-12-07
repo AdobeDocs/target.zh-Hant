@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -72,7 +72,7 @@ ht-degree: 2%
 
    若要建立不在&#x200B;**[!UICONTROL 對象庫]**&#x200B;中的新對象，請按一下&#x200B;**[!UICONTROL 建立對象]**、定義對象，然後按一下&#x200B;**[!UICONTROL 完成]**。
 
-   在[建立對象工作流程](/help/main/c-target/c-audiences/audiences.md)期間，您可以選擇下列選項：
+   在[建立對象工作流程](/help/main/c-target/c-audiences/create-audience.md)期間，您可以選擇下列選項：
 
    * **[!UICONTROL 對象庫]**：建立儲存至&#x200B;**[!UICONTROL 對象庫]**&#x200B;的隨選對象，並可在其他活動中重複使用。
    * **[!UICONTROL 僅此活動]**：建立未儲存至&#x200B;**[!UICONTROL 對象庫]**&#x200B;且僅能用於目前活動的[活動特定對象](/help/main/c-target/creating-activity-only-audience.md)。

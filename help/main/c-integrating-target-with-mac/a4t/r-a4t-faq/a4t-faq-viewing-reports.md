@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 14%
@@ -140,7 +140,7 @@ ht-degree: 14%
 由於下列原因，同一個訪客可在[!DNL Analytics]中的多個體驗中計算：
 
 * [!DNL Target]設定檔已過期，但[!DNL Analytics] Cookie仍然存在。 在此情況下，[!DNL Target]會重新評估使用者，但[!DNL Analytics]會將訪客視為同一個人。
-* 如果訪客使用`mbox3rdPartyId`，當匿名訪客與第三方ID設定檔合併時，[!DNL Target]可能會將訪客安排到不同的體驗，以符合第三方ID。 如需詳細資訊，請參閱 [mbox3rdPartyID 的即時輪廓同步](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732)。
+* 如果訪客使用`mbox3rdPartyId`，當匿名訪客與第三方ID設定檔合併時，[!DNL Target]可能會將訪客安排到不同的體驗，以符合第三方ID。 如需詳細資訊，請參閱 [mbox3rdPartyID 的即時輪廓同步](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing)。
 * [!DNL Analytics]可能會以與[!DNL Target]不同的方式追蹤作為相同訪客的不同裝置，以追蹤這些裝置： [!DNL Target]中設定的協力廠商ID與[!DNL Analytics]中設定的不同。
 
 +++

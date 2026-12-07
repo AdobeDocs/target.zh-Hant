@@ -21,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -60,7 +60,7 @@ ht-degree: 16%
 
    +++ 深入瞭解對象
 
-   客群資料庫包含先前已定義的客群，包括一些隨著 [!DNL Target] 預先建置的共通客群。 您可以從資料庫中選取客群或[建立新客群](/help/main/c-target/c-audiences/audiences.md)。
+   客群資料庫包含先前已定義的客群，包括一些隨著 [!DNL Target] 預先建置的共通客群。 您可以從資料庫中選取客群或[建立新客群](/help/main/c-target/c-audiences/create-audience.md)。
 
    除了選取現有對象，您可以結合多個對象來建立隨選結合的對象而非建立新對象。 如需詳細資訊，請參閱[合併多個客群](/help/main/c-target/combining-multiple-audiences.md)。
 

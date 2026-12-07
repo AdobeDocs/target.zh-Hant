@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1114'
 ht-degree: 10%
@@ -127,7 +127,7 @@ ht-degree: 10%
 
       若要建立結合多個對象的對象，請按一下&#x200B;**[!UICONTROL 結合對象]**。 如需詳細資訊，請參閱[合併多個對象](/help/main/c-target/combining-multiple-audiences.md)。
 
-      若要建立不在&#x200B;**[!UICONTROL 對象庫]**&#x200B;中的新對象，請按一下&#x200B;**[!UICONTROL 建立對象]**。 在[建立對象工作流程](/help/main/c-target/c-audiences/audiences.md)中，選擇下列其中一個選項：
+      若要建立不在&#x200B;**[!UICONTROL 對象庫]**&#x200B;中的新對象，請按一下&#x200B;**[!UICONTROL 建立對象]**。 在[建立對象工作流程](/help/main/c-target/c-audiences/create-audience.md)中，選擇下列其中一個選項：
 
       * **[!UICONTROL 對象庫]**：建立儲存至&#x200B;**[!UICONTROL 對象庫]**&#x200B;的隨選對象，並可在其他活動中重複使用。
       * **[!UICONTROL 僅此活動]**：建立未儲存至&#x200B;**[!UICONTROL 對象庫]**&#x200B;且僅能用於目前活動的[活動特定對象](/help/main/c-target/creating-activity-only-audience.md)。

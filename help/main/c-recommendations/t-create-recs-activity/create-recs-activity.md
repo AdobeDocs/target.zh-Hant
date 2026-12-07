@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 2%
@@ -152,7 +152,7 @@ ht-degree: 2%
 
    流程圖涵蓋活動的對象、體驗和成功量度。 從圖表中，可以進行下列變更：
 
-   * **對象**：所有訪客預設都會看到建議，但可以改為選取現有對象。 除了建立新受眾之外，您也可以建立[僅限於此活動的受眾](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)，或是[可結合多個受眾](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77)，以建立隨選受眾。
+   * **對象**：所有訪客預設都會看到建議，但可以改為選取現有對象。 除了建立新受眾之外，您也可以建立[僅限於此活動的受眾](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)，或是[可結合多個受眾](/help/main/c-target/combining-multiple-audiences.md#combine)，以建立隨選受眾。
    * **條件**：檢視條件，或變更集合（**[!UICONTROL 條件]**&#x200B;標籤旁）。
    * **控制組**：變更看到控制體驗的加入者百分比。 在[!DNL Recommendations]活動中，控制群組會看見沒有任何建議的頁面。
    * **設計**：檢視設計程式碼，或變更或移除設計。

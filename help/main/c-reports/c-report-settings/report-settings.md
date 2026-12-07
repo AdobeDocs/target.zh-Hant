@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 14%
@@ -103,7 +103,7 @@ ht-degree: 14%
 | 1 | **[!UICONTROL 預設集]** | Select是下拉式清單中儲存的預設集。 請參閱[建立和管理預設集](#create-and-manage-presets)。 |
 | 2 | **[!UICONTROL 更多選項]** （![更多選項圖示](/help/main/assets/icons/MoreSmallListVert.svg) ） | 存取&#x200B;**[!UICONTROL 另存新檔]**&#x200B;和&#x200B;**[!UICONTROL 刪除]**&#x200B;選項。 |
 | 3 | **[!UICONTROL 報表量度]** | Select要顯示在圖表中的其他[成功量度](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)或多個量度。 依預設，主要量度是您在建立活動時，在成功量度設定中決定的量度。 如果您變更設定並再次儲存活動，則會更新報告的主要量度。 如需關於選取多個量度的詳細資訊，請參閱[在報表中檢視多個量度](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics)。 |
-| 4 | **[!UICONTROL 客群]** | 變更報表中顯示的對象。 如需詳細資訊，請參閱[客群](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)。 |
+| 4 | **[!UICONTROL 客群]** | 變更報表中顯示的對象。 如需詳細資訊，請參閱[客群](/help/main/c-target/target.md#get-started-audiences)。 |
 | 5 | **[!UICONTROL 預設日期範圍]** | 選擇預設的日期範圍。 檢視[日期範圍](#date-range)。 |
 | 6 | **[!UICONTROL 開始日期]** | 顯示報表目前日期範圍的開始日期。 |
 | 7 | **[!UICONTROL 結束日期]** | 顯示報表目前日期範圍的結束日期。 按一下&#x200B;**[!UICONTROL 行事曆]** （ ![行事曆圖示](/help/main/assets/icons/Calendar.svg) ）圖示，以選取新的&#x200B;**[!UICONTROL 開始]**&#x200B;和&#x200B;**[!UICONTROL 結束]**&#x200B;日期。 |

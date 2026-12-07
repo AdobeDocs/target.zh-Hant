@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ ht-degree: 4%
 
    ![](assets/form_2.png)
 
-1. 按一下&#x200B;**[!UICONTROL 新增對象細分]**，選取一或多個[對象](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)，然後按一下&#x200B;**[!UICONTROL 完成]**。
+1. 按一下&#x200B;**[!UICONTROL 新增對象細分]**，選取一或多個[對象](/help/main/c-target/target.md#get-started-audiences)，然後按一下&#x200B;**[!UICONTROL 完成]**。
 
-   在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中，完整的對象功能已取代細分。 現有活動的微調已移轉至[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)。
+   在&#x200B;**[!UICONTROL 表單式體驗撰寫器]**&#x200B;中，完整的對象功能已取代細分。 現有活動的微調已移轉至[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)。
 
 ## 將內容新增至位置 {#add-content}
 

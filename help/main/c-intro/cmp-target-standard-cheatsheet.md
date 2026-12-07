@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -217,25 +217,25 @@ ht-degree: 23%
 
 +++ 我可以在活動特定的活動中建立對象區段嗎? 不應在對象庫中建立這類對象，因為沒有重複使用的專案。
 
-[僅限於此活動的對象功能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)會定義活動本端的對象。
+[僅限於此活動的對象功能](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)會定義活動本端的對象。
 
 +++
 
 +++ 我如何根據使用者的位置鎖定使用者?
 
-[地理對象](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)會根據位置鎖定使用者。 此頁面也說明此功能的準確度等級。
+[地理對象](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo)會根據位置鎖定使用者。 此頁面也說明此功能的準確度等級。
 
 +++
 
 +++ 我可以根據工作階段中頁面上的部分屬性來鎖定使用者嗎?
 
-最好的方式是使用mbox和[自訂對象](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)來提供合適的體驗。
+最好的方式是使用mbox和[自訂對象](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)來提供合適的體驗。
 
 +++
 
 +++ 我可以根據跨多個造訪的訪客屬性提供體驗嗎? 我可以隨機將流量分割到兩個儲桶嗎?
 
-[個人資料指令碼功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)是個人化體驗的強大方式，雖然它需要編寫程式碼。
+[個人資料指令碼功能](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)是個人化體驗的強大方式，雖然它需要編寫程式碼。
 
 +++
 
@@ -403,7 +403,7 @@ CSS選擇器是大小選擇器。 此區段可用來進行微幅修改，或快�
 
 +++ 我如何知道[!DNL Target]的可用性狀態？
 
-[Adobe系統狀態頁面](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)顯示[!DNL Adobe]產品和[!DNL Experience Cloud]解決方案（包括[!DNL Target]）的狀態。 此頁面可協助判斷問題是否是因為系統更新或例行維護所造成。
+[Adobe系統狀態頁面](/help/main/r-release-notes/system-status-updates.md)顯示[!DNL Adobe]產品和[!DNL Experience Cloud]解決方案（包括[!DNL Target]）的狀態。 此頁面可協助判斷問題是否是因為系統更新或例行維護所造成。
 
 +++
 
