@@ -104,7 +104,7 @@ ISP是一個為使用者提供網際網路存取的機構，通常是繳月費�
 * 建立客群
 * 定義對象類別
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507779?captions=chi_hant)
 
 +++
 

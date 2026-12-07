@@ -151,6 +151,6 @@ ht-degree: 4%
 * 瞭解何時使用&#x200B;**[!UICONTROL 表單式體驗撰寫器]**，而非&#x200B;**[!UICONTROL 視覺化體驗撰寫器]**。
 * 使用細分來鎖定位置。
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507889?captions=chi_hant)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}
