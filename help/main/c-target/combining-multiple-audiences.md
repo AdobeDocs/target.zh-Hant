@@ -75,7 +75,7 @@ ht-degree: 11%
 
 ### 將排除專案新增至規則 {#add-exclusion}
 
-若要將排除專案新增至規則，請按一下[排除]。****
+若要將排除專案新增至規則，請按一下[排除]。**&#x200B;**
 
 ![combine_multiple_audiences3a影像](assets/combine_multiple_audiences3a.png)
 

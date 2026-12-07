@@ -139,7 +139,7 @@ ht-degree: 14%
 
    請考量下列警告：
 
-   * 針對[**[!UICONTROL 自動鎖定目標&#x200B;]**活動](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，沒有選項可選取**[!UICONTROL &#x200B;訪客&#x200B;]**作為計數方法。**[!UICONTROL &#x200B;自動鎖定目標&#x200B;]**是唯一您無法由訪客繪製的活動型別。
+   * 針對[**[!UICONTROL 自動鎖定目標&#x200B;]**&#x200B;活動](/help/main/c-activities/auto-target/auto-target-to-optimize.md)，沒有選項可選取&#x200B;**[!UICONTROL &#x200B;訪客&#x200B;]**&#x200B;作為計數方法。**[!UICONTROL &#x200B;自動鎖定目標&#x200B;]**&#x200B;是唯一您無法由訪客繪製的活動型別。
    * 對於使用[Analytics做為報告來源(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)的活動，您無法累積繪製訪客、造訪次數或曝光數。
 
    +++
@@ -202,7 +202,7 @@ ht-degree: 14%
 考慮以下事項：
 
 * 只有當您在&#x200B;**[!UICONTROL 資料表檢視]**&#x200B;中檢視報告時，才能使用此功能。
-* 此功能無法供以[ Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) 的活動使用。
+* 此功能無法供以[&#x200B; Analytics 作為報表來源 (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) 的活動使用。
 
 ### 位置貢獻 {#section_5832F126AC114AE1ABFFF4D9B904393B}
 

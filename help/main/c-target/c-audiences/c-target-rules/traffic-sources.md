@@ -41,10 +41,10 @@ ht-degree: 12%
 
 1. 按一下&#x200B;**[!UICONTROL Select]**，然後選取下列其中一個選項：
 
-   * 來自Baidu ]**的**[!UICONTROL 
-   * 來自Bing ]**的**[!UICONTROL 
-   * 來自Google ]**的**[!UICONTROL 
-   * 來自Yahoo ]**的**[!UICONTROL 
+   * 來自Baidu **的**
+   * 來自Bing **的**
+   * 來自Google **的**
+   * 來自Yahoo **的**
    * **[!UICONTROL 反向連結登陸頁面： URL]**
    * **[!UICONTROL 反向連結登陸頁面：網域]**
    * **[!UICONTROL 反向連結登陸頁面：查詢]**

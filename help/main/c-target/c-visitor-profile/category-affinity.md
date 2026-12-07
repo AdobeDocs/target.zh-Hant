@@ -53,7 +53,7 @@ ht-degree: 16%
 
 根據產品類別的造訪頻率和造訪間隔，會記錄使用者的類別相關性（如果有的話）。 類別相關性可用於針對活動定位母體。
 
-在設定檔指令碼中使用`user.categoryAffinities[]`可傳回訪客已填入的相似性陣列。 如需詳細資訊，請參閱設定檔屬性](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中物件與方法下的[user.categoryAffinities。
+在設定檔指令碼中使用`user.categoryAffinities[]`可傳回訪客已填入的相似性陣列。 如需詳細資訊，請參閱設定檔屬性[&#128279;](/help/main/c-target/c-visitor-profile/profile-parameters.md#objects)中物件與方法下的user.categoryAffinities。
 
 >[!IMPORTANT]
 >

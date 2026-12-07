@@ -88,7 +88,7 @@ ht-degree: 10%
 
 * **篩選器：**&#x200B;使用&#x200B;**[!UICONTROL 篩選器]**&#x200B;按鈕，依來源篩選清單： [!DNL Adobe Target]、[!DNL Adobe Target Classic]、[!DNL Experience Cloud]和[!DNL Adobe Experience Platform]。
 
-  [!UICONTROL 對象]清單](assets/filters.png)中的![篩選器選項
+  [!UICONTROL 對象]清單![&#128279;](assets/filters.png)中的篩選器選項
 
 * **搜尋：**&#x200B;使用&#x200B;**[!UICONTROL 搜尋對象]**&#x200B;方塊來搜尋清單。 搜尋對象名稱的任何部分，或將特定字串括在引號中。
 * **排序：**&#x200B;按一下欄標題，依對象名稱或上次修改日期來排序清單，然後選取升序或降序。
@@ -121,7 +121,7 @@ ht-degree: 10%
 
 ![活動 > 客群定義](assets/view-details-activity-overview.png)
 
-對象定義卡片會顯示對象的型別、來源和屬性。 按一下[檢視完整詳細資料] ]**檢視參考該對象的其他活動（如果適用）。**[!UICONTROL &#x200B;在活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面上，按一下&#x200B;**[!UICONTROL 對象使用狀況]**。
+對象定義卡片會顯示對象的型別、來源和屬性。 按一下[檢視完整詳細資料] **檢視參考該對象的其他活動（如果適用）。**&#x200B;在活動的&#x200B;**[!UICONTROL 總覽]**&#x200B;頁面上，按一下&#x200B;**[!UICONTROL 對象使用狀況]**。
 
 對象使用資訊有助於避免在編輯對象時意外影響其他活動。 此資訊包括&#x200B;**[!UICONTROL 已上線的活動]**、**[!UICONTROL 非使用中的活動]**、**[!UICONTROL 已封存的活動]**&#x200B;和&#x200B;**[!UICONTROL 正在同步的活動]**。 此功能適用於所有對象（資料庫對象和[僅限於此活動的對象](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)）。
 
