@@ -29,7 +29,7 @@ ht-degree: 11%
 
 >[!ENDSHADEBOX]
 
-自訂引數是[!DNL Adobe Target]中的mbox引數。 任何傳遞至mbox或透過`targetPageParams`函式傳遞的mbox引數，都會顯示在&#x200B;**[!UICONTROL 自訂]**&#x200B;類別中，以用於對象。 如需詳細資訊，請參閱[傳遞引數至全域mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。
+自訂引數是[!DNL Adobe Target]中的mbox引數。 任何傳遞至mbox或透過`targetPageParams`函式傳遞的mbox引數，都會顯示在&#x200B;**[!UICONTROL 自訂]**&#x200B;類別中，以用於對象。 如需詳細資訊，請參閱[傳遞引數至全域mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hant){target=_blank}。
 
 當根據mbox引數建立自訂對象時，`mboxParameter`不再提示`mboxName`。 mbox 名稱現在是可選項目。 此變更可讓您使用多個mbox的引數，或參照尚未記錄在邊緣的引數。
 

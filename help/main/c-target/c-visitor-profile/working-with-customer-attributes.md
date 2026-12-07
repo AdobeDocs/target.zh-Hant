@@ -47,7 +47,7 @@ ht-degree: 14%
 
 ## 客戶屬性的運作方式 {#overview}
 
-[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html)服務是[!DNL Adobe Experience Cloud]的一部分，可提供企業工具來將其客戶資料推送至[!DNL Experience Cloud]平台。
+[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=zh-Hant)服務是[!DNL Adobe Experience Cloud]的一部分，可提供企業工具來將其客戶資料推送至[!DNL Experience Cloud]平台。
 
 上架到 [!DNL Experience Cloud] 的資料可供所有 [!DNL Experience Cloud] 工作流程使用。 [!DNL Target]使用此資料根據屬性來鎖定回頭的客戶。 [!DNL Adobe Analytics]會利用這些屬性，並可將這些屬性用於分析和劃分。
 
@@ -59,7 +59,7 @@ ht-degree: 14%
 
 ### 必要條件和上傳 {#prerequisites-uploads}
 
-* 在使用&#x200B;**[!UICONTROL 客戶屬性]**&#x200B;服務之前，必須滿足某些先決條件需求。 如需詳細資訊，請參閱[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0)。
+* 在使用&#x200B;**[!UICONTROL 客戶屬性]**&#x200B;服務之前，必須滿足某些先決條件需求。 如需詳細資訊，請參閱[客戶屬性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=zh-Hant#section_BD38693AFBF34926BA28E964963B4EA0)。
 * 請注意檔案上傳的限制，如[客戶屬性資料檔案和來源](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)中所述。 最佳做法：
 
   * 上傳單一大型檔案（在指定的[限制內](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=zh-Hant)）。 單一大型檔案比多個較小檔案更適合。
@@ -86,7 +86,7 @@ ht-degree: 14%
 
 ![crm工作流程](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-您可以在[建立客戶屬性來源及上傳資料檔案](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html)中找到完成下列各工作的詳細指示。
+您可以在[建立客戶屬性來源及上傳資料檔案](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=zh-Hant)中找到完成下列各工作的詳細指示。
 
 1. 在[!DNL Experience Cloud]中，按一下功能表圖示（ ![功能表圖示](/help/main/c-target/c-visitor-profile/assets/menu-icon.png) ），然後按一下&#x200B;**[!UICONTROL 客戶屬性]**。
 
@@ -115,7 +115,7 @@ ht-degree: 14%
    資料檔案必須符合檔案上傳要求，且不得超過100 MB。 如果檔案太大，或必須定期上傳資料，則可改為透過FTP上傳檔案。
 
    * **HTTPS：**&#x200B;拖放.csv資料檔案，或按一下&#x200B;**[!UICONTROL 瀏覽]**&#x200B;從檔案系統上傳。
-   * **FTP：**&#x200B;按一下FTP連結以[透過FTP上傳檔案](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html)。 首先，提供Adobe所提供FTP伺服器的密碼。 指定密碼，然後按一下&#x200B;**[!UICONTROL 完成]**。
+   * **FTP：**&#x200B;按一下FTP連結以[透過FTP上傳檔案](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html?lang=zh-Hant)。 首先，提供Adobe所提供FTP伺服器的密碼。 指定密碼，然後按一下&#x200B;**[!UICONTROL 完成]**。
 
    然後將CSV、ZIP或GZIP檔案傳輸至FTP伺服器。 此檔案傳輸成功後，請建立具有相同名稱和`.fin`副檔名的檔案。 將此空白檔案傳輸至伺服器。 這表示傳輸已結束，[!DNL Experience Cloud]開始處理資料檔案。
 
@@ -129,7 +129,7 @@ ht-degree: 14%
 
 1. 設定訂閱及啟動屬性來源。
 
-   按一下&#x200B;**[!UICONTROL 「新增訂閱」]**，然後選取要訂閱這些屬性的解決方案。 [設定訂閱](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html)設定[!DNL Experience Cloud]和解決方案之間的資料流。 啟動屬性來源可讓資料流向訂閱的解決方案。 已上傳的客戶記錄會與來自網站或應用程式的傳入ID訊號相符。 如需適用於此步驟的限制，請參閱[限制](#limits)。
+   按一下&#x200B;**[!UICONTROL 「新增訂閱」]**，然後選取要訂閱這些屬性的解決方案。 [設定訂閱](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html?lang=zh-Hant)設定[!DNL Experience Cloud]和解決方案之間的資料流。 啟動屬性來源可讓資料流向訂閱的解決方案。 已上傳的客戶記錄會與來自網站或應用程式的傳入ID訊號相符。 如需適用於此步驟的限制，請參閱[限制](#limits)。
 
 ### 限制 {#limits}
 
@@ -171,9 +171,9 @@ ht-degree: 14%
 
 ### 使用Experience Cloud ID服務 {#experience-cloud-id}
 
-如果使用Experience Cloud ID服務，客戶ID和驗證狀態必須設定為在定位中使用客戶屬性。 如需詳細資訊，請參閱[客戶ID與驗證狀態](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html)。
+如果使用Experience Cloud ID服務，客戶ID和驗證狀態必須設定為在定位中使用客戶屬性。 如需詳細資訊，請參閱[客戶ID與驗證狀態](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=zh-Hant)。
 
-如需在[!DNL Target]中使用客戶屬性的詳細資訊，請參閱[建立和上傳客戶屬性資料](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html)。
+如需在[!DNL Target]中使用客戶屬性的詳細資訊，請參閱[建立和上傳客戶屬性資料](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hant)。
 
 ## 經常遇到的問題 {#issues}
 

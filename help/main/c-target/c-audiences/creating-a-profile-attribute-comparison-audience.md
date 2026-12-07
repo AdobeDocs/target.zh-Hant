@@ -50,7 +50,7 @@ ht-degree: 25%
 
 對象可定義為購買餐廳傢俱的傾向大於購買客廳傢俱的傾向。 [!DNL Target]然後動態比較特定訪客的餐廳和起居室的傾向分數，以判斷該訪客是否符合此對象的資格。
 
-如需詳細資訊，請參閱[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的方法。
+如需詳細資訊，請參閱[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hant){target=_blank}的方法。
 
 ## 建立輪廓屬性比較客群 {#create}
 

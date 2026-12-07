@@ -41,7 +41,7 @@ ht-degree: 10%
 * [建立活動特定對象](/help/main/c-target/creating-activity-only-audience.md)並鎖定該對象。
 * [結合多個對象](/help/main/c-target/combining-multiple-audiences.md#combine-audiences)以建立隨選對象。
 
-[!DNL Adobe Analytics]所收集的對象資料也可在[!DNL Target]和其他[!DNL Adobe Experience Cloud]應用程式中用於即時鎖定目標和個人化。 如需詳細資訊，請參閱[Experience Cloud對象](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html??lang=zh-Hant)。
+[!DNL Adobe Analytics]所收集的對象資料也可在[!DNL Target]和其他[!DNL Adobe Experience Cloud]應用程式中用於即時鎖定目標和個人化。 如需詳細資訊，請參閱[Experience Cloud對象](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=zh-Hant&?lang=zh-Hant)。
 
 [!DNL Target]中有兩種型別的對象：
 
@@ -69,7 +69,7 @@ ht-degree: 10%
 
   >[!NOTE]
   >
-  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}的所有[!DNL Target]客戶都可使用[!DNL Adobe Experience Platform]來源。 來自[!DNL Adobe Experience Platform]的可用對象可依原樣使用，或[與現有對象](/help/main/c-target/combining-multiple-audiences.md)結合。
+  >使用[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=zh-Hant){target=_blank}的所有[!DNL Target]客戶都可使用[!DNL Adobe Experience Platform]來源。 來自[!DNL Adobe Experience Platform]的可用對象可依原樣使用，或[與現有對象](/help/main/c-target/combining-multiple-audiences.md)結合。
   >
   >使用者在[!DNL Target]中必須具有&#x200B;**[!UICONTROL 核准者]**&#x200B;或以上狀態才能在AEP/RTCDP ([!DNL Real-time Customer Data Platform])中設定[!DNL Target] **[!UICONTROL 目的地]**&#x200B;卡片。
   >

@@ -47,7 +47,7 @@ ht-degree: 53%
 
 | 參數類型 | 說明 |
 |--- |--- |
-| mbox | 建立 mbox 時透過頁面程式碼直接傳遞。 請參閱[傳遞引數至全域Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}。<P>**注意**：[!DNL Target] 具有每個 mbox 呼叫 50 個獨特個人資料屬性的限制。 如果超過50個設定檔屬性必須傳遞至[!DNL Target]，請使用&#x200B;**[!UICONTROL 設定檔更新API]**&#x200B;方法來傳遞它們。 如需詳細資訊，請參閱[更新設定檔](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}。 |
+| mbox | 建立 mbox 時透過頁面程式碼直接傳遞。 請參閱[傳遞引數至全域Mbox](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=zh-Hant){target=_blank}。<P>**注意**：[!DNL Target] 具有每個 mbox 呼叫 50 個獨特個人資料屬性的限制。 如果超過50個設定檔屬性必須傳遞至[!DNL Target]，請使用&#x200B;**[!UICONTROL 設定檔更新API]**&#x200B;方法來傳遞它們。 如需詳細資訊，請參閱[更新設定檔](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=zh-Hant){target=_blank}。 |
 | 個人資料 | 直接使用 JavaScript 程式碼片段定義。 這些片段可儲存累積總計 (例如消費者總花費金額)，並在每個 mbox 要求上執行。 請參閱[個人資料指令碼](#profile-scripts)。 |
 
 ## 輪廓指令碼 {#profile-scripts}
@@ -198,7 +198,7 @@ if (mbox.name == 'Track_Interest') {
 
 ## 從資料層擷取資料 {#data-layer}
 
-個人資料指令碼無法直接讀取頁面，包括位於資料層中的頁面，因為它們是在伺服器端執行。 資料必須透過mbox要求或其他[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}的方法傳入。 將資料傳入 [!DNL Target] 後，個人資料指令碼即可讀取資料當作 mbox 參數或個人資料參數。
+個人資料指令碼無法直接讀取頁面，包括位於資料層中的頁面，因為它們是在伺服器端執行。 資料必須透過mbox要求或其他[將資料傳入Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=zh-Hant){target=_blank}的方法傳入。 將資料傳入 [!DNL Target] 後，個人資料指令碼即可讀取資料當作 mbox 參數或個人資料參數。
 
 ## 指令碼個人資料參數的 JavaScript 參考資料 {#javascript-reference}
 
