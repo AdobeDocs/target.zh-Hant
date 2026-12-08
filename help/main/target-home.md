@@ -80,7 +80,7 @@ ht-degree: 20%
 
 ::::landing-cards-container
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=zh-Hant)
 
 Target 簡介
 
@@ -90,7 +90,7 @@ Target 簡介
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
 
 了解 Target UI
 
@@ -100,7 +100,7 @@ Target 簡介
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/vial.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/vial.svg?lang=zh-Hant)
 
 活動
 
@@ -110,7 +110,7 @@ Target 簡介
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg?lang=zh-Hant)
 
 體驗與產品建議
 
@@ -125,7 +125,7 @@ Target 簡介
 
 ::::landing-cards-container
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/users.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/users.svg?lang=zh-Hant)
 
 客群
 
@@ -135,7 +135,7 @@ Target 簡介
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=zh-Hant)
 
 推薦
 
@@ -150,7 +150,7 @@ Target 簡介
 
 ::::landing-cards-container
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=zh-Hant)
 
 報表
 
@@ -160,7 +160,7 @@ Target 簡介
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg?lang=zh-Hant)
 
 與Experience Cloud整合
 
@@ -175,7 +175,7 @@ Target 簡介
 
 ::::landing-cards-container
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/gear.svg?lang=zh-Hant)
 
 管理 Target
 
@@ -185,17 +185,17 @@ Target 簡介
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=zh-Hant)
 
 Adobe Target開發人員指南
 
 為[!DNL Adobe Target]開發人員提供資源和指南，包括實施[!DNL Target]的API和SDK檔案。
 
-[探索開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}
+[探索開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg?lang=zh-Hant)
 
 疑難排解 Target
 
@@ -205,7 +205,7 @@ Adobe Target開發人員指南
 :::
 
 :::
-![圖示](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+![圖示](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg?lang=zh-Hant)
 
 資源與聯絡資訊
 
@@ -220,4 +220,4 @@ Adobe Target開發人員指南
 
 | Adobe [!DNL Target] 解決方案說明 | [!DNL Adobe Experience Cloud] 資源 |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] 學習與支援](https://helpx.adobe.com/tw/support/target.html)</li><li>[進階版 [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 文件](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target社群論壇]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] 發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html)</li><li>[[!DNL Experience Cloud] 說明首頁](https://helpx.adobe.com/tw/support/experience-cloud.html)</li><li>[[!DNL Adobe] 訓練與教學課程](https://helpx.adobe.com/tw/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] 學習與支援](https://helpx.adobe.com/tw/support/target.html)</li><li>[進階版 [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 文件](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=zh-Hant){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target社群論壇]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hant)</li><li>[[!DNL Experience Cloud] 發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant)</li><li>[[!DNL Experience Cloud] 說明首頁](https://helpx.adobe.com/tw/support/experience-cloud.html)</li><li>[[!DNL Adobe] 訓練與教學課程](https://helpx.adobe.com/tw/learning.html?promoid=KAUDK)</li></ul> |
