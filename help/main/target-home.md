@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: d44b2c82b8bfc1c0467879ba8e7a411f1affdcfd
 workflow-type: tm+mt
-source-wordcount: '728'
-ht-degree: 28%
+source-wordcount: '665'
+ht-degree: 20%
 ---
 # [!DNL Adobe Target]商業從業者指南
 
@@ -38,37 +38,31 @@ ht-degree: 28%
 
 **上次更新日期：2026年6月17日（[檢視變更內容](r-release-notes/doc-change.md) ）**
 
+## 新增功能 {#whats-new}
+
+瞭解[!DNL Adobe Target]產品與檔案的最新增強功能。 如需功能、改良與修正的完整清單，請參閱[發行說明](r-release-notes/release-notes.md)。
+
 >[!BEGINTABS]
 
->[!TAB 新功能]
+>[!TAB Adobe Target中的同事]
 
-**[!DNL Adobe Target]MCP伺服器（公用Beta）**
+如果您的組織可以存取[!DNL Coworker]，**對象**&#x200B;資料庫和&#x200B;**選件**&#x200B;資料庫現在會為每個對象和每個代碼選件提供&#x200B;**詢問同事**&#x200B;功能表。 **活動**&#x200B;清單包含&#x200B;**檢閱我的即時測試**&#x200B;按鈕，以及每個活動的&#x200B;**詢問同事**&#x200B;功能表。
 
-[!DNL Adobe Target]現在提供MCP （模型內容通訊協定）伺服器，直接在任何MCP相容應用程式（包括Claude、Cursor和ChatGPT）中呈現實驗、個人化和報告作業。
-
-[![深入瞭解圖示](/help/main/assets/learn-more.svg)](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)
-
->[!TAB 已更新Target UI]
-
-**輕鬆探索[!DNL Target]**
-
-UI的設計目的是為了清楚且有效率，協助您充分利用[!DNL Target]。 透過詳細文章的直接連結和逐步指示，探索可幫助您快速上手的資源。
-
-[![深入瞭解圖示](/help/main/assets/learn-more.svg)](/help/main/c-intro/understand-the-target-ui.md)
-
-*[!DNL *Targe]t UI更新常見問題**
-
-此常見問題集解決有關新[!DNL Target] UI和&#x200B;**[!UICONTROL Visual Experience Composer]** (VEC)的常見問題，包括導覽變更、功能位置以及暫時性UI版本切換的淘汰。 無論您是行銷人員、開發人員或管理員，本FAQ可協助您順利轉換並充分運用更新後的UI。
-
-[![深入瞭解圖示](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
-
->[!TAB AI同事]
-
-在&#x200B;[!DNL Adobe Experience Platform]&#x200B;**中**&#x200B;與[!DNL Coworker]會面
-
-[!DNL Coworker]是您導覽[!DNL Adobe Experience Cloud]的智慧指南。 [!DNL Target]、[!DNL Coworker]等產品可協助您從介面快速瞭解重要概念和功能。
+如需詳細資訊，請參閱[使用對象清單中的同事](/help/main/c-target/c-audiences/audiences.md#coworker)、[使用代碼選件資料庫中的同事](/help/main/c-experiences/c-manage-content/assets-working.md#coworker)以及[使用活動清單中的同事](/help/main/c-activities/activities.md#coworker)。
 
 [![深入瞭解圖示](/help/main/assets/learn-more.svg)](/help/main/c-intro/coworker-skills.md)
+
+>[!TAB 樣本大小電腦(Beta)]
+
+使用[!DNL Adobe Target]樣本大小計算器來預估流量、持續時間、體驗數量或A/B測試的最小可偵測效果。
+
+[![深入瞭解圖示](/help/main/assets/learn-more.svg)](/help/main/c-activities/sample-size-calculator.md)
+
+>[!TAB AI深入分析(Beta)]
+
+使用&#x200B;**[!UICONTROL 活動總覽]**&#x200B;的&#x200B;**[!UICONTROL AI深入分析]**&#x200B;功能表來檢閱實驗學習、比較處理方式，以及識別最佳化機會。
+
+[![深入瞭解圖示](/help/main/assets/learn-more.svg)](/help/main/c-activities/ai-insights.md)
 
 >[!TAB 目標資源]
 
@@ -80,55 +74,150 @@ UI的設計目的是為了清楚且有效率，協助您充分利用[!DNL Target
 
 >[!ENDTABS]
 
-以下幾節依照目標客群的典型職務進行安排，引導您在本指南中找到實用連結：
+## 依主題探索 {#explore}
 
-- [全部的 Target 使用者](#all)
-- [市場行銷人員](#marketers)
-- [開發人員](#developers)
-- [Target 與 Adobe Experience Cloud 管理員](#admins)
-- [分析人員](#analysts)
-- [品質保證工程師](#qa)
+### 開始使用並建置 {#build}
 
-## 所有 [!DNL Target] 使用者 {#all}
+::::landing-cards-container
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
-市場行銷人員、開發人員、管理員、分析人員及品質保證工程師。
+Target 簡介
 
-- [[!DNL Target] 發行說明](r-release-notes/release-notes.md)：包含最新版本的相關資訊、影響[!DNL Target]之已知問題的相關資訊、本檔案的重要更新清單，以及舊版發行說明的封存。
-- [&#x200B; [!DNL Target]](c-intro/intro.md)簡介：說明[!DNL Target]的核心概念。
-- [瞭解 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md)：協助您熟悉[!DNL Target]，並提供連結，以取得更深入的資訊和逐步指示。
-- [Adobe Target的同事技能](/help/main/c-intro/coworker-skills.md)：在[!DNL Adobe Target]中瞭解探索活動和對象、建立測試、分析績效和疑難排解建議的同事技能。
-- 將[!DNL Target]與[!DNL Adobe Experience Cloud]整合：說明如何將[!DNL Target]與其他[!DNL Experience Cloud]解決方案整合，包括[[!UICONTROL Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)、[[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md)及[[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md)。
-- [[!DNL Adobe Target] 教學課程](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=zh-Hant)：提供教學課程和影片，協助您充份運用[!DNL Target]。
-- [疑難排解 [!DNL Target]](r-troubleshooting-target/troubleshooting-target.md)：提供本指南中疑難排解資訊的連結，包括會對[!DNL Target]中的活動和其他元素造成影響的角色限制和其他限制（優惠方案大小、對象、個人資料、值、引數等）相關資訊。
-- [[!DNL Target] 適用於行動應用程式](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html?lang=zh-Hant){target=_blank}：說明如何使用[!DNL Target]來最佳化行動應用程式及個人化。
-- [資源與聯絡資訊](cmp-resources-and-contact-information.md)：提供其他資源的相關資訊，協助您瞭解 [!DNL Target] 功能，以及在需要協助時如何聯絡 [!DNL Adobe]。
+說明[!DNL Target]的核心概念。
 
-## 市場行銷人員 {#marketers}
+[探索簡介](c-intro/intro.md)
+:::
 
-- [[!UICONTROL 活動]](c-activities/activities.md)：說明如何設定、管理和QA [!DNL Target]活動。
-- [[!UICONTROL 對象]](c-target/target.md)：說明如何決定哪些人可以看到鎖定目標活動中的內容與體驗。
-- [體驗與產品建議](c-experiences/experiences.md)：說明如何指定當訪客滿足活動的客群條件時，要顯示哪些內容。
-- [[!DNL Recommendations]](c-recommendations/recommendations.md)：說明[!DNL Recommendations]活動如何依據先前的使用者活動或其他演演算法，自動顯示可能使客戶感興趣的產品或內容。
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
-## 開發人員 {#developers}
+了解 Target UI
 
-- [[!UICONTROL Adobe Target開發人員指南]](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=zh-Hant){target=_blank}：本指南為[!DNL Adobe Target]名開發人員提供資源和指南，包括實施[!DNL Target]的API和SDK檔案。
+協助您熟悉[!DNL Target]，並提供連結，以取得更深入的資訊和逐步指示。
 
-## [!DNL Target]和[!DNL Adobe Experience Cloud]位管理員 {#admins}
+[瞭解UI](c-intro/understand-the-target-ui.md)
+:::
 
-- [管理員 [!DNL Target]](administrating-target/administrating-target.md)：說明如何新增使用者及設定您的[!DNL Target]帳戶。
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/vial.svg)
 
-## 分析人員 {#analysts}
+活動
 
-- [[!UICONTROL 對象]](c-target/target.md)：說明如何決定哪些人可以看到鎖定目標活動中的內容與體驗。
-- [[!UICONTROL 報表]](c-reports/reports.md)：說明如何解讀活動績效。
+說明如何設定、管理及QA [!DNL Target]活動。
 
-## 品質保證工程師 {#qa}
+[探索活動](c-activities/activities.md)
+:::
 
-- [[!UICONTROL 活動]](c-activities/activities.md)：說明如何設定、管理和QA [!DNL Target]活動。
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
+
+體驗與產品建議
+
+說明如何指定當訪客滿足活動的對象條件時，要顯示哪些內容。
+
+[探索體驗與選件](c-experiences/experiences.md)
+:::
+
+::::
+
+### 個人化和鎖定目標 {#personalize}
+
+::::landing-cards-container
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/users.svg)
+
+客群
+
+說明如何決定哪些人可以看到鎖定目標活動中的內容與體驗。
+
+[探索客群](c-target/target.md)
+:::
+
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+
+推薦
+
+說明[!DNL Recommendations]活動如何依據先前的使用者活動或其他演演算法，自動顯示可能使客戶感興趣的產品或內容。
+
+[探索Recommendations](c-recommendations/recommendations.md)
+:::
+
+::::
+
+### 報告和整合 {#report}
+
+::::landing-cards-container
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+
+報表
+
+說明如何解讀活動績效
+
+[探索報表](c-reports/reports.md)
+:::
+
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+
+與Experience Cloud整合
+
+說明如何將[!DNL Target]與其他[!DNL Experience Cloud]解決方案整合，包括[!UICONTROL Analytics for Target] (A4T)、[!DNL Experience Cloud Audiences]及[!DNL Adobe Campaign]。
+
+[探索Analytics for Target](c-integrating-target-with-mac/a4t/a4t.md)
+:::
+
+::::
+
+### 管理、開發及取得協助 {#admin}
+
+::::landing-cards-container
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+
+管理 Target
+
+說明如何新增使用者及設定您的[!DNL Target]帳戶。
+
+[管理 Target](administrating-target/administrating-target.md)
+:::
+
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+
+Adobe Target開發人員指南
+
+為[!DNL Adobe Target]開發人員提供資源和指南，包括實施[!DNL Target]的API和SDK檔案。
+
+[探索開發人員指南](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}
+:::
+
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+
+疑難排解 Target
+
+提供本指南包含的疑難排解資訊連結，包括會影響[!DNL Target]中活動與其他元素的字元限制與其他限制相關資訊。
+
+[疑難排解 Target](r-troubleshooting-target/troubleshooting-target.md)
+:::
+
+:::
+![圖示](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+
+資源與聯絡資訊
+
+提供其他資源的相關資訊，以協助您瞭解[!DNL Target]功能以及在需要協助時如何聯絡[!DNL Adobe]。
+
+[探索資源](cmp-resources-and-contact-information.md)
+:::
+
+::::
 
 ## 其他資源 {#additional}
 
 | Adobe [!DNL Target] 解決方案說明 | [!DNL Adobe Experience Cloud] 資源 |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] 學習與支援](https://helpx.adobe.com/tw/support/target.html)</li><li>[進階版 [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 文件](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=zh-Hant){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target社群論壇]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=zh-Hant)</li><li>[[!DNL Experience Cloud] 發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant)</li><li>[[!DNL Experience Cloud] 說明首頁](https://helpx.adobe.com/tw/support/experience-cloud.html)</li><li>[[!DNL Adobe] 訓練與教學課程](https://helpx.adobe.com/tw/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] 學習與支援](https://helpx.adobe.com/tw/support/target.html)</li><li>[進階版 [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 文件](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target社群論壇]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] 發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html)</li><li>[[!DNL Experience Cloud] 說明首頁](https://helpx.adobe.com/tw/support/experience-cloud.html)</li><li>[[!DNL Adobe] 訓練與教學課程](https://helpx.adobe.com/tw/learning.html?promoid=KAUDK)</li></ul> |
