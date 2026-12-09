@@ -135,7 +135,7 @@ ht-degree: 34%
 
 >[!CONTEXTUALHELP]
 >id="target_sample_size_variance"
->title="變異數"
+>title="變數"
 >abstract="您量度值的分散程度，而非平均值。 點按率之類的量度 (大多為 0 和 1) 通常具有低變異數，而每位使用者的收入之類的量度則可能具有較高的變異數。 如果您不確定，請保留預設值 1。"
 
 預估依賴Adobe Analytics或Customer Journey Analytics資料之A/B活動的規劃輸入。 它可協助您在啟動活動之前定義實驗大小、預期提升度和測試持續時間。
@@ -165,7 +165,7 @@ ht-degree: 34%
 
    * **[!UICONTROL 變數]**：量度值的分佈方式。 點進率通常具有低變異數，每位使用者的收入可能會高很多。 如果您不確定，請保留預設值 1。
 
-     在[Analytics檔案](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中瞭解如何計算&#x200B;**[!UICONTROL 變數]**
+     在[Analytics檔案](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)中瞭解如何計算&#x200B;**[!UICONTROL 變數]**
 
      ![](assets/calculator-cja-analytics-2.png)
 
