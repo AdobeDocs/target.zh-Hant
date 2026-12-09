@@ -79,7 +79,7 @@ ht-degree: 47%
 
 >[!CONTEXTUALHELP]
 >id="target_sample_size_variance"
->title="變異數"
+>title="變數"
 >abstract="您的量度值的分佈方式 (而非其平均值)。 點按率之類的量度 (大多為 0 和 1) 具有低變異數，而每位使用者的收入之類的量度 (少數高支出者，眾多低支出者) 則可能具有較高的變異數。 如果您不確定，請保留預設值 1。"
 
 >[!CONTEXTUALHELP]

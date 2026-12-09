@@ -116,7 +116,7 @@ ht-degree: 12%
 
 例如，在一個工作階段中檢視類別A接著檢視類別B會導致A：9、B：10。 如果在下一個作業階段中檢視相同的專案，則值會變更為A：20、B：9。
 
-### 設定檔屬性演演算法 {#profile-attribute-algorithms}
+### 輪廓屬性演算法 {#profile-attribute-algorithms}
 
 >[!CONTEXTUALHELP]
 >id="target_recommendations_profile_attribute"
