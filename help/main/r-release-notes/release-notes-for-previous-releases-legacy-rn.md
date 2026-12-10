@@ -3,7 +3,7 @@ keywords: 發行說明；發行前說明；未來的增強功能；未來的修�
 description: 檢視 Adobe Target 舊版版本包含的功能、增強功能與修復清單。
 title: 舊版版本包含哪些功能？
 feature: Release Notes
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 47%
@@ -1829,7 +1829,7 @@ Adobe Target現在包含新的深入分析儀表板，提供貴組織如何將Ta
 
 +++檢視詳細資料
 
-* 已新增新的[!DNL Recommendations]摘要[狀態](/help/main/c-recommendations/c-products/feeds.md#status)： [!UICONTROL 部分匯入失敗]。 (KB-2215)
+* 已新增新的[!DNL Recommendations]摘要[狀態](/help/main/c-recommendations/c-products/feed-statuses.md#status)： [!UICONTROL 部分匯入失敗]。 (KB-2215)
 * 修正當加入具有[!UICONTROL 促銷活動]的[!DNL Recommendations]時，影響活動建立工作流程的問題。 當使用者選取「[!UICONTROL 依屬性促銷]」並新增篩選規則（例如[!UICONTROL 引數比對]）時，儲存並重新編輯活動後未保留選取的規則型別和運算元值。 重新開啟時，篩選規則型別會意外變更，且遺失運算元值。 (TGT-53059)
 * 修正在[!DNL Recommendations] UI中，無論規則的邏輯為何，使用單一規則建立的任何促銷活動都會被錯誤解譯並顯示為「專案清單」促銷活動型別的問題。 (TGT-53063)
 * 修正使用更新的[!UICONTROL 總覽]UI時，包含[!DNL Recommendations]的[!UICONTROL 體驗鎖定目標] (XT)活動缺少「[!UICONTROL 下載建議資料]」按鈕的問題。 (TGT-52730 和 TGT-52756)
@@ -4412,7 +4412,7 @@ target/r_release-notes-2018.xml
  <tbody> 
   <tr> 
    <td colname="col1"> <p>產品建議 </p> </td> 
-   <td colname="col2"> <p> 如果使用者具有「編輯者」權限，該使用者無法編輯參考了線上或排程活動的產品建議。 </p> <p> <p>注意：針對使用 <a href="https://experienceleague.adobe.com/docs/target/using/administer/manage-users/enterprise/property-channel.html?lang=zh-Hant&?lang=zh-Hant" format="html" scope="external">企業使用者權限</a>的 Target Premium 客戶，如果使用者選取「所有工作區」選項，則 Target 會使用使用者在各工作區間的最高權限。 如果最高權限為「編輯者」，則 Target 會限制編輯 (如上所述) </p>. </p> <p>這些限制會套用至所有產品建議，而不僅僅是在 Target 中建立的產品建議。 (TGT-27276) </p> </td> 
+   <td colname="col2"> <p> 如果使用者具有「編輯者」權限，該使用者無法編輯參考了線上或排程活動的產品建議。 </p> <p> <p>注意：針對使用 <a href="https://experienceleague.adobe.com/docs/target/using/administer/manage-users/enterprise/property-channel.html??lang=zh-Hant" format="html" scope="external">企業使用者權限</a>的 Target Premium 客戶，如果使用者選取「所有工作區」選項，則 Target 會使用使用者在各工作區間的最高權限。 如果最高權限為「編輯者」，則 Target 會限制編輯 (如上所述) </p>. </p> <p>這些限制會套用至所有產品建議，而不僅僅是在 Target 中建立的產品建議。 (TGT-27276) </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p>回應 Token </p> </td> 

@@ -4,7 +4,7 @@ description: 檢視 Adobe Target 舊版版本包含的功能、增強功能與�
 title: 2025年舊版版本包含哪些功能？
 feature: Release Notes
 TQID: 'https://experienceleague.adobe.com/cjheajZKokzwCNspfQckh6PHh5ecetdj7vZrrq9IqXw'
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '25402'
 ht-degree: 5%
@@ -701,7 +701,7 @@ ht-degree: 5%
 * 修正在[!UICONTROL 視覺化體驗撰寫器]內對體驗所做的修改無法顯示或在UI中顯示不一致的問題。 (TGT-TGT-53381)
 * 修正更新VEC中，[!UICONTROL 管理內容]區段無法顯示體驗縮圖替代文字的問題。 此問題使得使用者難以識別檔案，尤其是當檔案名稱太長或截斷時。 (TGT-52291)
 * 修正客戶在VEC活動中設定[!UICONTROL 頁面傳送]規則時遇到錯誤驗證錯誤的錯誤。 具體而言，在輸入文字值時，類似「等於任何」和「不等於任何」的運運算元會觸發「運運算元型別的輸入無效」，即使應該支援文字亦然。 (TGT-52629)
-* 修正當使用「選取選件」按鈕選取選件時，更新UI的[!UICONTROL 修改]面板中導致不一致行為的幾個問題。 UI未取代現有的選件，而是新增了一個重複專案，並嘗試與任一選件互動導致主控台錯誤，例如`selectorNotFound`。 此外，有些選件不會顯示「選取選件」按鈕，只會顯示可編輯的屬性。 (TGT-53321)
+* 修正當使用「Select選件」按鈕選取選件時，更新UI的[!UICONTROL 修改]面板中導致不一致行為的幾個問題。 UI未取代現有的選件，而是新增了一個重複專案，並嘗試與任一選件互動導致主控台錯誤，例如`selectorNotFound`。 此外，部分選件不會顯示「Select選件」按鈕，僅顯示可編輯的屬性。 (TGT-53321)
 * 修正更新[!DNL Target] UI中，在活動設定期間進行的HTML程式碼變更未持續存在於變化頁面上的問題，即使這些變更已正確儲存給控制組。 儘管嘗試了多次並在沒有頁面分組的情況下重新建立測試，變異頁面始終無法保留修改，影響內容交付和QA驗證。 (TGT-53436)
 * 修正更新VEC中頁面傳送規則中「等於任何」運運算元無法接受輸入值的問題。 跨所有mbox設定客戶引數時，選取此運運算元會導致「無效輸入」錯誤，無法建立規則。 (TGT-52623)
 
@@ -1053,7 +1053,7 @@ ht-degree: 5%
 
 +++檢視詳細資料
 
-* 已新增新的[!DNL Recommendations]摘要[狀態](/help/main/c-recommendations/c-products/feeds.md#status)： [!UICONTROL 部分匯入失敗]。 (KB-2215)
+* 已新增新的[!DNL Recommendations]摘要[狀態](/help/main/c-recommendations/c-products/feed-statuses.md#status)： [!UICONTROL 部分匯入失敗]。 (KB-2215)
 * 修正當加入具有[!UICONTROL 促銷活動]的[!DNL Recommendations]時，影響活動建立工作流程的問題。 當使用者選取「[!UICONTROL 依屬性促銷]」並新增篩選規則（例如[!UICONTROL 引數比對]）時，儲存並重新編輯活動後未保留選取的規則型別和運算元值。 重新開啟時，篩選規則型別會意外變更，且遺失運算元值。 (TGT-53059)
 * 修正在[!DNL Recommendations] UI中，無論規則的邏輯為何，使用單一規則建立的任何促銷活動都會被錯誤解譯並顯示為「專案清單」促銷活動型別的問題。 (TGT-53063)
 * 修正使用更新的[!UICONTROL 總覽]UI時，包含[!DNL Recommendations]的[!UICONTROL 體驗鎖定目標] (XT)活動缺少「[!UICONTROL 下載建議資料]」按鈕的問題。 (TGT-52730 和 TGT-52756)
@@ -1573,7 +1573,7 @@ For more information, see [Coworker skills for Adobe Target](/help/main/c-intro/
 
 此更新使用最新的[!DNL Adobe Spectrum]設計系統，標準化不一致的設計模式，並引進新的增強功能，包括下列專案：
 
-* **大量選件管理**：同時選取並刪除或移動多個選件。
+* **大量選件管理**： Select並同時刪除或移動多個選件。
 
 * **[!UICONTROL 程式碼編輯器]升級**：使用語法醒目提示和行編號重新整理HTML和JSON編輯器。
 
