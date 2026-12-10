@@ -2,12 +2,10 @@
 keywords: 建議摘要；摘要狀態；上傳錯誤；測試連線；疑難排解
 description: 瞭解如何讀取摘要的狀態、瞭解上傳錯誤，以及修正[!DNL Adobe Target] [!DNL Recommendations]中常見的摘要失敗。
 title: '[!DNL Target Recommendations]中的摘要狀態和上傳錯誤'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
-hide: true
-hidefromtoc: true
 exl-id: 2068cbdb-da07-4013-94fe-e28d8c1b4d68
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -25,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
 source-wordcount: '1039'
 ht-degree: 4%
@@ -90,7 +88,7 @@ ht-degree: 4%
 
 1. 如果您的組織可以存取同事，您也可以按一下&#x200B;**[!UICONTROL 向同事尋求協助]**&#x200B;以取得協助以修正錯誤。
 
-找到原因後，請按一下[編輯摘要] **&#x200B;**，變更摘要設定或摘要檔案，然後按一下[儲存] **&#x200B;**。
+找到原因後，請按一下[編輯摘要] ****，變更摘要設定或摘要檔案，然後按一下[儲存] ****。
 
 如需常見錯誤的原因，請參閱[疑難排解摘要上傳錯誤](#troubleshoot-upload-errors)。
 
