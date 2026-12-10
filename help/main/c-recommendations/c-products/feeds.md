@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # 摘要 {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解摘要如何將實體匯入至[!DNL Adobe Target Recommendations]、可用的來源型別，以及如何建立和測試摘要。
+**在此頁面上：**&#x200B;瞭解摘要如何將實體匯入至[!DNL Adobe Target Recommendations]、可用的來源型別，以及如何建立、測試及診斷摘要或進行疑難排解。
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 24%
 | 欄 | 說明 |
 |---|---|
 | **名稱** | 建立期間指定的摘要名稱。 若要編輯摘要的名稱，您必須編輯摘要本身。 當您以新名稱儲存摘要時，摘要會重新整理。 |
-| **狀態** | 摘要的目前狀態。 有問題的摘要顯示&#x200B;**[!UICONTROL 上傳失敗]**&#x200B;或&#x200B;**[!UICONTROL 已部分匯入]**。 Select摘要以開啟其詳細資料對話方塊。<!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **狀態** | 摘要目前的[狀態](/help/main/c-recommendations/c-products/feed-statuses.md)。 有問題的摘要顯示&#x200B;**[!UICONTROL 上傳失敗]**&#x200B;或&#x200B;**[!UICONTROL 已部分匯入]**。 Select摘要以開啟其詳細資料對話方塊。 檢視[瞭解摘要失敗的原因](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors)。 |
 | **類型** | 型別包括[CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA)、[[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF)和[Analytics分類](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)。 |
 | **項目** | 顯示摘要中的專案數。 |
 | **排程** | 顯示摘要的更新排程： **[!UICONTROL 每日]**、**[!UICONTROL 每週]**、**[!DNL Every 2 Weeks]**&#x200B;或&#x200B;**[!UICONTROL 永不]**。 |
@@ -297,13 +297,11 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （視條件而定）如果您已選取&#x200B;**[!UICONTROL Analytics分類]**，請從下拉式清單選擇報表套裝。
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. 測試與摘要的連線。 根據預設，[!DNL Target]會先測試透過URL、FTP或SFTP與您的摘要的連線，然後才能繼續。 如果摘要設定無效，您就無法進行下一個步驟，以防止建立錯誤的摘要。 您也可以按一下&#x200B;**[!UICONTROL 測試連線]**，自行執行測試。
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   請注意，測試不會儲存摘要，因此您可以在摘要開始失敗之前尋找並修正URL或憑證的問題。
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![建立摘要頁面](../assets/feeds_9.png)
 
 1. 按一下&#x200B;**[!UICONTROL 下一步]**&#x200B;箭頭以顯示&#x200B;**[!UICONTROL 排程]**&#x200B;選項並選取更新選項：
 
@@ -328,9 +326,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+在您建立或編輯摘要後，摘要會立即執行，然後根據您的設定進行更新。 摘要必須先同步、處理及編制索引，其資料才可供使用。 即使您關閉[!DNL Target]，處理作業仍會繼續進行，您可以追蹤&#x200B;**[!UICONTROL 摘要]**&#x200B;清單中的進度，並顯示[摘要狀態](/help/main/c-recommendations/c-products/feed-statuses.md#status)。
 
 在編制索引期間，產品和摘要標題會顯示在個別值之前，因此您可以搜尋產品並建立集合、排除專案、設計和活動。
 

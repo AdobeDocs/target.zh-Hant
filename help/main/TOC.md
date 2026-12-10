@@ -3,7 +3,7 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
 workflow-type: tm+mt
 source-wordcount: '1328'
 ht-degree: 69%
@@ -291,7 +291,7 @@ ht-degree: 69%
     + [自訂實體屬性](c-recommendations/c-products/custom-entity-attributes.md)
     + 摘要 {#feeds}
       + [建立摘要](c-recommendations/c-products/feeds.md)
-      + {hide-from-toc}[摘要狀態和上傳錯誤](c-recommendations/c-products/feed-statuses.md)
+      + [摘要狀態和上傳錯誤](c-recommendations/c-products/feed-statuses.md)
     + [目錄搜尋](c-recommendations/c-products/catalog-search.md)
     + [集合](c-recommendations/c-products/collections.md)
     + [排除項目](c-recommendations/c-products/exclusions.md)
