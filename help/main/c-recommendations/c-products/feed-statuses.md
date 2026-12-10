@@ -2,7 +2,7 @@
 keywords: 建議摘要；摘要狀態；上傳錯誤；測試連線；疑難排解
 description: 瞭解如何讀取摘要的狀態、瞭解上傳錯誤，以及修正[!DNL Adobe Target] [!DNL Recommendations]中常見的摘要失敗。
 title: '[!DNL Target Recommendations]中的摘要狀態和上傳錯誤'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
