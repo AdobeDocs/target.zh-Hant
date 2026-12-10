@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
+source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 70%
+source-wordcount: '1328'
+ht-degree: 69%
 ---
 
 # Adobe Target 商務從業者指南 {#using}
@@ -104,7 +104,7 @@ ht-degree: 70%
     + {hide-from-toc}[整合 [!DNL Adobe Target Recommendations] 和 [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/recs-ajo-integration.md)
     + Adobe Journey Optimizer使用案例 {#use-cases}
       + {hide-from-toc}[Adobe Journey Optimizer中最佳化使用案例 — 網頁和程式碼型管道](/help/main/c-integrating-target-with-mac/ajo/top-ajo-use-cases.md)
-      + {hide-from-toc}[在Adobe Journey Optimizer中透過A/B測試進行內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+      + 在Adobe Journey Optimizer中透過A/B測試進行{hide-from-toc}[內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
       + {hide-from-toc}[在網頁中新增或隱藏元件](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 客群](/help/main/c-integrating-target-with-mac/mmp.md)
   + 將Target與Adobe Experience Manager (AEM)整合 {#aem}
@@ -289,7 +289,9 @@ ht-degree: 70%
     + [開始使用實體](c-recommendations/c-products/products.md)
     + [實體屬性](c-recommendations/c-products/entity-attributes.md)
     + [自訂實體屬性](c-recommendations/c-products/custom-entity-attributes.md)
-    + [摘要](c-recommendations/c-products/feeds.md)
+    + 摘要 {#feeds}
+      + [建立摘要](c-recommendations/c-products/feeds.md)
+      + {hide-from-toc}[摘要狀態和上傳錯誤](c-recommendations/c-products/feed-statuses.md)
     + [目錄搜尋](c-recommendations/c-products/catalog-search.md)
     + [集合](c-recommendations/c-products/collections.md)
     + [排除項目](c-recommendations/c-products/exclusions.md)

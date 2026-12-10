@@ -2,7 +2,7 @@
 keywords: 建議摘要；摘要；SAINT；ftp；sftp；csv；分類；analytics分類
 description: 瞭解摘要如何使用CSV檔案、[!DNL Google Product Search]摘要格式和[!DNL Analytics]產品分類將實體匯入至[!DNL Adobe Target] [!DNL Recommendations]。
 title: 如何在[!DNL Target Recommendations]中使用[!UICONTROL 摘要]？
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # 摘要 {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**在此頁面上：**&#x200B;瞭解摘要如何將實體匯入至[!DNL Adobe Target Recommendations]、可用的來源型別，以及如何建立和監視摘要。
+**在此頁面上：**&#x200B;瞭解摘要如何將實體匯入至[!DNL Adobe Target Recommendations]、可用的來源型別，以及如何建立和測試摘要。
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 25%
 | 欄 | 說明 |
 |---|---|
 | **名稱** | 建立期間指定的摘要名稱。 若要編輯摘要的名稱，您必須編輯摘要本身。 當您以新名稱儲存摘要時，摘要會重新整理。 |
-| **狀態** | 摘要目前的[狀態](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0)。 |
+| **狀態** | 摘要的目前狀態。 有問題的摘要顯示&#x200B;**[!UICONTROL 上傳失敗]**&#x200B;或&#x200B;**[!UICONTROL 已部分匯入]**。 Select摘要以開啟其詳細資料對話方塊。<!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **類型** | 型別包括[CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA)、[[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF)和[Analytics分類](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)。 |
 | **項目** | 顯示摘要中的專案數。 |
 | **排程** | 顯示摘要的更新排程： **[!UICONTROL 每日]**、**[!UICONTROL 每週]**、**[!DNL Every 2 Weeks]**&#x200B;或&#x200B;**[!UICONTROL 永不]**。 |
@@ -77,7 +77,7 @@ ht-degree: 25%
 
 * 按一下&#x200B;**[!UICONTROL 自訂表格]**&#x200B;圖示（![自訂表格圖示](/help/main/assets/icons/ColumnSetting.svg)）以選取或取消選取您要顯示的欄。
 * 按一下「**[!UICONTROL 資訊]**」圖示（「![資訊」圖示](/help/main/assets/icons/InfoOutline.svg)）以顯示顯示上次上傳日期與摘要網址。
-* 按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg)）以存取下列動作： **[!UICONTROL 停用]**、**[!DNL Edit]**、**[!UICONTROL 複製]**&#x200B;以及&#x200B;**[!UICONTROL 刪除]**。
+* 按一下&#x200B;**[!UICONTROL 更多動作]**&#x200B;圖示（![更多動作圖示](/help/main/assets/icons/MoreSmallList.svg)）以存取下列動作： **[!UICONTROL 停用]**、**[!DNL Edit]**、**[!UICONTROL 檢視上傳歷程記錄]**、**[!UICONTROL 複製]**&#x200B;以及&#x200B;**[!UICONTROL 刪除]**。
 
 ## Source型別 {#source-types}
 
@@ -141,7 +141,7 @@ na3457,RipCurl Watch with Black Dial,Watches & Sport,Cutting edge matte black wi
 
 [!DNL Google Product Search]摘要型別使用[!DNL Google]格式，而非[!DNL Adobe]專屬CSV格式。 您可以重複使用現有的[!DNL Google Product Feed]，將產品資料匯入[!DNL Recommendations]。
 
-[!DNL Recommendations]接受遵循[!DNL Google]摘要規格的.xml、.txt和.tsv檔案，並使用Google[&#128279;](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定義的屬性。 指定摘要的URL或FTP位置，讓[!DNL Recommendations]伺服器可以擷取檔案並建置您的目錄。
+[!DNL Recommendations]接受遵循[!DNL Google]摘要規格的.xml、.txt和.tsv檔案，並使用Google](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)定義的[屬性。 指定摘要的URL或FTP位置，讓[!DNL Recommendations]伺服器可以擷取檔案並建置您的目錄。
 
 請注意，主控[!DNL Google]摘要的伺服器必須允許POST方法。
 
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics]產品分類 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics]產品分類是建議唯一可用的分類。 如需此分類檔案的詳細資訊，請參閱[關於分類](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=zh-Hant)。 目前的實作中不一定有建議所需的所有資訊，因此，如果您想要新增至分類檔案，請遵循此使用者指南。
+[!DNL Adobe Analytics]產品分類是建議唯一可用的分類。 如需此分類檔案的詳細資訊，請參閱[關於分類](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)。 目前的實作中不一定有建議所需的所有資訊，因此，如果您想要新增至分類檔案，請遵循此使用者指南。
 
 >[!IMPORTANT]
 >
@@ -297,6 +297,14 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （視條件而定）如果您已選取&#x200B;**[!UICONTROL Analytics分類]**，請從下拉式清單選擇報表套裝。
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. 按一下&#x200B;**[!UICONTROL 下一步]**&#x200B;箭頭以顯示&#x200B;**[!UICONTROL 排程]**&#x200B;選項並選取更新選項：
 
    * **[!UICONTROL 每日]**
@@ -320,74 +328,13 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 按一下&#x200B;**[!UICONTROL 「儲存」]**。
 
-在您建立或編輯摘要後，摘要會立即執行，然後根據您的設定進行更新。 摘要必須先同步、處理及編制索引，其資料才可供使用。 即使您關閉[!DNL Target]，處理作業仍會繼續進行，您可以追蹤&#x200B;**[!UICONTROL 摘要]**&#x200B;清單中的進度，並顯示[摘要狀態](/help/main/c-recommendations/c-products/feeds.md#status)。
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 在編制索引期間，產品和摘要標題會顯示在個別值之前，因此您可以搜尋產品並建立集合、排除專案、設計和活動。
 
 「成功」狀態表示已找到檔案且已正確剖析。 其資料僅在索引後才能使用，這在大型檔案中需要較長的時間。 錯誤的原因可能是URL或FTP資訊不正確、檔案遺失或剖析錯誤。
-
-## 摘要狀態和指標 {#concept_E475986720D1400999868B3DFD14A7A0}
-
-本節說明可能的摘要狀態及其指標。
-
-### 摘要狀態 {#status}
-
-摘要的可能狀態如下:
-
-| 狀態 | 說明 |
-|--- |--- |
-| **[!UICONTROL 正在同步]** | 摘要設定詳細資料正在儲存至[!DNL Target]。 |
-| **[!UICONTROL 同步處理失敗]** | 無法將摘要設定詳細資料儲存至[!DNL Target]。 再試一次。 |
-| **[!UICONTROL 沒有執行的摘要]** | 您已建立摘要，但尚未排程（頻率設為「從不」）。 |
-| 排定在&#x200B;*日期和時間* | 摘要尚未執行，但已排定在指定的日期和時間執行。 |
-| **[!UICONTROL 正在等候下載]** | [!DNL Target]正在準備下載摘要檔案。 |
-| **[!UICONTROL 正在下載摘要檔案]** | [!DNL Target]正在下載摘要檔案。 |
-| **[!UICONTROL 正在匯入專案]** | [!DNL Target]正在從摘要檔案匯入專案。 |
-| 已於&#x200B;*時間*&#x200B;成功匯入摘要 | [!DNL Target]已將摘要檔案匯入其內容傳遞系統。 已在內容傳遞系統中進行專案屬性的變更，這些變更很快會反映在已傳送的建議中。 如果您沒有看到預期的變更，請再試一次，然後重新整理包含建議的頁面。<br>注意：<ul><li>如果專案屬性的變更導致建議排除了該專案，則會立即反映排除。 如果專案是新增的專案，或屬性變更導致建議中不再包含&#x200B;*專案*，該專案要等到下次演演算法更新時才會反映出來，這會在24小時內發生。</li><li>顯示此狀態時，更新可能尚未反映在&#x200B;**[!UICONTROL 目錄搜尋]** UI中。 **[!UICONTROL 目錄搜尋]**&#x200B;中會列出另一個狀態，指出上次更新可搜尋目錄的時間。</li></ul> |
-| 部分匯入失敗 | 並未上傳摘要檔案的所有列。 請參閱[部分匯入失敗](#partial-import-failed)。 |
-| **[!UICONTROL 無法編列索引]** | 編列索引作業失敗。 再試一次。 |
-| 找不到&#x200B;**[!UICONTROL 伺服器]** | FTP、SFTP或URL位置無效或無法連線。 |
-
-#### 部分匯入失敗 {#partial-import-failed}
-
-先前，當並非所有列都已上傳時，摘要仍會標示為成功。 這會產生所有列皆已上傳的錯誤印象。 訊息現在會說明發生的情況：摘要會標籤為部分匯入失敗而非成功。
-
-下列案例顯示可能發生部分摘要匯入的原因：
-
-* 您已上傳生產環境的摘要檔案，例如100列。
-* 摘要執行並上傳了80列（共20列），但由於格式不正確、欄位超過字元等原因而捨棄了20列。
-* 摘要在UI中標示為成功，讓您產生已上傳所有100列的印象。
-* 您預期這20種產品中會有一部分在活動傳送中，但實際上並未發生。
-* 您上傳的摘要有相關產品的產品詳細資料，但當您透過實體API進行查詢時，卻未在後端看到這些詳細資料，這表示它們不在後端。
-
-若要更新摘要 (例如，變更摘要組態或摘要檔案)，請開啟摘要，進行任何所需的變更，然後按一下&#x200B;**[!UICONTROL 「儲存」]**。 上傳的實體會在 61 天後過期。 如需上傳頻率，請參閱[摘要概觀](#concept_D1E9C7347C5D4583AA69B02E79607890)中的備註。
-
-### 摘要狀態指示器 {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-**[!UICONTROL 「狀態」]**&#x200B;欄中會顯示下列摘要狀態指示器:
-
-| 狀態指示器 | 說明 |
-|--- |--- |
-| 綠色狀態指示器 | 當摘要成功完成編列索引時，綠色狀態點表示摘要處於成功狀態。 |
-| 黃色狀態指示器 | 當摘要或摘要索引延遲摘要頻率的 25% 時，就會出現黃色狀態點。 例如，假設摘要設定為每日執行，若索引在排程時間之後的六小時未完成，則會顯示黃色點。 注意：一旦摘要狀態為「等候索引佇列」，新更新的值即可在傳遞和條件處理中使用。 |
-| 白色狀態指示器 | 當摘要未排程時，白色狀態點表示摘要尚未執行。 |
-| 紅色狀態指示器 | 如果摘要無法將資料上傳至伺服器，則會顯示紅色狀態指示器。 |
-
-考量下列範例：
-
-**範例 1:**
-
-* 第一天：每日摘要處理於太平洋標準時間上午9:00。
-* 第二天：現在是下午3:30，而且摘要從昨天早上9:00起就沒有執行。
-
-狀態應該是黃色，因為索引在大約 6.5 小時以前就應該執行。 6.5 小時 + 24 等於 127% 的摘要時段。
-
-**範例 2:**
-
-* 1月1日：每月摘要於太平洋標準時間上午9:00處理。
-* 2月3日：上午10:00，摘要已分別有一個月、一天和一小時前未執行。
-
-狀態應該是黃色，因為索引在大約一天又一小時以前就應該執行。 雖然這只有頻率設定的 (31+(1/25))/30 = 1.03%，但已超過一天延遲的上限。
 
 ## 培訓影片
 
