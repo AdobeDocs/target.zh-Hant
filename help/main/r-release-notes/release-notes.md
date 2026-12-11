@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # [!DNL Target] 發行說明 (最新)
 
@@ -40,7 +40,81 @@ ht-degree: 20%
 
 問題編號（例如TGT-12345）供[!DNL Adobe]內部使用。
 
-## [!DNL Target Standard/Premium] 26.12.1 （2026年12月10日）
+## [!DNL Target Standard/Premium] 26.12.2 （2026年12月11日）
+
+<table>
+<thead>
+<tr>
+<th><strong>活動功能表新增了可操作的優先順序</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>新的<strong>可操作的優先順序</strong>頁面集中了您[!DNL Target]帳戶中需要決策或動作的情況，因此不需要個別檢閱每個活動。 [!DNL Target]每日分析您帳戶的資料，並將偵測到的每個情況顯示為描述該情況的卡片，並建議下一個步驟。</p>
+<ul>
+<li><strong>需要注意</strong>索引標籤會識別準備好進行決定的即時測試、趨向於獲勝者的即時測試，或不太可能產生結論結果的即時測試。</li>
+<li><strong>測試候選項</strong>索引標籤會識別任何活動未使用的高流量位置，以及您的帳戶尚未使用的個人化功能。</li>
+<li><strong>清理</strong>索引標籤會列出不再修改或使用過的已儲存對象，以便您能夠重複使用或刪除這些對象。</li>
+<li>您可以從卡片中診斷測試、設計測試或透過[!DNL Coworker]檢閱未使用的對象。</li>
+</ul>
+<p>若要存取此頁面，請選取<strong>活動</strong> &gt; <strong>可操作的優先順序</strong>。</p>
+<p>如需詳細資訊，請參閱<a href="../c-activities/actionable-priorities.md">可操作的優先順序頁面</a>。</p>
+<p>問題參考：TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations已新增至AI深入分析橫幅</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>合格手動A/B活動的<strong>AI深入分析</strong>索引標籤上的<strong>活動狀態</strong>橫幅現在會顯示活動、建議和警告的狀態，以協助您決定後續要執行的動作。 </p>
+<p>建議僅供參考。 [!DNL Target]不會自動停止活動或部署體驗。</p>
+<p>如需詳細資訊，請參閱<a href="../c-activities/ai-insights.md">AI深入分析頁面</a>。</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>問題參考： TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th><strong>測試連線和上傳錯誤訊息已新增到Recommendations摘要</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] 現在針對[!DNL Recommendations]摘要上傳提供更詳細的意見反應。 當上傳失敗或僅部分匯入時，[!DNL Target] UI會指出問題的原因以及建議的下一步，協助您在摘要問題影響建議之前解決問題。</p>
+<ul>
+<li><strong>測試連線</strong>按鈕會先檢查[!DNL Target]是否可以存取摘要，然後再儲存摘要。</li>
+<li>摘要詳細資料會顯示上次上傳嘗試、部分匯入的失敗專案及每次失敗的原因，以及摘要的上傳記錄。</li>
+<li>如果您的組織可以存取[!DNL Coworker]，<strong>請同事協助</strong>協助您修正錯誤。</li>
+</ul>
+<p>如需詳細資訊，請參閱<a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">瞭解摘要失敗的原因</a>。</p>
+<p>問題參考：TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| 區域圖 | 變更 | 問題 |
+|---|---|---|
+| [!UICONTROL 報表] | **自動化區段報表側面板中的區段重疊**<br>&#x200B;修正自動化區段報表側面板中的區段詳細資料重疊，導致無法讀取的問題。 | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 （2026年12月3日）
 
 <table>
 <thead>

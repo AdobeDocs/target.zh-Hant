@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # AI深入分析 {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >**[!UICONTROL AI深入分析]**&#x200B;區段僅適用於具有&#x200B;**[!UICONTROL 手動]**&#x200B;流量分配的&#x200B;**[!UICONTROL A/B測試]**&#x200B;活動。
 
 您的&#x200B;**[!UICONTROL 活動概覽]**&#x200B;中的&#x200B;**[!UICONTROL AI深入分析]**&#x200B;功能表可讓您存取深入分析和最佳化機會。 使用此標籤來檢閱實驗學習、比較處理，並識別可能改善轉換率的變更。
+
+**[!UICONTROL AI深入分析]**&#x200B;索引標籤的&#x200B;**[!UICONTROL 活動狀態]**&#x200B;橫幅會顯示活動、建議和警告的狀態，以協助您決定下一個步驟：
+
+* **狀態**：統計顯著性、領先經驗以及預估顯著時間。
+* **[!UICONTROL 建議]**：建議的下一個步驟，例如停止活動並部署成功體驗，或停止不太可能達到顯著性的活動。
+* **警告**：缺少檢視或結果、流量變慢或負面提升度高等問題。
+
+建議僅供參考。 [!DNL Target]不會自動停止活動或部署體驗。
+
+![](assets/ai-insights-activity-status.png)
 
 ## 設定 AI 洞察與機會
 
