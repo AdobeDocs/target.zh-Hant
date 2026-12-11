@@ -211,7 +211,7 @@ ht-degree: 14%
 | [at.js 版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} | 有關 [!DNL Adobe Target] at.js JavaScript 程式庫每個版本中的變更的詳細資料。 |
 | [文件變更](/help/main/r-release-notes/doc-change.md) | 本指南未包含在這些發行說明中的更新詳細資訊。 |
 | [舊版的發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md) | 有關舊版Target Standard和Target Premium中的新功能和增強功能的資訊。 |
-| [Adobe Experience Cloud發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html){target=_blank} | Adobe Experience Cloud解決方案的最新發行說明。 |
+| [Adobe Experience Cloud發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant){target=_blank} | Adobe Experience Cloud解決方案的最新發行說明。 |
 
 ## 搶鮮版版本資訊 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
