@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '1165'
-ht-degree: 14%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # [!DNL Target] 發行說明 (最新)
 
@@ -61,34 +61,31 @@ ht-degree: 14%
 <p>若要存取此頁面，請選取<strong>活動</strong> &gt; <strong>可操作的優先順序</strong>。</p>
 <p>如需詳細資訊，請參閱<a href="../c-activities/actionable-priorities.md">可操作的優先順序頁面</a>。</p>
 <p>問題參考：TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
 </td>
 </tr>
 </tbody>
 </table>
 
-<!--
+
 <table>
 <thead>
 <tr>
-<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+<th><strong>Recommendations已新增至AI深入分析橫幅</strong><br/></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
-<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
-<ul>
-<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
-<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
-<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
-</ul>
-<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
-<p>Issue reference: TOP-6063</p>
+<p>合格手動A/B活動的<strong>AI深入分析</strong>索引標籤上的<strong>活動狀態</strong>橫幅現在會顯示活動、建議和警告的狀態，以協助您決定後續要執行的動作。 </p>
+<p>建議僅供參考。 [!DNL Target]不會自動停止活動或部署體驗。</p>
+<p>如需詳細資訊，請參閱<a href="../c-activities/ai-insights.md">AI深入分析頁面</a>。</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>問題參考： TOP-6063</p>
 </td>
 </tr>
 </tbody>
 </table>
--->
 
 <table>
 <thead>
@@ -211,7 +208,7 @@ ht-degree: 14%
 | [at.js 版本詳細資料](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank} | 有關 [!DNL Adobe Target] at.js JavaScript 程式庫每個版本中的變更的詳細資料。 |
 | [文件變更](/help/main/r-release-notes/doc-change.md) | 本指南未包含在這些發行說明中的更新詳細資訊。 |
 | [舊版的發行說明](/help/main/r-release-notes/release-notes-for-previous-releases.md) | 有關舊版Target Standard和Target Premium中的新功能和增強功能的資訊。 |
-| [Adobe Experience Cloud發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant){target=_blank} | Adobe Experience Cloud解決方案的最新發行說明。 |
+| [Adobe Experience Cloud發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html){target=_blank} | Adobe Experience Cloud解決方案的最新發行說明。 |
 
 ## 搶鮮版版本資訊 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
