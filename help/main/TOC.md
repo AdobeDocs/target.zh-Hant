@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 商務從業者指南
 breadcrumb-title: Target 指南
 user-guide-description: 了解如何跨網站、應用程式和社群管道將客戶體驗個人化，藉以大幅提升收益。
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 69%
+source-wordcount: '1348'
+ht-degree: 68%
 ---
 
 # Adobe Target 商務從業者指南 {#using}
@@ -33,7 +33,11 @@ ht-degree: 69%
     + [字彙表](c-intro/glossary.md)
   + 開始使用 {#get-started}
     + [從 Adobe Experience Cloud 存取 Target](c-intro/target-access-from-mac.md)
-    + [Adobe Target的同事技能](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [在Adobe Target中使用同事](c-intro/coworker-skills.md)
+      + {hide-from-toc}[在Adobe Target中使用同事](c-intro/coworker-skills-gs.md)
+      + {hide-from-toc}[Adobe Target的同事](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[體驗最佳化的同事](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target 歡迎套件 {#welcome}
       + [開始使用Target歡迎套件](/help/main/c-intro/target-welcome-kit.md)
       + [第 1 章：簡介](/help/main/c-intro/target-welcome-kit-1.md)
@@ -104,7 +108,7 @@ ht-degree: 69%
     + {hide-from-toc}[整合 [!DNL Adobe Target Recommendations] 和 [!DNL Adobe Journey Optimizer]](/help/main/c-integrating-target-with-mac/ajo/recs-ajo-integration.md)
     + Adobe Journey Optimizer使用案例 {#use-cases}
       + {hide-from-toc}[Adobe Journey Optimizer中最佳化使用案例 — 網頁和程式碼型管道](/help/main/c-integrating-target-with-mac/ajo/top-ajo-use-cases.md)
-      + {hide-from-toc}[在Adobe Journey Optimizer中透過A/B測試進行內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
+      + 在Adobe Journey Optimizer中透過A/B測試進行{hide-from-toc}[內容變更](/help/main/c-integrating-target-with-mac/ajo/content-change-using-ajo.md)
       + {hide-from-toc}[在網頁中新增或隱藏元件](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 客群](/help/main/c-integrating-target-with-mac/mmp.md)
   + 將Target與Adobe Experience Manager (AEM)整合 {#aem}
@@ -323,6 +327,7 @@ ht-degree: 69%
     + [推薦活動設定](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[預覽和啟動推薦活動](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [推薦作為產品建議](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[提供市場特定建議](c-recommendations/deliver-market-specific-recommendations.md)
   + 常見問題集 {#recommendations-faq}
     + [推薦常見問題集](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [將推薦與電子郵件整合](c-recommendations/c-recommendations-faq/integrating-recs-email.md)
