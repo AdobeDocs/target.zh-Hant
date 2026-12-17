@@ -2,7 +2,7 @@
 keywords: Recommendations；市場；multi-market；區域；區域；環境；集合；專案屬性；設定檔屬性；備份
 description: 瞭解如何在Adobe Target Recommendations中顯示符合其市場的訪客建議。
 title: 提供市場特定建議
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=zh-Hant#premium newtab=true" tooltip="檢視Target Premium包含的內容。"
 hide: hide-from-toc
 feature: Recommendations
 product_v2:
@@ -146,7 +146,7 @@ ht-degree: 0%
 
 * 如果您的網站在傳送API呼叫中選取的環境是ID，而非主機，請自行驗證路由。
 
-如需目錄和預覽行為，請參閱[設定Recommendations的設定](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations#configure-recommendations-settings)。
+如需目錄和預覽行為，請參閱[設定Recommendations的設定](https://experienceleague.adobe.com/zh-hant/docs/target-dev/developer/recommendations#configure-recommendations-settings)。
 
 ## 選項3：搭配對象使用集合 {#collections}
 
