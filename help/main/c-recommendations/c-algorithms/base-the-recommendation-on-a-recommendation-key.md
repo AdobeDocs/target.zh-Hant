@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -128,15 +128,21 @@ ht-degree: 12%
 例如，下列名為`recsAttributeRegion`的指令碼會根據訪客的區域提供建議：
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 同樣地，下列名為`recsAttributeLoyaltyTier`的指令碼會根據訪客的忠誠度等級提供建議：
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 建立並啟動指令碼後，建立條件視窗的設定檔屬性下拉式清單中會提供對應的&#x200B;**[!UICONTROL 地區]**&#x200B;或&#x200B;**[!UICONTROL 忠誠度等級]**&#x200B;專案。 下拉式清單中未顯示`recsAttribute`首碼本身。
