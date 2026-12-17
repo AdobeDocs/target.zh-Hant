@@ -5,9 +5,9 @@ title: 可操作的優先順序
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # 可操作的優先順序 {#actionable-priorities}
@@ -43,7 +43,8 @@ ht-degree: 0%
 * 手動A/B測試為即時測試、最少14天前首次啟動，且沒有結束日期或結束日期在未來。
 * 使用標準[!DNL Target]統計方法的測試。 排除使用貝葉斯報告的測試。
 * 使用轉換或收入目標量度進行測試。
-* 使用[[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)作為其報告來源的測試是根據[!DNL Analytics]資料評估的。 排除使用[!DNL Customer Journey Analytics]作為其報告來源的測試。
+* 使用[[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)作為其報告來源的測試是根據[!DNL Analytics]資料評估的。
+* 使用[[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md)作為其報告來源的測試是根據[!DNL Customer Journey Analytics]資料評估的。
 
 只有在體驗已接收至少1,000位訪客時，才會與控制項比較。
 
