@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '848'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ ht-degree: 2%
 [!DNL Adobe Target] MCP工具與同事分別記錄，並提供不同的功能：
 
 * [目標MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md)會記錄直接MCP伺服器公開的個別工具，包括其支援的活動型別、引數、許可權以及讀取或寫入範圍。
-* [Co-worker](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)提供獨立的自然語言協調層，可以結合功能並套用其他工作流程。
+* [Co-worker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)提供獨立的自然語言協調層，可以結合功能並套用其他工作流程。
 
 下表為相關功能的高階比較。
 
@@ -39,6 +39,7 @@ ht-degree: 2%
 | 建立Target VEC活動、體驗鎖定目標活動或A/B測試 | 是 | 是 |
 | 建立Target建議活動 | 是 | 是 |
 | 在Target中建立HTML或JSON選件 | 是 | 是 |
+| 尋找以簡單語言描述的頁面元素，並在儲存前預覽變更 | 無 | 是 |
 | 在Target活動中使用AEM內容片段 | 無 | 是 |
 | 建議目前運作和後續測試專案 | 沒有或一般建議 | 是 |
 
@@ -51,7 +52,8 @@ ht-degree: 2%
 | **瀏覽目標實體** | 提供Target實體（包括活動、對象、選件和相關設定）的唯讀探索、檢查和計數。 | 「列出我的作用中活動。」<br>「目前執行中的活動數目？」<br>「顯示此活動使用的對象和選件。」 |
 | **目標活動裁決** | 使用顯著性計算和設定檢查來判斷活動是否已準備好出貨、應等待更多資料、應停止或需要修正。 | 「是否應傳送此測試？」<br>「此活動準備好停止嗎？」<br>「目前的活動設定是否有任何問題？」 |
 | **管理目標實體** | 建立及設定活動和選件、產生QA URL，以及作者或最佳化選件內容。 | 「建立首頁的A/B測試。」<br>「建立回訪訪客體驗的選件。」<br>「產生此活動的QA URL。」 |
-| **目標視覺化體驗撰寫器** | 建立和編輯視覺化體驗撰寫器活動及其頁面傳送對象。 | &quot;建立首頁的VEC A/B測試。&quot;<br>&quot;在我的VEC活動中編輯主圖示題。&quot;<br>&quot;為此VEC活動建立頁面傳送閱聽眾。&quot; |
+| **目標視覺化體驗撰寫器** | 使用預覽前後的內容，建立及編輯視覺化體驗撰寫器活動及其頁面傳送對象。 | &quot;建立首頁的VEC A/B測試。&quot;<br>&quot;在我的VEC活動中編輯主圖示題。&quot;<br>&quot;為此VEC活動建立頁面傳送閱聽眾。&quot; |
+| **目標頁面** | 讀取網頁，尋找您描述的元素，並計畫在預覽前後變更，以及儲存前的核准。 | 「在`<URL>`上有什麼？」<br>「尋找主首頁CTA。」<br>「將主圖CTA文字變更為Shop Summer。」 |
 | **設定Target活動** | 指南會完成A/B、體驗鎖定目標或視覺化體驗撰寫器活動的建立，包括先決條件、排程、QA和啟動。 | 「協助我建立第一個測試。」<br>「在建立體驗鎖定目標活動之前，我需要什麼？」<br>「逐步說明排程、QA和啟動此活動。」 |
 | **目標智慧** | 稽核Target程式中的風險、衝突、設定錯誤、衛生問題和快速獲勝。 | 「稽核我的Target活動。」<br>「尋找我的活動中的衝突或設定風險。」<br>「哪些快速成功可以改善我的Target程式的衛生？」 |
 | **目標策略** | 分析過去Target資料中的成功模式，並建議未來的測試。 | 「我接下來應該根據過去的結果進行哪些測試？」<br>「哪些模式出現在我效能最高的測試中？」<br>「建議根據此活動的結果進行後續測試。」 |

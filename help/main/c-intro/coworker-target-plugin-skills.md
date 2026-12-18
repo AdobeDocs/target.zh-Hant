@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,7 +26,7 @@ ht-degree: 2%
 * [體驗最佳化的同事](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * **Adobe Target的同事**
 
-使用&#x200B;**Adobe Target**&#x200B;外掛程式的技能來瀏覽您的Target資源、擷取活動報告，以及管理您的活動、對象、選件和Recommendations。 在「同事聊天」中描述您的工作，然後在採取動作之前檢閱傳回的建議、設定或分析。 若要尋找取代上一個技能的技能，請參閱[上一個技能及其取代專案](/help/main/c-intro/coworker-skills.md#previous-skills)。
+使用&#x200B;**Adobe Target**&#x200B;外掛程式的技能來瀏覽您的Target資源、擷取活動報告，以及管理您的活動、對象、選件和Recommendations。 在「同事聊天」中描述您的工作，然後在採取動作之前檢閱傳回的建議、設定或分析。 若要尋找取代上一個技能的技能，請參閱[上一個技能及其取代專案](/help/main/c-intro/coworker-skills-gs.md#previous-skills)。
 
 | 技能 | 作用 |
 | --- | --- |
@@ -95,7 +95,7 @@ ht-degree: 2%
 * **儲存前預覽**：聊天會顯示原始和修改的體驗，每個變更周圍都有一個矩形。 在您核准計畫之前，同事不會在[!DNL Target]中儲存任何內容。
 * **在您繼續之後**：同事建立活動、選取其型別，以及建立請求需要的對象，例如根據地區的對象。 您會取得檢閱連結，而且您可以在[!DNL Target] UI中開啟活動。
 * **數個體驗**：同事會建議體驗、維持控制不變，並建議如何分割流量。
-* **目前不支援**：建立Automated Personalization活動。 檢視Adobe Target [&#128279;](/help/main/c-intro/coworker-skills.md)的同事技能的比較表。
+* **目前不支援**：建立Automated Personalization活動。 檢視Adobe Target ](/help/main/c-intro/coworker-skills.md)的[同事技能的比較表。
 
 >[!ENDSHADEBOX]
 

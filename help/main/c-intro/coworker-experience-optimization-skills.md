@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '2361'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->數種技能已重新命名、合併或分割。 若要尋找取代上一個技能的技能，請參閱[上一個技能及其取代專案](/help/main/c-intro/coworker-skills.md#previous-skills)。
+>數種技能已重新命名、合併或分割。 若要尋找取代上一個技能的技能，請參閱[上一個技能及其取代專案](/help/main/c-intro/coworker-skills-gs.md#previous-skills)。
 
 運用&#x200B;**體驗最佳化**&#x200B;外掛程式的技能，規劃、評估及改善您整個Adobe Target和Experimentation Accelerator的測試（Adobe Journey Optimizer實驗）。 在「同事聊天」中描述您的工作，然後在採取行動之前檢閱傳回的建議或分析。
 
